@@ -12,7 +12,7 @@ app.$mount('#app')
 
 > import { app } from './boot-app':
 
-这行代码从 boot-app 模块导入了一个名为 app 的对象或组件。通常情况下，这会是一个 Vue 实例或 Vue 根组件。boot-app 可能是包含 Vue 应用程序配置和初始化逻辑的文件。
+这行代码**从 boot-app 模块导入了一个名为 app 的对象或组件**。通常情况下，这会是一个 Vue 实例或 Vue 根组件。boot-app 可能是包含 Vue 应用程序配置和初始化逻辑的文件。
 
 > app.$mount('#app'):
 
