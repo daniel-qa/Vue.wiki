@@ -21,7 +21,7 @@ Vue.version
 
 ## 查看使用框架，套件
 
-package.json 文件或命令行工具查看项目中使用的其他依赖项和套件。
+**package.json** 文件或命令行工具查看项目中使用的其他依赖项和套件。
 
 > package.json 文件:
 
