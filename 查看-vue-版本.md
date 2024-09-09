@@ -63,9 +63,8 @@ npm list --depth=0
 
 ```
 npm list vue
-``
+```
 使用 yarn：
-
 ```
 yarn list --pattern vue
 ```
