@@ -41,3 +41,11 @@ new Vue({
   render: h => h(App)  // 渲染根组件
 }).$mount('#app');  // 挂载 Vue 实例到 id 为 app 的 DOM 元素上
 ```
+
+## 3. 调试 Vue.js 应用
+
+**确定入口点**
+
+**在 Vue.js 应用中，真正的入口点通常在 main.js 文件中，该文件会初始化 Vue 实例并挂载到 DOM 上**。
+
+由于你的 HTML 动态加载了 Vue.js 文件（vue.js），你可以在浏览器的开发者工具中查看 vue.js 脚本文件。
