@@ -10,9 +10,9 @@
 
 常用工具 Babel 完成。
 
-* 3. **JSX 和 JavaScript 表达式**
+* 3 . **JSX 和 JavaScript 表达式**
 
-在 JSX 代码中，你可以直接嵌入 JavaScript 表达式。使用花括号 {} 来插入 JavaScript 表达式：
+在 JSX 代码中，你**可以直接嵌入 JavaScript 表达式。使用花括号 {} 来插入 JavaScript 表达式**：
 
 > jsx
 ```
