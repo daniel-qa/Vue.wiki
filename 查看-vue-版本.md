@@ -12,9 +12,36 @@
 
 * 查看使用框架，套件
 
-```
+package.json 文件或命令行工具查看项目中使用的其他依赖项和套件。
+
+> package.json 文件:
+
+在 dependencies 和 devDependencies 部分，你可以找到所有的项目依赖项和开发依赖项。例如：
 
 ```
+"dependencies": {
+  "vue": "^3.2.0",
+  "vue-router": "^4.0.0",
+  "vuex": "^4.0.0",
+  ...
+},
+"devDependencies": {
+  "eslint": "^7.0.0",
+  "babel-eslint": "^10.0.0",
+  ...
+}
+```
+**这显示了 Vue 相关的库（如 vue-router 和 vuex）以及其他开发工具的版本**。
+
+> 使用终端命令:
+
+要查看所有已安装的包及其版本，可以使用以下命令：
+
+```
+npm list --depth=0
+```
+
+这些命令会显示项目中所有顶级依赖项及其版本。
 
 *** 
 
