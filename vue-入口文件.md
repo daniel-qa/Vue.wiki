@@ -16,7 +16,7 @@ app.$mount('#app')
 
 > app.$mount('#app'):
 
-这行代码将 Vue 实例或根组件挂载到 DOM 元素上。#app 是一个 DOM 选择器，表示 Vue 应用将挂载到具有 id="app" 的元素上。通常，这个元素是在 index.html 文件中定义的，
+这行代码将 Vue 实例或根组件挂载到 DOM 元素上。**#app 是一个 DOM 选择器，表示 Vue 应用将挂载到具有 id="app" 的元素上**。通常，这个元素是在 index.html 文件中定义的，
 
 
 ***
