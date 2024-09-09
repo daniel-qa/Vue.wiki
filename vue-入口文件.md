@@ -1,1 +1,43 @@
 # vue 入口文件
+
+## 1. 找到入口文件
+
+在 Vue.js 项目中，**通常会有一个主入口文件（例如 main.js 或 index.js），它是 Vue 应用的启动点**。这个文件**通常位于项目的 src 目录中**。
+
+示例目录结构
+
+```
+my-vue-app/
+├── public/
+│   └── index.html
+└── src/
+    ├── assets/
+    ├── components/
+    ├── views/
+    ├── App.vue
+    ├── main.js        // 这是入口文件
+    └── router.js
+```
+
+## 2. 查看 main.js 文件
+
+在 src/main.js 文件中，你通常会看到 Vue 实例的创建和应用挂载的代码。这是 Vue 应用程序的启动点。
+
+示例 main.js 文件
+
+> javascript
+
+```
+import Vue from 'vue';
+import App from './App.vue';  // 引入根组件
+import router from './router';  // 引入路由配置
+import store from './store';    // 引入 Vuex 状态管理
+
+Vue.config.productionTip = false;  // 禁用生产环境提示
+
+new Vue({
+  router,  // 注册路由
+  store,   // 注册 Vuex
+  render: h => h(App)  // 渲染根组件
+}).$mount('#app');  // 挂载 Vue 实例到 id 为 app 的 DOM 元素上
+```
