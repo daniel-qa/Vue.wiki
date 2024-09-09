@@ -23,7 +23,7 @@ Vue.version
 
 **package.json** 文件或命令行工具查看项目中使用的其他依赖项和套件。
 
-在 dependencies 和 devDependencies 部分，你可以找到所有的项目依赖项和开发依赖项。例如：
+**在 dependencies 和 devDependencies 部分**，你可以找到所有的**项目依赖项和开发依赖项**。例如：
 
 ```
 "dependencies": {
