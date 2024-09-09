@@ -1,5 +1,25 @@
 # vue 入口文件
 
+* **../src/main.js**
+
+```
+import './css/site.css'
+import './css/less-variable.less'
+import { app } from './boot-app'
+
+app.$mount('#app')
+```
+
+import { app } from './boot-app':
+
+这行代码从 boot-app 模块导入了一个名为 app 的对象或组件。通常情况下，这会是一个 Vue 实例或 Vue 根组件。boot-app 可能是包含 Vue 应用程序配置和初始化逻辑的文件。
+app.$mount('#app'):
+
+这行代码将 Vue 实例或根组件挂载到 DOM 元素上。#app 是一个 DOM 选择器，表示 Vue 应用将挂载到具有 id="app" 的元素上。通常，这个元素是在 index.html 文件中定义的，
+
+
+***
+
 ## 1. 找到入口文件
 
 在 Vue.js 项目中，**通常会有一个主入口文件（例如 main.js 或 index.js），它是 Vue 应用的启动点**。这个文件**通常位于项目的 src 目录中**。
