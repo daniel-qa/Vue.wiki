@@ -21,7 +21,7 @@ my-vue-app/
 
 ## 2. 查看 main.js 文件
 
-在 src/main.js 文件中，你通常会看到 Vue 实例的创建和应用挂载的代码。这是 Vue 应用程序的启动点。
+**在 src/main.js 文件中**，你通常会看到 Vue 实例的创建和应用挂载的代码。这是 Vue 应用程序的启动点。
 
 示例 main.js 文件
 
