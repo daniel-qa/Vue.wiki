@@ -51,4 +51,5 @@ services.AddCors(options =>
 });
 ```
 AddCors: 通过 IServiceCollection 的 AddCors 方法注册 CORS 服务。
+
 AddPolicy: 定义一个名为 MyAllowSpecificOrigins 的 CORS 策略。策略中指定了允许的源（WithOrigins）、允许的请求头（AllowAnyHeader）和允许的方法（AllowAnyMethod）。
