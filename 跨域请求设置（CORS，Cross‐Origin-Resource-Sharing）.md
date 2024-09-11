@@ -82,4 +82,4 @@ AllowAnyMethod: 允许任何 HTTP 方法。如果你想限制允许的方法，�
 
 AllowCredentials: 允许发送凭据（如 cookies 和 HTTP 认证信息）。默认为禁用，如果需要启用，可以使用 builder.AllowCredentials()。
 
-SetIsOriginAllowed: 允许动态确定哪些源可以访问。例如，你可以使用 builder.SetIsOriginAllowed(origin => origin.StartsWith("https://example.com")) 来只允许 https://example.com 下的子域。
+SetIsOriginAllowed: 允许动态确定哪些源可以访问。例如，你可以使用 **builder.SetIsOriginAllowed**(origin => origin.StartsWith("https://example.com")) 来只允许 https://example.com 下的子域。
