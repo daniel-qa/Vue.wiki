@@ -1,6 +1,8 @@
 # 提升 Visual Studo Run Debug 的速度
 
-如何使用 git.enabled
+## 關閉 git enable
+
+* 如何使用 git.enabled
 
 開啟設定檔：
 
