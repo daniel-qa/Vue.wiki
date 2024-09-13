@@ -2,6 +2,9 @@
 
 ## 關閉 git enable
 
+[#](https://learn.microsoft.com/zh-tw/visualstudio/version-control/git-settings?view=vs-2022)
+
+
 * 如何使用 git.enabled
 
 開啟設定檔：
