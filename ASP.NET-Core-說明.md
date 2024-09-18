@@ -16,7 +16,7 @@ ASP.NET Core 是一个开源的、跨平台的框架，用于构建现代 Web �
 
 ## 与 Vue.js 的关系
 
-Vue.js 是一个流行的 JavaScript 框架，专注于构建用户界面和单页应用（SPA）。将 ASP.NET Core 与 Vue.js 结合，可以实现前后端分离的开发模式，提升开发效率和用户体验。
+Vue.js 是一个流行的 JavaScript 框架，专注于构建用户界面和单页应用（SPA）。将 ASP.NET Core 与 Vue.js 结合，可以**实现前后端分离的开发模式，提升开发效率和用户体验**。
 
 API 交互：ASP.NET Core 可以作为后端，提供 RESTful API，Vue.js 则通过 Axios 等库与这些 API 进行数据交互。前端可以动态获取和展示数据，实现流畅的用户体验。
 
