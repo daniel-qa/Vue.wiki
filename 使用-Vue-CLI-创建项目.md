@@ -49,13 +49,36 @@ h1 {
 </style>
 ```
 
+修改 App.vue
 
+在 src/App.vue 中引入 Index.vue 组件并使用它：
 
-* 总结
+```
+<template>
+  <div id="app">
+    <Index />
+  </div>
+</template>
 
-在没有构建工具的情况下，你可以直接在 index.html 中编写 Vue 组件。
+<script>
+import Index from './components/Index.vue';
 
-**为了更好地利用 Vue 的特性，建议使用 Vue CLI 来管理和构建项目**。如果你有更多问题或需要帮助，请随时告诉我！
+export default {
+  name: 'App',
+  components: {
+    Index
+  }
+};
+</script>
 
+<style>
+/* 全局样式 */
+</style>
+```
 
+启动开发服务器
+在项目目录中，使用以下命令启动开发服务器：
 
+```
+npm run serve
+```
