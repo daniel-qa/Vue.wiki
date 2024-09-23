@@ -1,7 +1,7 @@
 # 發送 API 請求並處理其回應
 
 
-**proxy.$api.getUserdatas(data).then((res) => { ... })** 
+* **proxy.$api.getUserdatas(data).then((res) => { ... })** 
 
 這段代碼的格式是用來發送 API 請求並處理其回應的。以下是對這種用法的簡單說明以及範例：
 
