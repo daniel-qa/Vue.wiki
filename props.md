@@ -32,7 +32,6 @@ export default {
 2. 在子組件中定義 props
 在子組件中，使用 props 選項來定義接收的參數。例如：
 
-vue
 ```
 <template>
   <div>
