@@ -52,6 +52,7 @@ my-vue-app/
 ```
 
 3. 启动 http-server
+
 在 my-vue-app 目录下，运行 http-server：
 
 ```
@@ -60,7 +61,7 @@ http-server
 
 4. 访问项目
 
-在浏览器中访问 http://localhost:8080（或你终端显示的其他端口），你应该能够看到 index.vue 组件的内容。
+在浏览器中访问 http://localhost:8080 （或你终端显示的其他端口），你应该能够看到 index.vue 组件的内容。
 
 ***
 
