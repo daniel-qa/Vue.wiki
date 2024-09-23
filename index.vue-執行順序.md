@@ -2,14 +2,19 @@
 
 在这段 Vue 3 代码中，执行顺序可以分为几个主要步骤。以下是大致的执行顺序：
 
-组件初始化：
+## 组件初始化：
 
-组件被创建时，<template> 中的内容会被解析和渲染。
-script setup 中的代码会被执行。
-导入和引用：
+组件被创建时，**<template> 中的内容会被解析和渲染**。
+
+**script setup 中的代码会被执行**。
+
+
+## 导入和引用：
 
 导入所需的 Vue 函数、Element Plus 组件、路由和 Vuex 存储等。
-获取当前组件实例 getCurrentInstance()。
+
+**获取当前组件实例 getCurrentInstance()**。
+
 响应式状态定义：
 
 使用 ref 和 reactive 定义响应式状态，如 transmitModel、searchvalue、searchRecordsArr 等。
