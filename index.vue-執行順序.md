@@ -13,7 +13,6 @@
 my-vue-app/
 ├── index.html
 └── index.vue
-
 ```
 2. 编写 index.html
 
