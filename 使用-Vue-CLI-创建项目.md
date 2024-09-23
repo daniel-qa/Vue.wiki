@@ -12,6 +12,8 @@ cd my-vue-app
 npm run serve
 ```
 
+> npm install -g @vue/cli 是全局安装 Vue CLI。这意味着 Vue CLI 将被安装到你的系统中，可以在任何目录中使用，而不是仅限于当前文件夹。
+
 然后**在 src/components 目录下创建 Index.vue 文件**，使用上面的 .vue 代码。
 
 * 总结
