@@ -1,21 +1,25 @@
 # index.vue 執行順序
 
-```
-如果你只有一个 index.vue 文件，并想使用 http-server 来显示它，通常需要将 Vue 组件编译为一个 HTML 页面，因为 Vue 组件不能直接在浏览器中运行。以下是具体步骤：
+## 基本 index.vue 
+
+* 如果你只有一个 index.vue 文件，并想使用 http-server 来显示它，通常需要将 Vue 组件编译为一个 HTML 页面，因为 Vue 组件不能直接在浏览器中运行。以下是具体步骤：
+
 
 1. 创建一个简单的 Vue 项目
+
 如果你还没有项目，可以手动创建一个简单的结构：
 
+```
 my-vue-app/
 ├── index.html
 └── index.vue
 
-
+```
 2. 编写 index.html
+
 在 index.html 中引入 Vue 和你的 index.vue 组件。以下是一个简单的示例：
 
-html
-複製程式碼
+```
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -47,7 +51,21 @@ html
 </body>
 </html>
 ```
+
+3. 启动 http-server
+在 my-vue-app 目录下，运行 http-server：
+
+```
+http-server
+```
+
+4. 访问项目
+
+在浏览器中访问 http://localhost:8080（或你终端显示的其他端口），你应该能够看到 index.vue 组件的内容。
+
 ***
+
+## index.vue 執行順序
 
 下面是一个基本的 Vue 2 组件的 .vue 示例，并描述了执行顺序。
 
