@@ -51,7 +51,7 @@ h1 {
 
 修改 App.vue
 
-在 src/App.vue 中引入 Index.vue 组件并使用它：
+**在 src/App.vue 中引入 Index.vue 组件并使用它**：
 
 ```
 <template>
