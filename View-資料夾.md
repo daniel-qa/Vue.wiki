@@ -75,3 +75,7 @@ const router = createRouter({
   routes,
 });
 ```
+
+* 總結
+
+**views 資料夾是組織不同頁面和視圖的重要地方，將每個視圖分開有助於代碼的可維護性和可讀性**。
