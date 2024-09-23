@@ -18,3 +18,30 @@ src/
 │   └── Contact.vue # 聯絡頁面
 └── App.vue        # 根組件
 ```
+
+* **使用範例**
+
+在 views 資料夾中，你可以這樣定義一個視圖組件：
+
+vue
+
+```
+<!-- src/views/Home.vue -->
+<template>
+  <div>
+    <h1>Welcome to the Home Page</h1>
+  </div>
+</template>
+
+<script>
+export default {
+  name: 'Home',
+}
+</script>
+
+<style scoped>
+h1 {
+  color: blue;
+}
+</style>
+```
