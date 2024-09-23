@@ -8,20 +8,23 @@
 
 **script setup 中的代码会被执行**。
 
-
 ## 导入和引用：
 
 导入所需的 Vue 函数、Element Plus 组件、路由和 Vuex 存储等。
 
 **获取当前组件实例 getCurrentInstance()**。
 
-响应式状态定义：
+## 响应式状态定义：
 
 使用 ref 和 reactive 定义响应式状态，如 transmitModel、searchvalue、searchRecordsArr 等。
 从 Vuex 存储中获取初始数据（如 transmitUser）。
-提供依赖：
 
-provide('transmitShow', transmitModel.value) 将 transmitModel 提供给子组件。
+
+## 提供依赖：
+
+**provide('transmitShow', transmitModel.value) 将 transmitModel 提供给子组件**。
+
+
 组件的生命周期：
 
 任何 watch 监听器或计算属性（如果有）将被初始化。
