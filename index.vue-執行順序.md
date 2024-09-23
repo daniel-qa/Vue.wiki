@@ -1,52 +1,97 @@
 # index.vue 執行順序
 
-在这段 Vue 3 代码中，执行顺序可以分为几个主要步骤。以下是大致的执行顺序：
+下面是一个基本的 Vue 2 组件的 .vue 示例，并描述了执行顺序。
 
-## 组件初始化：
-
-组件被创建时，**<template> 中的内容会被解析和渲染**。
-
-**script setup 中的代码会被执行**。
-
-## 导入和引用：
-
-导入所需的 Vue 函数、Element Plus 组件、路由和 Vuex 存储等。
-
-**获取当前组件实例 getCurrentInstance()**。
-
-## 响应式状态定义：
-
-使用 ref 和 reactive 定义响应式状态，如 transmitModel、searchvalue、searchRecordsArr 等。
-从 Vuex 存储中获取初始数据（如 transmitUser）。
+示例 .vue 文件
+vue
 
 
-## 提供依赖：
+```
+<template>
+  <div>
+    <h1>{{ title }}</h1>
+    <input v-model="searchTerm" placeholder="Search..." />
+    <button @click="performSearch">Search</button>
+    <ul>
+      <li v-for="item in searchResults" :key="item.id">{{ item.name }}</li>
+    </ul>
+  </div>
+</template>
 
-**provide('transmitShow', transmitModel.value) 将 transmitModel 提供给子组件**。
+<script>
+export default {
+  data() {
+    return {
+      title: 'Search Example',
+      searchTerm: '',
+      searchResults: []
+    };
+  },
+  methods: {
+    performSearch() {
+      // 模拟 API 请求
+      const results = [
+        { id: 1, name: 'Item 1' },
+        { id: 2, name: 'Item 2' },
+        { id: 3, name: 'Item 3' }
+      ];
+      this.searchResults = results.filter(item =>
+        item.name.toLowerCase().includes(this.searchTerm.toLowerCase())
+      );
+    }
+  },
+  mounted() {
+    console.log('Component is mounted.');
+  }
+};
+</script>
+
+<style scoped>
+h1 {
+  color: blue;
+}
+</style>
+```
+
+## 执行顺序
+
+* 1 . 组件初始化：
+
+Vue 解析 .vue 文件，准备挂载组件。
+
+* 2 .数据定义：
+
+data 函数执行，返回初始状态：
+title 为 "Search Example"
+searchTerm 为空字符串
+searchResults 为一个空数组
+
+* 3 .生命周期钩子：
+
+beforeCreate：数据未初始化，组件实例尚未创建。
+created：数据已初始化，但 DOM 尚未挂载。
+beforeMount：即将挂载到 DOM。
+mounted：组件已挂载，DOM 可以操作，输出 "Component is mounted." 到控制台。
+
+* 4 .用户交互：
+
+用户在输入框中输入内容，**v-model 绑定会自动更新 searchTerm**。
+
+* 5 . 方法调用：
 
 
-## 组件的生命周期：
+用户**点击 "Search" 按钮，触发 performSearch 方法**：
+模拟 API 请求，使用一个静态数组过滤结果。
+根据 searchTerm 更新 searchResults。
 
-任何 watch 监听器或计算属性（如果有）将被初始化。
-**mounted** 钩子（如果定义了）会在组件挂载后被调用。
+* 6 .数据更新与视图渲染：
 
-## 用户交互：
+当 searchResults 更新时，组件会重新渲染，显示匹配的结果。
 
-用户与 UI 进行交互，例如输入搜索内容、切换标签等。
-根据用户输入触发 seachSole() 方法。
+* 7 .样式应用：
 
-## 搜索功能：
+使用 scoped 样式，确保样式仅影响当前组件。
 
-在 seachSole 方法中，进行搜索逻辑，包括格式化输入、发起 API 请求、处理返回的数据等。
-数据更新与渲染：
+* 总结
 
-搜索结果更新后，响应式数据会导致视图重新渲染。
-
-## 记录管理：
-
-用户的搜索记录被管理和存储到 localStorage。
-
-## 组件的切换：
-
-根据 pageShow 状态的变化，在不同的视图之间切换。
-每个步骤中的函数调用和响应式数据的变化都会触发 Vue 的重新渲染机制，从而更新 UI。
+这个示例展示了 Vue 2 组件的基本结构和执行顺序。通过用户交互，组件状态和视图会动态更新。
