@@ -29,7 +29,7 @@ export default {
 </script>
 ```
 
-2. 在子組件中定義 props
+## 2. 在子組件中定義 props
 在子組件中，使用 props 選項來定義接收的參數。例如：
 
 ```
@@ -52,6 +52,6 @@ export default {
 </script>
 ```
 
-使用接收的 props
+## 3. 使用接收的 props
 
 在子組件的模板中，可以直接使用接收到的 props 進行渲染。
