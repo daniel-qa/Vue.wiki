@@ -14,7 +14,6 @@ npm run serve
 
 > npm install -g @vue/cli 是全局安装 Vue CLI。这意味着 Vue CLI 将被安装到你的系统。
 
-然后**在 src/components 目录下创建 Index.vue 文件**，
 
 项目的 src/components 目录下创建 Index.vue 文件，内容如下：
 
