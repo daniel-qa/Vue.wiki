@@ -4,7 +4,7 @@
 
 下面是一个完整的示例，展示如何使用 index.html 和 index.vue 组件。
 
-* 1. 项目结构
+* 1 . 项目结构
 
 ```
 my-vue-app/
@@ -12,7 +12,7 @@ my-vue-app/
 └── index.vue
 ```
 
-* 2. index.html
+* 2 . index.html
 这是你的主 HTML 文件，其中引入了 Vue 和你的 Vue 组件。
 
 ```
@@ -38,7 +38,7 @@ my-vue-app/
 </body>
 </html>
 ```
-3. index.vue
+* 3 . index.vue
 这是你的 Vue 组件，包含模板、脚本和样式。
 
 ```
@@ -73,7 +73,7 @@ h1 {
 </style>
 ```
 
-* 4. JavaScript 文件 app.js
+* 4 . JavaScript 文件 app.js
 在 app.js 中实例化 Vue 和注册组件。
 
 ```
@@ -91,13 +91,15 @@ new Vue({
 });
 ```
 
-* 5. 启动 http-server
+* 5 . 启动 http-server
 
 在 my-vue-app 目录下运行 http-server：
 
-```http-server```
+```
+http-server
+```
 
-* 6. 访问项目
+* 6 . 访问项目
 
 在浏览器中访问 http://localhost:8080 （或你终端显示的其他端口），你应该能看到 index.vue 组件的内容。
 
