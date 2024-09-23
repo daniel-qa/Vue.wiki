@@ -45,3 +45,33 @@ h1 {
 }
 </style>
 ```
+
+* **路由配置**
+
+在 router 資料夾中，你可以將這些視圖組件與路由相關聯：
+
+javascript
+```
+// src/router/index.js
+import { createRouter, createWebHistory } from 'vue-router';
+import Home from '../views/Home.vue';
+import About from '../views/About.vue';
+
+const routes = [
+  {
+    path: '/',
+    name: 'Home',
+    component: Home,
+  },
+  {
+    path: '/about',
+    name: 'About',
+    component: About,
+  },
+];
+
+const router = createRouter({
+  history: createWebHistory(),
+  routes,
+});
+```
