@@ -33,7 +33,7 @@ export default {
 在子組件中，使用 props 選項來定義接收的參數。例如：
 
 vue
-複製程式碼
+```
 <template>
   <div>
     <h1>{{ user.name }}</h1>
@@ -51,5 +51,8 @@ export default {
   }
 };
 </script>
-3. 使用接收的 props
+```
+
+使用接收的 props
+
 在子組件的模板中，可以直接使用接收到的 props 進行渲染。
