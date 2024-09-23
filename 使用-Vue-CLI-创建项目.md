@@ -53,6 +53,8 @@ h1 {
 
 **在 src/App.vue 中引入 Index.vue 组件并使用它**：
 
+> import Index from './components/Index.vue';
+
 ```
 <template>
   <div id="app">
