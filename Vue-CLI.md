@@ -58,3 +58,24 @@ vue add router
 npm run build
 ```
 这会生成一个优化后的生产构建版本，**通常在 dist 目录中**。
+
+
+
+# 项目目录结构说明
+
+- **node_modules/**：存放项目依赖的目录。
+- **public/**：包含静态文件，`index.html` 是应用的入口文件。
+- **src/**：存放源代码的目录。
+  - **assets/**：存放静态资源，如图片和样式。
+  - **components/**：存放可复用的 Vue 组件。
+  - **router/**：存放路由配置文件。
+  - **store/**：存放 Vuex 状态管理的配置文件。
+  - **views/**：存放视图组件，通常与路由对应。
+  - **App.vue**：根组件。
+  - **main.js**：应用的入口文件，初始化 Vue 实例。
+- **.env**：用于环境变量配置。
+- **.gitignore**：指定 Git 忽略的文件。
+- **babel.config.js**：Babel 的配置文件。
+- **package.json**：项目的元数据和依赖列表。
+- **README.md**：项目的说明文档。
+- **vue.config.js**：Vue CLI 的配置文件。
