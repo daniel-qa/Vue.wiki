@@ -1,4 +1,4 @@
-# 課程筆記
+# Vue Course
 
 [#](https://www.udemy.com/course/vuejs-from-beginner-to-professional/?couponCode=24T4MT90924B)
 
