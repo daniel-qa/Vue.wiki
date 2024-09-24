@@ -5,7 +5,7 @@
 
 * 1. 创建 app.js 文件
 
-在 src 目录下创建一个新的 JavaScript 文件 app.js，内容如下：
+在 src 目录下创建一个新的 JavaScript 文件 **app.js**，内容如下：
 
 ```
 // src/app.js
