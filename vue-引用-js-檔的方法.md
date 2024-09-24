@@ -62,8 +62,9 @@ export default {
 ***
 * 參考
 
-App.vue
+name 和 input 輸入框綁定，greeting 會呼叫 app.js 的 function greet(name)，並即時顯示改變值在面頁
 
+App.vue
 ```
 <template>
 
