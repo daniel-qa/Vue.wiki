@@ -1,5 +1,38 @@
 # props
 
+* 範例
+
+```
+<template>
+  <HelloWorld msg="Welcome to Your Vue.js App"/>
+</template>
+
+<script>
+  import HelloWorld from './components/HelloWorld.vue'
+</script>
+```
+
+HelloWorld.vue
+
+```
+<template>
+  <div class="hello">
+    <h1>{{ msg }}</h1>
+</template>
+
+script>
+export default {
+  name: 'HelloWorld',
+  props: {
+    msg: String
+  }
+}
+</script>
+```
+
+
+***
+
 在 Vue 中，參數的 mapping 通常是指如何**將父組件傳遞的 props 對應到子組件的資料或方法**。這個過程可以通過以下步驟來完成：
 
 ## 1. 在父組件中傳遞 props
