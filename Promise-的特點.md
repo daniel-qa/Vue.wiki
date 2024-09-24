@@ -57,6 +57,6 @@ myPromise
 
 **使用 catch() 方法处理失败的原因。**
 
-* 总结
+* **总结**
 
 **resolve 和 reject 是 Promise 中的关键方法，用于改变 Promise 的状态和传递结果或错误信息。**
