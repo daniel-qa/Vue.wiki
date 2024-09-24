@@ -35,13 +35,13 @@ export default {
 
 1. <HelloWorld ... />
 
-组件名：HelloWorld 是你定义的子组件，通常在父组件中引入并使用。
+> 组件名：HelloWorld 是你定义的子组件，通常在父组件中引入并使用。
 
 2. msg="Welcome to Your Vue.js App"
 
-属性（Prop）：这里通过 msg 属性向 HelloWorld 组件传递了一个字符串 "Welcome to Your Vue.js App"。这个字符串可以在 HelloWorld 组件内使用。
+> 属性（Prop）：这里通过 msg 属性向 HelloWorld 组件传递了一个字符串 "Welcome to Your Vue.js App"。这个字符串可以在 HelloWorld 组件内使用。
 
-类型：在 HelloWorld 组件中，你需要定义 props 以接收这个值。
+> 类型：在 HelloWorld 组件中，你需要定义 props 以接收这个值。
 
 ***
 
