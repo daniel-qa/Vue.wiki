@@ -1,7 +1,13 @@
 # vue 基本格式
 
-
 ```
+<template>
+  <div>
+    <!-- 这里是 HTML 结构 -->
+    <h1>{{ message }}</h1>
+  </div>
+</template>
+
 <script>
 export default {
   data() {
