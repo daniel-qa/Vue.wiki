@@ -2,7 +2,7 @@
 
 ## Promise 的特点
 
-* 内置：Promise 是 ECMAScript 6（ES6）引入的标准功能，所有现代浏览器和 Node.js 环境都原生支持它。
+* 内置：Promise 是 ECMAScript 6（ES6）引入的标准功能，所有**现代浏览器和 Node.js 环境都原生支持它**。
 
 * 状态管理：Promise 有三种状态：**待定（Pending）、已解决（Fulfilled）、已拒绝（Rejected）**。
 
