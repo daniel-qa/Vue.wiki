@@ -1,5 +1,7 @@
 # vue 基本格式
 
+template 和 script
+
 ```
 <template>
   <div>
