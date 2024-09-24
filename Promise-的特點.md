@@ -50,3 +50,13 @@ myPromise
 * **resolve(value)：用于将 Promise 的状态从“待定”（Pending）更改为“已解决”（Fulfilled），并将 value 作为成功的结果传递下去**。
 
 * **reject(reason)：用于将 Promise 的状态从“待定”（Pending）更改为“已拒绝”（Rejected），并将 reason 作为失败的原因传递下去**。
+
+* 处理结果：
+
+**使用 then() 方法处理成功的结果。**
+
+**使用 catch() 方法处理失败的原因。**
+
+* 总结
+
+**resolve 和 reject 是 Promise 中的关键方法，用于改变 Promise 的状态和传递结果或错误信息。**
