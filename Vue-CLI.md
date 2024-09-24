@@ -61,7 +61,7 @@ npm run build
 
 
 
-# 项目目录结构说明
+## 專案目錄結構
 
 - **node_modules/**：存放项目依赖的目录。
 - **public/**：包含静态文件，`index.html` 是应用的入口文件。
