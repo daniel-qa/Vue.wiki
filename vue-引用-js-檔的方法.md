@@ -57,4 +57,63 @@ export default {
 
 在 Vue 组件中，**export default { data() { ... } }** 是用来定义组件的一个标准方式。
 
-通常，它会与 Vue 的其他部分（如模板和样式）放在同一个 .vue 文件中。这样可以使组件更具可维护性和模块化。以下是如何组织这些内容的示例：
+通常，它会与 Vue 的其他部分（如模板和样式）放在同一个 .vue 文件中。这样可以使组件更具可维护性和模块化。
+
+***
+* 參考
+
+App.vue
+
+```
+<template>
+
+  <div id="app">
+    <h1>{{ greeting }}</h1>
+    <input v-model="name" placeholder="Enter your name" />    
+  </div>
+
+  <img alt="Vue logo" src="./assets/logo.png">
+  <HelloWorld msg="Welcome to Your Vue.js App"/>
+</template>
+
+<script>
+import HelloWorld from './components/HelloWorld.vue'
+import { greet } from './app'; // 导入 greet 函数
+
+export default {
+  name: 'App',
+  components: {
+    HelloWorld
+  },
+  data() {
+	  return {
+		name: '',
+	  };
+	  },
+  computed: {
+	  greeting() {
+		return greet(this.name); // 计算问候信息
+	  },
+  },
+}
+</script>
+
+<style>
+#app {
+  font-family: Avenir, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-align: center;
+  color: #2c3e50;
+  margin-top: 60px;
+}
+</style>
+```
+
+```
+// src/app.js
+export function greet(name) {
+    return `Hello, ${name}!`;
+}
+```
+
