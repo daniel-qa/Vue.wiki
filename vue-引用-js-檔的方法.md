@@ -16,11 +16,10 @@ export function greet(name) {
 
 * 2. 修改 App.vue 组件
 
+> import { greet } from './app'; // 导入 greet 函数
+
 在 src/App.vue 文件中，你需要导入 app.js，并在组件中使用这个功能。以下是修改后的 App.vue 示例：
 
-```
-import { greet } from './app'; // 导入 greet 函数
-```
 
 ```
 <template>
