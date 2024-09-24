@@ -43,7 +43,7 @@ npm run serve
 
 ## 添加插件
 
-使用 Vue CLI 可以方便地添加插件，比如 **Vue Router 或 Vuex**：
+使用 Vue CLI 可以方便地添加插件，比如 **Vue Router 或 Vuex**：(專案目錄下)
 
 ```
 vue add router
