@@ -41,3 +41,12 @@ myPromise
 ## 总结
 
 **Promise 是 JavaScript 的一部分，用于处理异步操作**。它并不是一个外部库或套件，而是语言本身的一种特性。
+
+
+***
+
+## resolve 和 reject
+
+* resolve(value)：用于**将 Promise 的状态从“待定”（Pending）更改为“已解决”（Fulfilled），并将 value 作为成功的结果传递下去**。
+
+* reject(reason)：用于**将 Promise 的状态从“待定”（Pending）更改为“已拒绝”（Rejected），并将 reason 作为失败的原因传递下去**。
