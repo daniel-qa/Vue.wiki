@@ -2,6 +2,7 @@
 
 * 範例
 
+App.vue
 ```
 <template>
   <HelloWorld msg="Welcome to Your Vue.js App"/>
@@ -30,6 +31,17 @@ export default {
 </script>
 ```
 
+这段代码是一个在 Vue 组件中使用子组件的示例，具体解释如下：
+
+1. <HelloWorld ... />
+
+组件名：HelloWorld 是你定义的子组件，通常在父组件中引入并使用。
+
+2. msg="Welcome to Your Vue.js App"
+
+属性（Prop）：这里通过 msg 属性向 HelloWorld 组件传递了一个字符串 "Welcome to Your Vue.js App"。这个字符串可以在 HelloWorld 组件内使用。
+
+类型：在 HelloWorld 组件中，你需要定义 props 以接收这个值。
 
 ***
 
