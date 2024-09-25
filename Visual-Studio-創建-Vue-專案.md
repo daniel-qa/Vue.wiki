@@ -52,5 +52,4 @@ TypeScript 是微軟開發的網頁語言，一般使用 javascript 即可。
 debugger;
 
 await this.fetchData();
-
 ```
