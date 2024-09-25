@@ -26,3 +26,22 @@ TypeScript 是微軟開發的網頁語言，一般使用 javascript 即可。
   beforeMount：在挂载之前调用，此时虚拟 DOM 已生成，但尚未插入到实际 DOM 中。
 
   mounted：组件被挂载到 DOM 上时调用，此时可以访问 DOM 元素。
+
+## 一開始下中斷點
+
+```
+        created() {
+            // fetch the data when the view is created and the data is
+            // already being observed
+            this.fetchData();
+        },
+```
+```
+        methods: {
+            fetchData() {
+                this.post = null;
+                this.loading = true;
+
+                // Trigger the debugger here for inspection
+                debugger;
+```
