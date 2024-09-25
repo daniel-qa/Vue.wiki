@@ -45,3 +45,12 @@ TypeScript 是微軟開發的網頁語言，一般使用 javascript 即可。
                 // Trigger the debugger here for inspection
                 debugger;
 ```
+
+* 非同步下斷點
+
+```
+debugger;
+
+await this.fetchData();
+
+```
