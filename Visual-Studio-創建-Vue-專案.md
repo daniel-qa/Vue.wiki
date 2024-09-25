@@ -31,6 +31,8 @@ TypeScript 是微軟開發的網頁語言，一般使用 javascript 即可。
 
 ```
         created() {
+
+            debugger;
             // fetch the data when the view is created and the data is
             // already being observed
             this.fetchData();
