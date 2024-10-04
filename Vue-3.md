@@ -43,6 +43,7 @@ Vue 3 中，h 函数用于创建虚拟节点（VNode）, 可以**在 JavaScript 
 
 ```
 h(type, props, children)
+```
 type：可以是一个 HTML 标签名（如 'div'、'span'），也可以是一个组件对象。
 props：一个对象，包含传递给组件或元素的属性。
 ```
