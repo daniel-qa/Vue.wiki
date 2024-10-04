@@ -30,3 +30,16 @@ axios.post('/api/userdatas', data)
 ```
 npm install axios
 ```
+
+axios是一種HTTP的請求工具，也是Vue的作者尤雨溪推薦使用，比起ajax更為輕量，跟fetch一樣使用 promise物件，卻不限至瀏覽器，只需要短短幾行程式碼即可，寫法更加直覺，以下為官方表明特點。
+
+```
+從瀏覽器發出 XMLHttpRequests
+可以從 node.js 發出 http 請求
+支持 Promise API
+攔截請求和響應
+轉換請求和響應數據
+取消請求
+JSON 數據的自動轉換
+客戶端支持防止 XSRF
+```
