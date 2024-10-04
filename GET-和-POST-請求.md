@@ -88,8 +88,9 @@ axios.post('/signup', {
 當然除了get，post之外還有其他HTTP請求可以使用，使用方式也是大同小異，就是路由以及HTTP method的改變而已。
 
 ***
+## 攔截器 Interceptor
 
-## axios.interceptors.request.use
+> axios.interceptors.request.use
 
 **axios.interceptors.request.use 是 Axios 库中的一个方法，用于在请求发送之前拦截请求**。
 
