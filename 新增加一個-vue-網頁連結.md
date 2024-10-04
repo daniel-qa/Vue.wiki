@@ -51,4 +51,25 @@ createApp(App)
   .use(router)
   .mount('#app');
 ```
+## 4. 創建新頁面組件
 
+在 views 目錄中創建 NewPage.vue：
+
+```
+<template>
+  <div>
+    <h1>這是新頁面</h1>
+    <p>歡迎來到新頁面！</p>
+  </div>
+</template>
+
+<script>
+export default {
+  name: 'NewPage',
+};
+</script>
+
+<style scoped>
+/* 這裡可以添加樣式 */
+</style>
+```
