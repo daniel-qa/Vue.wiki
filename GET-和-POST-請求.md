@@ -49,7 +49,7 @@ JSON 數據的自動轉換
 ```
 <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
 ```
-* axios基本用法
+## axios基本用法
 
 * axios get方法
 
