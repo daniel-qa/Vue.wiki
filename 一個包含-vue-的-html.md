@@ -117,3 +117,12 @@
 </body>
 </html>
 ```
+
+* **說明**
+
+**return { sayHello, logMessage };** 这行代码将 sayHello 方法和 logMessage 变量暴露给组件的模板。这意味着在组件的模板中，你可以使用 {{ logMessage }} 来显示日志消息，或者使用 @click="sayHello" 来触发 sayHello 方法。
+
+**模板访问**：
+
+当你在组件的模板中使用 {{ logMessage }} 时，Vue 会自动查找 setup 函数返回的属性，从而能够访问和显示日志信息。
+通过 @click="sayHello" 触发按钮点击事件时，会调用 setup 函数中定义的 sayHello 方法。
