@@ -47,3 +47,5 @@ h(type, props, children)
 type：可以是一个 HTML 标签名（如 'div'、'span'），也可以是一个组件对象。
 
 props：一个对象，包含传递给组件或元素的属性。
+
+children：可以是一个 VNode、字符串或数组，表示子元素。
