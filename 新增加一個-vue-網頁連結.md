@@ -7,3 +7,34 @@
 ```
 npm install vue-router
 ```
+
+## 2. 設定路由
+
+在你的 Vue 應用中，創建一個路由配置文件（例如 router/index.js）：
+
+```
+import { createRouter, createWebHistory } from 'vue-router';
+import Home from '../views/Home.vue'; // 假設你的首頁
+import NewPage from '../views/NewPage.vue'; // 新的 Vue 網頁
+
+const routes = [
+  {
+    path: '/',
+    name: 'Home',
+    component: Home,
+  },
+  {
+    path: '/new-page',
+    name: 'NewPage',
+    component: NewPage,
+  },
+];
+
+const router = createRouter({
+  history: createWebHistory(process.env.BASE_URL),
+  routes,
+});
+
+export default router;
+
+```
