@@ -28,3 +28,10 @@ const increment = () => {
 };
 </script>
 ```
+
+## import { ref, h } from 'vue';
+
+
+响应式数据：ref 创建的响应式数据在模板中使用时会自动更新。
+
+虚拟节点：h 允许你在 JavaScript 中以编程的方式创建组件和元素，适用于需要动态生成的复杂情况。
