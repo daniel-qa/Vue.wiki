@@ -38,3 +38,11 @@ const increment = () => {
 
 
 Vue 3 中，h 函数用于创建虚拟节点（VNode）, 可以**在 JavaScript 直接构建组件和元素，而不需要依赖于模板**。
+
+### h 函数的基本语法如下：
+
+```
+h(type, props, children)
+type：可以是一个 HTML 标签名（如 'div'、'span'），也可以是一个组件对象。
+props：一个对象，包含传递给组件或元素的属性。
+```
