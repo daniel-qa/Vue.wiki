@@ -43,3 +43,29 @@ axios是一種HTTP的請求工具，也是Vue的作者尤雨溪推薦使用，�
 JSON 數據的自動轉換
 客戶端支持防止 XSRF
 ```
+
+* 引入CDN
+
+```
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+```
+* axios基本用法
+
+* axios get方法
+
+沒有參數時get請求
+
+```
+axios.get('https://example.com') // 放入要發出get請求網址
+  .then(function (response) {
+    // 當請求成功時
+    console.log(response);
+  })
+  .catch(function (error) {
+    // 請求失敗時
+    console.log(error);
+  })
+  .then(function () {
+    // 總是執行
+  });
+```
