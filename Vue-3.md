@@ -79,3 +79,9 @@ const app = document.getElementById('app');
 app.appendChild(renderCounter().el);
 </script>
 ```
+
+响应式：在这个例子中，count 是一个响应式变量，当它的值改变时，组件的视图会自动更新。
+
+使用 h 创建结构：我们使用 h 函数来创建一个 div，其中包含一个标题和一个按钮。按钮的点击事件会增加计数。
+
+在 JavaScript 中渲染：你可以在 JavaScript 中动态生成和操作 VNode，然后将其插入到 DOM 中。
