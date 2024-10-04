@@ -26,9 +26,7 @@ axios.post('/api/userdatas', data)
 
 `Axios` 是一个基于 Promise 的 HTTP 客户端，用于浏览器和 Node.js。它提供了一种易于使用的方式来发送 HTTP 请求。
 
-## 安装
-
-你可以通过 npm 或 yarn 安装 Axios：
-
-```bash
+* 安装
+```
 npm install axios
+```
