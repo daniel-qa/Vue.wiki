@@ -95,6 +95,4 @@ export default {
 <style scoped>
 /* 這裡可以添加樣式 */
 </style>
-
-
 ```
