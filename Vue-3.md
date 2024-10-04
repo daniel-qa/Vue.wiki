@@ -88,6 +88,7 @@ app.appendChild(renderCounter().el);
 
 
 * 優勢:
+
 与逻辑分离：通过使用 h 函数，你可以将组件的逻辑和结构分开，这在某些情况下会使代码更清晰。
 
 当需要在 JavaScript 中动态生成组件或元素时，很方便。
