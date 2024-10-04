@@ -73,3 +73,28 @@ export default {
 /* 這裡可以添加樣式 */
 </style>
 ```
+
+## 5. 在首頁新增連結
+
+在 Home.vue 中新增一個連結，點擊後將導航到新頁面：
+
+```
+<template>
+  <div>
+    <h1>首頁</h1>
+    <router-link to="/new-page">前往新頁面</router-link>
+  </div>
+</template>
+
+<script>
+export default {
+  name: 'Home',
+};
+</script>
+
+<style scoped>
+/* 這裡可以添加樣式 */
+</style>
+
+
+```
