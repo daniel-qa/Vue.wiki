@@ -86,3 +86,34 @@ axios.post('/signup', {
 ```
 
 當然除了get，post之外還有其他HTTP請求可以使用，使用方式也是大同小異，就是路由以及HTTP method的改變而已。
+
+***
+
+## axios.interceptors.request.use
+
+**axios.interceptors.request.use 是 Axios 库中的一个方法，用于在请求发送之前拦截请求**。
+
+这在修改请求配置、添加请求头（例如授权令牌）、日志记录或在请求发送前处理错误等场景中非常有用。
+
+下面是一个基本的示例：
+
+```
+import axios from 'axios';
+
+// 添加请求拦截器
+axios.interceptors.request.use(
+  config => {
+    // 在发送请求之前做些什么
+    config.headers.Authorization = 'Bearer your_token'; // 添加授权令牌
+    console.log('请求被拦截:', config);
+    return config; // 必须返回配置对象
+  },
+  error => {
+    // 请求错误时做些什么
+    console.error('请求错误:', error);
+    return Promise.reject(error); // 返回错误以便后续处理
+  }
+);
+```
+在这个示例中，我们在请求被发送之前添加了一个授权头，并在控制台中打印了请求配置。如果请求发生错误，也会进行相应的处理。
+
