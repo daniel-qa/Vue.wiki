@@ -36,5 +36,19 @@ const router = createRouter({
 });
 
 export default router;
+```
+
+## 3. 在主應用中使用路由
+
+在你的主應用入口文件（例如 main.js）中引入並使用 router： 
 
 ```
+import { createApp } from 'vue';
+import App from './App.vue';
+import router from './router';
+
+createApp(App)
+  .use(router)
+  .mount('#app');
+```
+
