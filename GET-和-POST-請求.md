@@ -90,3 +90,21 @@ axios.get('https://example.com', {
   });
 ```
 
+* axios post方法
+
+使用post請求，傳送name和eamil資料
+
+```
+axios.post('/signup', {
+    name: 'Joe',
+    email: 'joe94113@gmail.com'
+  })
+  .then(function (response) {
+    console.log(response);
+  })
+  .catch(function (error) {
+    console.log(error);
+});
+```
+
+當然除了get，post之外還有其他HTTP請求可以使用，使用方式也是大同小異，就是路由以及HTTP method的改變而已。
