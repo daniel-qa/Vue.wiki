@@ -85,3 +85,9 @@ app.appendChild(renderCounter().el);
 使用 h 创建结构：我们使用 h 函数来创建一个 div，其中包含一个标题和一个按钮。按钮的点击事件会增加计数。
 
 在 JavaScript 中渲染：你可以在 JavaScript 中动态生成和操作 VNode，然后将其插入到 DOM 中。
+
+
+* 優勢:
+与逻辑分离：通过使用 h 函数，你可以将组件的逻辑和结构分开，这在某些情况下会使代码更清晰。
+
+当需要在 JavaScript 中动态生成组件或元素时，很方便。
