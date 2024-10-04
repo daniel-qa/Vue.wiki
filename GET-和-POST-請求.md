@@ -69,3 +69,24 @@ axios.get('https://example.com') // 放入要發出get請求網址
     // 總是執行
   });
 ```
+
+* 有參數
+```
+axios.get('https://example.com', {
+    params: {
+      ID: 123
+    }
+}) // 幫你組合成https://example.com?ID=123
+  .then(function (response) {
+    // 當請求成功時
+    console.log(response);
+  })
+  .catch(function (error) {
+    // 請求失敗時
+    console.log(error);
+  })
+  .then(function () {
+    // 總是執行
+  });
+```
+
