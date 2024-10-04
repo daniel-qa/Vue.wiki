@@ -49,3 +49,33 @@ type：可以是一个 HTML 标签名（如 'div'、'span'），也可以是一�
 props：一个对象，包含传递给组件或元素的属性。
 
 children：可以是一个 VNode、字符串或数组，表示子元素。
+
+
+* 以下是一个使用 h 函数创建简单组件的示例：
+
+vue
+```
+<template>
+  <div id="app"></div>
+</template>
+
+<script setup>
+import { h, ref } from 'vue';
+
+const count = ref(0);
+
+const renderCounter = () => {
+  return h('div', { style: { textAlign: 'center' } }, [
+    h('h1', `计数: ${count.value}`),
+    h('button', {
+      onClick: () => count.value++,
+      style: { padding: '10px', fontSize: '16px' }
+    }, '增加')
+  ]);
+};
+
+// 将生成的 VNode 渲染到 #app
+const app = document.getElementById('app');
+app.appendChild(renderCounter().el);
+</script>
+```
