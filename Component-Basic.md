@@ -50,3 +50,34 @@ app.component('runoob', {
 app.mount('#app')
 </script>
 ```
+
+* 正常版本 ( 有完整 Header Body
+
+```
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vue 示例</title>    
+	<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+</head>
+<body>
+    <div id="app">
+        <runoob></runoob>
+    </div>
+    
+    <script>
+    // 创建一个Vue 应用
+    const app = Vue.createApp({});
+    
+    // 定义一个名为 runoob的新全局组件
+    app.component('runoob', {
+        template: '<h1>自定义组件!</h1>'
+    });
+    
+    app.mount('#app');
+    </script>
+</body>
+</html>
+```
