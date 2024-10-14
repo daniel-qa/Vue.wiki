@@ -108,3 +108,4 @@ app.component('button-counter', {
 app.mount('#app')
 </script>
 ```
+> 注意：template 中 ` 是反引号，不是单单引号 '。
