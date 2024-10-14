@@ -1,5 +1,7 @@
 # Component Basic
 
+vue3 cdn ```<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script> ```
+
 一个应用需要被挂载到一个 DOM 元素中。
 
 以下实例我们将 Vue 应用挂载到 <div id="app"></div>,应该传入 #app：
