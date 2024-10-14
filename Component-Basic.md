@@ -18,3 +18,9 @@ app.component('my-component-name', {
   /* ... */
 })
 ```
+
+我们可以使用以下方式来调用组件：
+
+```
+<my-component-name></my-component-name>
+```
