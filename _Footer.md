@@ -3,7 +3,7 @@
 
 * [Vue 3](https://github.com/daniel-qa/Vue/wiki/Vue-3)
 
-* [Vue Components][https://github.com/daniel-qa/Vue/wiki/Vue-Components]
+* [Vue Components](https://github.com/daniel-qa/Vue/wiki/Vue-Components)
 
 * [觀念](https://github.com/daniel-qa/Vue/wiki/%E8%A7%80%E5%BF%B5)
 
