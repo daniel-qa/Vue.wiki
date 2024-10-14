@@ -1,6 +1,6 @@
 # Component Basic
 
-vue3 cdn ```<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script> ```
+vue3 CDN: ```<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script> ```
 
 一个应用需要被挂载到一个 DOM 元素中。
 
@@ -25,4 +25,28 @@ app.component('my-component-name', {
 
 ```
 <my-component-name></my-component-name>
+```
+
+
+* 精簡版本(沒有 html Header Body)
+
+```
+<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+
+<div id="app">
+    <runoob></runoob>
+</div>
+ 
+<script>
+	
+// 创建一个Vue 应用
+const app = Vue.createApp({})
+ 
+// 定义一个名为 runoob的新全局组件
+app.component('runoob', {
+    template: '<h1>自定义组件!</h1>'
+})
+ 
+app.mount('#app')
+</script>
 ```
