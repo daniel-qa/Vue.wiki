@@ -1,6 +1,12 @@
 # Element Plus [#](https://element-plus.org/en-US/component/checkbox.html)
 
-* demo
+* Element Plus CDN
+```
+  <link rel="stylesheet" href="https://unpkg.com/element-plus/dist/index.css">
+  <script src="https://unpkg.com/element-plus/dist/index.full.js"></script>
+```
+
+* Demo
 
 ```
 <!DOCTYPE html>
