@@ -13,8 +13,9 @@ icon: 指定网页的图标（favicon）。
 
 ```
 <link rel="icon" href="favicon.ico">
-preload: 用于在页面加载时预加载某些资源，以提高性能。
 ```
+preload: 用于在页面加载时预加载某些资源，以提高性能。
+
 
 ``<link rel="preload" href="image.jpg" as="image">
 alternate: 用于指定一个替代的资源，例如不同语言的版本或 RSS 源。
