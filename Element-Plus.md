@@ -5,6 +5,10 @@
   <link rel="stylesheet" href="https://unpkg.com/element-plus/dist/index.css">
   <script src="https://unpkg.com/element-plus/dist/index.full.js"></script>
 ```
+```
+  app.use(ElementPlus); // 使用 Element Plus
+  app.mount('#app');
+```
 
 * Demo
 
