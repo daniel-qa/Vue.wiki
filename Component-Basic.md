@@ -51,7 +51,7 @@ app.mount('#app')
 </script>
 ```
 
-* 正常版本 ( 有完整 Header Body
+* 正常版本 ( 有完整 Header Body )
 
 ```
 <!DOCTYPE html>
