@@ -2,4 +2,4 @@
 
 * [Basic](https://github.com/daniel-qa/Vue/wiki/Component-Basic)
 
-* [element Plus]](https://github.com/daniel-qa/Vue/wiki/Element-Plus)
+* [Element Plus](https://github.com/daniel-qa/Vue/wiki/Element-Plus)
