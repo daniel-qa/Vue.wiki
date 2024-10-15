@@ -70,6 +70,10 @@
 
 ### 拆開:一個 HTML 檔，一個 Vue 檔
 
+index.html 是首先被解析的。
+
+app.js 在解析到 <script> 标签时被加载和执行。
+
 * index.html
 
 ```
