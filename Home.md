@@ -19,3 +19,4 @@ npx http-server  //簡單查看靜態文件或簡單項目，無需配置。
 
  Element UI
 
+ https://element-plus.org/en-US/component/checkbox.html
