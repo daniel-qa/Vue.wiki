@@ -1,10 +1,9 @@
 
-[Vue 实例选项](https://www.runoob.com/vue3/vue-ref-options.html)
+# [Vue 实例选项](https://www.runoob.com/vue3/vue-ref-options.html)
 
-Vue 实例选项
-Vue 中的选项是使用 Options API 时在 Vue 实例上可用的不同选项。
+ Vue 中的选项是使用 Options API 时在 Vue 实例上可用的不同选项。
 
-Vue 实例的一些常见选项：
+## Vue 实例的一些常见选项：
 
 el - 指定 Vue 实例挂载的 DOM 元素。如果不提供，则 Vue 实例不会自动挂载。
 
