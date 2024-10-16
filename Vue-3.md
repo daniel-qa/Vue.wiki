@@ -3,7 +3,7 @@
 ## const { createApp } = Vue;
 
 ```
-这一行代码 const { createApp } = Vue; 是用来从 Vue.js 库中解构出 createApp 方法。下面是更详细的解释：
+这一行代码 const { createApp } = Vue; 是用来从 Vue.js 库中解构出 createApp 方法。
 
 解构赋值：这段代码使用了解构赋值的语法，从 Vue 对象中提取出 createApp 方法。这样，你可以直接使用 createApp 而不需要每次都写 Vue.createApp。
 
