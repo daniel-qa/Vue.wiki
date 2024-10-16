@@ -10,6 +10,11 @@
   app.mount('#app');
 ```
 
+***
+
+* el-checkbox-group
+
+
 ## Demo
 
 ### 一個 HTML 檔
