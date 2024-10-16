@@ -2,7 +2,9 @@
 
 ## Router 模式
 
-**Hash 模式**：如果你的路由使用 hash 模式（例如 Vue Router 的默认模式），那么路由前面会加 #。这在 URL 中的格式是 http://example.com/#/route。这个模式的优点是可以在不配置服务器的情况下使用，因为它不会向服务器发送请求。
+**Hash 模式**：如果你的路由使用 hash 模式（例如 Vue Router 的默认模式），那么路由前面会加 #。这在 URL 中的格式是 http://example.com/#/route。
+
+这个模式的优点是可以在不配置服务器的情况下使用，因为它不会向服务器发送请求。
 
 **History 模式**：如果使用的是 history 模式，URL 中则不会包含 #，而是以 http://example.com/route 的形式出现。这个模式需要服务器支持，以便在用户刷新页面时正确处理路由。
 
