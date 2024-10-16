@@ -1,5 +1,5 @@
 
-# [Vue 实例选项](https://www.runoob.com/vue3/vue-ref-options.html)
+* [Vue 实例选项](https://www.runoob.com/vue3/vue-ref-options.html)
 
  Vue 中的选项是使用 Options API 时在 Vue 实例上可用的不同选项。
 
