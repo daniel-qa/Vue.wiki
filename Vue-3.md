@@ -1,5 +1,17 @@
 # Vue 3
 
+## const { createApp } = Vue;
+
+```
+这一行代码 const { createApp } = Vue; 是用来从 Vue.js 库中解构出 createApp 方法。下面是更详细的解释：
+
+解构赋值：这段代码使用了解构赋值的语法，从 Vue 对象中提取出 createApp 方法。这样，你可以直接使用 createApp 而不需要每次都写 Vue.createApp。
+
+createApp 方法：createApp 是 Vue 3 中用于创建 Vue 应用实例的方法。通过调用 createApp，你可以将你的组件和应用逻辑绑定到特定的 HTML 元素上。
+
+简化代码：使用解构赋值可以让代码更加简洁，提高可读性。
+```
+
 ## **< script setup >**
 
 < script setup > 是 Vue 3 中引入的一种新的语法，可以**更简洁地编写组件的逻辑**。
