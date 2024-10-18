@@ -30,6 +30,36 @@ const app = {
 Vue.createApp(app).mount('#app')
 </script>
 ```
+* key - vaule
+
+```
+<div id="app">
+  <ul>
+    <li v-for="(value, key) in object">
+    {{ key }} : {{ value }}
+    </li>
+  </ul>
+</div>
+ 
+<script>
+const app = {
+  data() {
+    return {
+      object: {
+        name: '菜鸟教程',
+        url: 'http://www.runoob.com',
+        slogan: '学的不仅是技术，更是梦想！'
+      }
+    }
+  }
+}
+ 
+Vue.createApp(app).mount('#app')
+</script>
+```
+
+
+***
 
 * template
 
