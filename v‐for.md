@@ -30,3 +30,29 @@ const app = {
 Vue.createApp(app).mount('#app')
 </script>
 ```
+
+* template
+
+使用 <template>
+
+```
+<ul>
+  <template v-for="site in sites">
+    <li>{{ site.text }}</li>
+    <li>--------------</li>
+  </template>
+</ul>
+```
+
+不使用 <template>
+
+如果直接写成这样，将会导致语法错误：
+
+```
+<ul>
+  <li v-for="site in sites">{{ site.text }}</li>
+  <li>--------------</li> <!-- 这样是不允许的 -->
+</ul>
+```
+使用 <template> 可以在循环中包裹多个元素，而不增加额外的 DOM 元素。
+在需要进行条件渲染或循环渲染的场合，<template> 是非常有用的工具。
