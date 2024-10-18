@@ -5,7 +5,7 @@ prop 是子组件用来接受父组件传递过来的数据的一个自定义属
 
 **父组件的数据需要通过 props 把数据传给子组件**，**子组件需要显式地用 props 选项声明 "prop"**：
 
-Prop 实例
+**Prop 实例**
 ```
 <div id="app">
   <site-name title="Google"></site-name>
@@ -24,3 +24,4 @@ app.component('site-name', {
 app.mount('#app')
 </script>
 ```
+**注意**：template 中 ` 是反引号，不是单单引号 '。
