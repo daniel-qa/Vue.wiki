@@ -33,6 +33,8 @@ Vue.createApp(app).mount('#app')
 
 * template
 
+> template 可以把想要加入元件加入迴圈中
+
 使用 <template>
 
 ```
