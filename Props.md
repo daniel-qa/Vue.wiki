@@ -1,6 +1,6 @@
 https://www.runoob.com/vue3/vue3-syntax.html
 
-* Prop
+* Props
 
 
 prop 是子组件用来接受父组件传递过来的数据的一个自定义属性。
