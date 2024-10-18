@@ -27,3 +27,48 @@ app.mount('#app')
 </script>
 ```
 **注意**：template 中 ` 是反引号，不是单单引号 '。
+
+* 事件
+
+**子组件通过 $emit 触发事件，父组件可以监听这些事件**。
+
+实例
+
+```
+<div id="app">
+  <button-counter @increment="incrementTotal"></button-counter>
+  <p>Total clicks: {{ total }}</p>
+</div>
+
+<script>
+  const app = createApp({
+    data() {
+      return {
+        total: 0
+      };
+    },
+    methods: {
+      incrementTotal() {
+        this.total++;
+      }
+    }
+  });
+
+  app.component('button-counter', {
+    template: '<button @click="increment">You clicked me {{ count }} times.</button>',
+    data() {
+      return {
+        count: 0
+      };
+    },
+    methods: {
+      increment() {
+        this.count++;
+        this.$emit('increment');
+      }
+    }
+  });
+
+  app.mount('#app');
+</script>
+```
