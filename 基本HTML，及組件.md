@@ -15,7 +15,6 @@
 </html>
 ```
 
-p.s ```    <meta name="viewport" content="width=device-width, initial-scale=1.0">``` 適用不同裝置顯示
 
 ## 組件
 
@@ -52,5 +51,12 @@ const HelloWorld = {
 const app = createApp(HelloWorld);
 app.mount('#app');
 ```
+
+
+p.s 適用不同裝置顯示: 
+
+```
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+``` 
 
 
