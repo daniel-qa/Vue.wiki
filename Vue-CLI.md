@@ -1,5 +1,23 @@
 # Vue CLI 
 
+```
+npm install -g @vue/cli
+```
+
+```
+vue create my-project
+```
+
+```
+npm run serve   //適合開發 vue.js 應用，支持熱重載。
+
+npx http-server  //簡單查看靜態文件或簡單項目，無需配置。
+```
+
+
+
+***
+
 Vue CLI 是一个强大的工具，**用于快速创建和管理 Vue.js 应用程序**。它提供了一种**现代的前端开发体验**，使得开发者能**够轻松搭建、配置和管理项目**。
 
 
