@@ -66,13 +66,13 @@ v-for 循环出列表，v-if 设置选中值：
 
 ```
 <div id="app">
-   <select @change="changeVal($event)" v-model="selOption">
-      <template v-for="(site,index) in sites" :site="site" :index="index" :key="site.id">
-         <!-- 索引为 1 的设为默认值，索引值从0 开始-->
-         <option v-if = "index == 1" :value="site.name" selected>{{site.name}}</option>
-         <option v-else :value="site.name">{{site.name}}</option>
-      </template>
-   </select>
+
+    <select @change="changeVal($event)" v-model="selOption">
+	<option v-for="(site, index) in sites" :key="site.id" :value="site.name">
+	{{ site.name }}
+	</option>
+    </select>  
+	
    <div>您选中了:{{selOption}}</div>
 </div>
  
