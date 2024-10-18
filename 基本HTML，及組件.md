@@ -14,7 +14,7 @@
 </body>
 </html>
 ```
-
+script 要包在 body 中
 
 ## 組件
 
