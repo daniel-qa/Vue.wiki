@@ -5,8 +5,5 @@
 * [Vue cli](https://github.com/daniel-qa/Vue/wiki/Vue-CLI) 
 
 
-* UI 套件
 
- Element UI
-
- https://element-plus.org/en-US/component/checkbox.html
+* [Element UI](https://element-plus.org/en-US/component/checkbox.html)
