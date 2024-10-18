@@ -119,6 +119,34 @@ Vue.createApp(app).mount('#app')
 ></my-component>
 ```
 
+不自动将 item 注入到组件里的原因是，这会使得组件与 v-for 的运作紧密耦合。**明确组件数据的来源能够使组件在其他场合重复使用**。
+
+下面是一个简单的 todo 列表的完整例子：
+
+实例
+
+```
+<div id="todo-list-example">
+  <form v-on:submit.prevent="addNewTodo">
+    <label for="new-todo">Add a todo</label>
+    <input
+      v-model="newTodoText"
+      id="new-todo"
+      placeholder="E.g. Feed the cat"
+    />
+    <button>Add</button>
+  </form>
+  <ul>
+    <todo-item
+      v-for="(todo, index) in todos"
+      :key="todo.id"
+      :title="todo.title"
+      @remove="todos.splice(index, 1)"
+    ></todo-item>
+  </ul>
+</div>
+```
+
 ***
 
 * template
