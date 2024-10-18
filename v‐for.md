@@ -108,7 +108,7 @@ Vue.createApp(app).mount('#app')
 ```
 <my-component v-for="item in items" :key="item.id"></my-component>
 ```
-然而，任何数据都不会被自动传递到组件里，因为组件有自己独立的作用域。为了把迭代数据传递到组件里，我们要使用 props：
+然而，**任何数据都不会被自动传递到组件里，因为组件有自己独立的作用域**。**为了把迭代数据传递到组件里，我们要使用 props**：
 
 ```
 <my-component
