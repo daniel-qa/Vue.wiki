@@ -1,4 +1,21 @@
-# 單純組件套用
+## HTML 文件
+* index.html
+```
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vue 示例</title>
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <script src="./app.js" defer></script>
+</head>
+<body>
+    <div id="app"></div>
+</body>
+</html>
+```
+* 組件套用
 
 * app.js
 
@@ -33,21 +50,5 @@ const HelloWorld = {
 const app = createApp(HelloWorld);
 app.mount('#app');
 ```
-## HTML 文件
-* index.html
-```
-<!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vue 示例</title>
-    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
-    <script src="./app.js" defer></script>
-</head>
-<body>
-    <div id="app"></div>
-</body>
-</html>
-```
+
 
