@@ -101,8 +101,13 @@ Vue.createApp(app).mount('#app')
 </script>
 ```
 
+* 在组件上使用 v-for
 
+在自定义组件上，你可以像在任何普通元素上一样使用 v-for：
 
+```
+<my-component v-for="item in items" :key="item.id"></my-component>
+```
 
 ***
 
