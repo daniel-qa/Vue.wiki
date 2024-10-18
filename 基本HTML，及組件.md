@@ -51,7 +51,7 @@ const HelloWorld = {
 const app = createApp(HelloWorld);
 app.mount('#app');
 ```
-
+***
 
 p.s 適用不同裝置顯示: 
 
