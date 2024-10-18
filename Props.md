@@ -77,10 +77,11 @@ app.mount('#app')
 
 * const { createApp } = Vue;
 
->  destructuring assignment
 
 使用 Vue.createApp，行数不变，但稍显冗长。
 
 使用"解构赋值"：
 解构赋值占用一行，但后续调用更简洁。
+
+>  destructuring assignment
 
