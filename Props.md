@@ -30,6 +30,8 @@ app.mount('#app')
 
 * 事件
 
+> emit 的作用 就是子組件的 function 呼叫父組件的 function
+
 **子组件通过 $emit 触发事件，父组件可以监听这些事件**。
 
 实例
