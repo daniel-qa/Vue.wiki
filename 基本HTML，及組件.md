@@ -59,4 +59,19 @@ p.s 適用不同裝置顯示:
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 ``` 
 
+***
+
+```
+<script>
+const app = Vue.createApp({})
+ 
+app.component('site-name', {
+  props: ['title'],
+  template: `<h4>{{ title }}</h4>`
+})
+ 
+app.mount('#app')
+</script>
+```
+
 
