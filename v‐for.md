@@ -33,7 +33,7 @@ Vue.createApp(app).mount('#app')
 
 * template
 
-> template 可以把想額外加入的元件加入迴圈中
+> template 可以把想額外想加入的元件加入迴圈中
 
 使用 <template>
 
