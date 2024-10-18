@@ -1,13 +1,17 @@
 # Vue CLI 
 
+* 安裝
 ```
 npm install -g @vue/cli
 ```
+
+* 創建 vue cli 專案
 
 ```
 vue create my-project
 ```
 
+* 啟動 serve
 ```
 npm run serve   //適合開發 vue.js 應用，支持熱重載。
 
