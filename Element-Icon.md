@@ -13,6 +13,13 @@
 
 > import { ChatDotSquare } from '@element-plus/icons-vue'
 
+* 也要先安裝
+
+```
+# NPM
+$ npm install @element-plus/icons-vue
+```
+
 * 範例
 ```
 <button @click='handClick'>
