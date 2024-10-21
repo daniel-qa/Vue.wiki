@@ -30,3 +30,10 @@ $ npm install @element-plus/icons-vue
   新訊息推送功能
 </button>  
 ```
+
+* 範例
+```
+ <el-icon color="#409efc" class="no-inherit">
+     <Share />
+ </el-icon>
+```
