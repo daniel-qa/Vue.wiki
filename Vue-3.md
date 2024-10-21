@@ -16,6 +16,9 @@ createApp 方法：createApp 是 Vue 3 中用于创建 Vue 应用实例的方法
 
 ## **< script setup >**
 
+* [範例](https://github.com/daniel-qa/Vue/wiki/Vue3-Script-Setup)
+
+
 < script setup > 是 Vue 3 中引入的一种新的语法，可以**更简洁地编写组件的逻辑**。
 
 组件的逻辑会被更直接地定义在 <script setup> 块中，而**不需要使用 export default**
