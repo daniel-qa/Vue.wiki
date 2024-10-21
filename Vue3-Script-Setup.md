@@ -2,6 +2,7 @@
 
 用 vue cli 創建，然後使用 vue3 的 Script Setup，加入按鍵的 click function，和狀態顯示 message 
 
+App.vue
 ```
 <template>
   <img alt="Vue logo" src="./assets/logo.png">
