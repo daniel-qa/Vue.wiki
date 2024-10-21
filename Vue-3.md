@@ -20,6 +20,21 @@ createApp 方法：createApp 是 Vue 3 中用于创建 Vue 应用实例的方法
 
 * [範例 使用export default 的寫法](https://github.com/daniel-qa/Vue/wiki/%E7%AF%84%E4%BE%8B-%E4%BD%BF%E7%94%A8export-default-%E7%9A%84%E5%AF%AB%E6%B3%95)
 
+
+* handClick function 的寫法
+```
+const handClick =() =>{
+  alert('按鍵被點擊了!');
+  message.value='按鍵被點擊';  
+}
+```
+
+* 宣告變數的的寫法(具嚮應式)
+
+```
+const message = ref("按鍵未點擊");
+```
+
 < script setup > 是 Vue 3 中引入的一种新的语法，可以**更简洁地编写组件的逻辑**。
 
 **组件的逻辑会被更直接地定义在 <script setup> 块中，而不需要使用 export default**
