@@ -18,6 +18,7 @@
 作用：访问路由器实例。
 用途：用于进行路由导航和控制，例如编程式导航、重定向等。
 示例：可以用来调用 router.push()、router.replace() 等方法。
+```
 
 ```
 import { useRouter } from 'vue-router';
