@@ -34,3 +34,7 @@ const handleClick = () => {
 }
 </style>
 ```
+
+* 在 <script setup> 中，HelloWorld 组件会自动注册，因此不需要显式在 components 中声明
+
+* 组件名称通常由文件名决定，或者可以通过 Vue CLI 或其他工具进行设置。
