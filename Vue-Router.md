@@ -9,4 +9,4 @@ function skipcreated () {
 }
 ```
 
-* 要把 /home/createdpush 被定义在路由列表，路徑為 router/index.js
+* 要把 **/home/createdpush** 被定义在路由列表，路徑為 **router/index.js**
