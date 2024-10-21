@@ -13,7 +13,7 @@
 
 > import { ChatDotSquare } from '@element-plus/icons-vue'
 
-* 也要先安裝
+* 也要先安裝 icon 套件
 
 ```
 # NPM
