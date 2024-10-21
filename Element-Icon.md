@@ -20,7 +20,7 @@
 $ npm install @element-plus/icons-vue
 ```
 
-* 範例
+* 範例 
 ```
 <button @click='handClick'>
     <el-icon>
@@ -31,7 +31,7 @@ $ npm install @element-plus/icons-vue
 </button>  
 ```
 
-* 範例
+* 範例 (有參數)
 ```
  <el-icon color="#409efc" class="no-inherit">
      <Share />
