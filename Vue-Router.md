@@ -12,6 +12,8 @@
 
 * [useRouter() 和 useRoute()](https://github.com/daniel-qa/Vue/wiki/useRouter()-%E5%92%8C-useRoute())
 
+* [router 範例](https://github.com/daniel-qa/Vue/wiki/vue-router-%E7%AF%84%E4%BE%8B)
+
 ***
 
 * 點擊後路由新頁面
