@@ -14,6 +14,8 @@
 
 * [router 範例](https://github.com/daniel-qa/Vue/wiki/vue-router-%E7%AF%84%E4%BE%8B)
 
+* [带参数的动态路由匹配](https://github.com/daniel-qa/Vue/wiki/%E5%B8%A6%E5%8F%82%E6%95%B0%E7%9A%84%E5%8A%A8%E6%80%81%E8%B7%AF%E7%94%B1%E5%8C%B9%E9%85%8D)
+
 ***
 
 * 點擊後路由新頁面
