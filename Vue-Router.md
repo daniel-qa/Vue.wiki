@@ -1,7 +1,6 @@
-# Vue Router
+# Vue Router [#](https://router.vuejs.org/zh/guide/)
 
-https://router.vuejs.org/zh/guide/
-
+Vue Router 是 Vue 官方的客户端路由解决方案。
 
 客户端路由的作用是在单页应用 (SPA) 中将浏览器的 URL 和用户看到的内容绑定起来。当用户在应用中浏览不同页面时，URL 会随之更新，但页面不需要从服务器重新加载。
 
