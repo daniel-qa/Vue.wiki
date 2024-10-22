@@ -12,3 +12,5 @@
 * [Element UI](https://github.com/daniel-qa/Vue/wiki/Element-UI)
 
 * [元件盒](https://github.com/daniel-qa/Vue/wiki/%E5%85%83%E4%BB%B6%E7%9B%92)
+
+* [Vuex](https://github.com/daniel-qa/Vue/wiki/Vuex)
