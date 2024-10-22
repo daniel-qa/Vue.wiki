@@ -93,14 +93,15 @@ methods: {
 ```
 在这个方法中，调用了 **this.$store.commit('increment')，这会触发 Vuex Store 中的 increment mutation**：
 
-javascript
-複製程式碼
+```
 mutations: {
   increment (state) {
     state.count++
   }
 }
-在这个 mutation 中，state.count 的值增加 1。
+```
+
+**在这个 mutation 中，state.count 的值增加 1**。
 
 ***
 
