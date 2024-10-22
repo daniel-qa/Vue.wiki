@@ -27,6 +27,50 @@ Vuex 是專為 Vue.js 應用程式設計的狀態管理库。
 | **Modules**   | 將 Vuex store 拆分成更小的、可管理的模組。                                 |
 
 
+## Vuex 的基本使用範例
+
+```
+import Vue from 'vue'
+import Vuex from 'vuex'
+
+Vue.use(Vuex)
+
+const store = new Vuex.Store({
+  state: {
+    count: 0
+  },
+  mutations: {
+    increment (state) {
+      state.count++
+    }
+  }
+})
+
+new Vue({
+  store,
+  template: `
+    <div>
+      <p>You clicked button {{ count }} times.</p>
+      <button @click="increment">+</button>
+    </div>
+  `,
+  computed: {
+    count () {
+      return this.$store.state.count
+    }
+  },
+  methods: {
+    increment () {
+      this.$store.commit('increment')
+    }
+  }
+})
+```
+
+
+
+***
+
 ## 基本範例
 
 * 建立 store:
