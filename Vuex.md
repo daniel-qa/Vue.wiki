@@ -80,6 +80,28 @@ computed: {
 这个计算属性从 Vuex Store 的 state 中获取 count 的值。每当 state.count 发生变化时，computed 属性会自动更新，触发视图的重新渲染。
 
 
+* uex Store 的 mutations
+
+当用户点击按钮时，increment 方法被调用：
+
+```
+methods: {
+  increment () {
+    this.$store.commit('increment')
+  }
+}
+```
+在这个方法中，调用了 **this.$store.commit('increment')，这会触发 Vuex Store 中的 increment mutation**：
+
+javascript
+複製程式碼
+mutations: {
+  increment (state) {
+    state.count++
+  }
+}
+在这个 mutation 中，state.count 的值增加 1。
+
 ***
 
 ## 基本範例
