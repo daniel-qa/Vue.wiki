@@ -103,6 +103,10 @@ mutations: {
 
 **在这个 mutation 中，state.count 的值增加 1**。
 
+* 更新和传递值
+
+**当 count 的值通过 mutation 更新后，Vue 的响应式系统会自动检测到这个变化。由于 count 是在 computed 属性中引用的，Vue 会重新计算这个值，并更新视图**。
+
 ***
 
 ## 基本範例
