@@ -25,3 +25,81 @@ Vuex 是專為 Vue.js 應用程式設計的狀態管理库。
 | Actions   | Actions 可以包含任意異步操作，並最終**通過 commit mutation 來更新 state**。    |
 | Getters   | 可以從 state 中衍生出一些計算屬性，方便組件使用。                          |
 | Modules   | 將 Vuex store 拆分成更小的、可管理的模組。                                 |
+
+
+## 基本範例
+
+* 建立 store:
+
+```
+// store.js
+import { createStore } from 'vuex';
+
+const store = createStore({
+  state: {
+    count: 0
+  },
+  getters: {
+    getCount(state) {
+      return state.count;
+    }
+  },
+  mutations: {
+    increment(state) {
+      state.count++;
+    },
+    decrement(state) {
+      state.count--;
+    }
+  },
+  actions: {
+    increment({ commit }) {
+      commit('increment');
+    },
+    decrement({ commit }) {
+      commit('decrement');
+    }
+  }
+});
+
+export default store;
+```
+
+* 在 Vue 應用中使用 Vuex:
+
+```
+// main.js
+import { createApp } from 'vue';
+import App from './App.vue';
+import store from './store';
+
+const app = createApp(App);
+app.use(store);
+app.mount('#app');
+```
+
+* 在組件中使用 Vuex:
+
+vue
+```
+<template>
+  <div>
+    <p>Count: {{ count }}</p>
+    <button @click="increment">Increment</button>
+    <button @click="decrement">Decrement</button>
+  </div>
+</template>
+
+<script>
+import { mapState, mapActions } from 'vuex';
+
+export default {
+  computed: {
+    ...mapState(['count'])
+  },
+  methods: {
+    ...mapActions(['increment', 'decrement'])
+  }
+};
+</script>
+```
