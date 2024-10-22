@@ -66,7 +66,18 @@ new Vue({
   }
 })
 ```
+### 說明
 
+* 在 Vue 组件中，有一个 computed 属性定义了一个计算属性 count：
+
+```
+computed: {
+  count () {
+    return this.$store.state.count
+  }
+}
+```
+这个计算属性从 Vuex Store 的 state 中获取 count 的值。每当 state.count 发生变化时，computed 属性会自动更新，触发视图的重新渲染。
 
 
 ***
