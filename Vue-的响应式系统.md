@@ -25,15 +25,15 @@ Vue 的响应式系统是其核心特性之一，它使得数据变化能够自�
 
 结合你的示例，以下是 Vue 响应式系统如何处理 count 的变化的具体步骤：
 
-初始渲染：当组件被创建时，计算属性 count 被访问，触发 getter，记录依赖（即视图）。
+* 初始渲染：当组件被创建时，计算属性 count 被访问，触发 getter，记录依赖（即视图）。
 
-用户交互：当用户点击按钮，调用 increment 方法，这会触发 this.$store.commit('increment')，调用 Vuex 的 mutation。
+* 用户交互：当用户点击按钮，调用 increment 方法，这会触发 this.$store.commit('increment')，调用 Vuex 的 mutation。
 
-数据变更：在 mutation 中，state.count++ 被执行，触发 count 的 setter，Vue 发现 count 的值已经改变。
+* 数据变更：在 mutation 中，state.count++ 被执行，触发 count 的 setter，Vue 发现 count 的值已经改变。
 
-通知更新：Vue 通知所有依赖于 count 的计算属性（如组件的计算属性）重新计算它们的值。
+* 通知更新：Vue 通知所有依赖于 count 的计算属性（如组件的计算属性）重新计算它们的值。
 
-更新视图：由于 count 的值改变，组件会被重新渲染，视图更新为最新的点击次数。
+* 更新视图：由于 count 的值改变，组件会被重新渲染，视图更新为最新的点击次数。
 
 ## 总结
 
