@@ -118,4 +118,4 @@ script：程式邏輯放置的地方
 style：相關 css 標籤語法放置的地方
 ```
 
-在 Vue3 的設計上，每一個網頁可以當作一個 .vue 檔案，而這**一個 .vue 檔案要顯示的頁面內容，會放在 < template> < /template> 裡面，相關的程式邏輯語法會放在 < script></script > 裡面，最後如果有相關的 css 樣式，則放在 <style></style>**。
+在 Vue3 的設計上，**每一個網頁可以當作一個 .vue 檔案**，而這**一個 .vue 檔案要顯示的頁面內容，會放在 < template> < /template> 裡面，相關的程式邏輯語法會放在 < script></script > 裡面，最後如果有相關的 css 樣式，則放在 <style></style>**。
