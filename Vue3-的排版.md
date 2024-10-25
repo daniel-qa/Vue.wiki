@@ -68,6 +68,12 @@ export default {
 
 **Element UI 的 Dialog 組件本身就具有居中的特性，無需額外設置**。
 
+
+***
+
+* **vh** 是 CSS 中的一個長度單位，代表 viewport height 的縮寫，1vh 等於視窗高度的 1%。
+
+
 ***
 
 * 引用流程相關 [#](https://ithelp.ithome.com.tw/articles/10314313?sc=rss.qu)
