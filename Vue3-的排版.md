@@ -2,3 +2,28 @@
 
 https://ithelp.ithome.com.tw/articles/10314313?sc=rss.qu
 
+
+所以整個 Vue3 的程式邏輯的流程就是：
+
+在 src/main.js 內引用 App.vue ，然後渲染到 public/index.html 。
+
+接下來直接打開 App.vue，先不要理會裡面的程式結構，一開始看一定看不懂，只要先了解每個 .vue 檔案都有主要的標籤，分成三個部分：
+
+```
+<template>
+...
+</template>
+
+<script>
+...
+</script>
+
+<style>
+...
+</style>
+template：相關 html 標籤語法放置的地方
+
+script：程式邏輯放置的地方
+
+style：相關 css 標籤語法放置的地方
+```
