@@ -4,35 +4,9 @@
 
 在 Vue 3 的頁面上，將一個包含「按鈕」的元素垂直居中。利用 Element UI 的組件來實現這個效果。
 
-## 1. 純 CSS 實現
-
-最基礎的方式是使用 CSS 的 flexbox 或 grid 布局來實現。
+## [1. 純 CSS 實現](https://github.com/daniel-qa/Vue/wiki/Vue3%E7%9A%84-%E6%8E%92%E7%89%88-%E2%80%90-%E7%B4%94-CSS-%E5%AF%A6%E7%8F%BE)
 
 
-```
-<template>
-  <div class="container">
-    <el-button>按鈕</el-button>
-  </div>
-</template>
-
-<style>
-.container {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  height: 100vh; /* 視窗高度 */
-}
-</style>
-```
-
-display: flex: 將容器變成一個彈性容器。
-
-justify-content: center: 將內容在主軸方向（這裡是水平方向）上居中。
-
-align-items: center: 將內容在交叉軸方向（這裡是垂直方向）上居中。
-
-height: 100vh: 將容器的高度設置為視窗的高度，確保有足夠的空間來垂直居中。
 
 ## 2. 使用 Element UI 的 Layout 組件
 
