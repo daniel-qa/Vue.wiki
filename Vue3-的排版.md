@@ -27,6 +27,11 @@ Element UI 提供了 el-row 和 el-col 組件，可以方便地實現佈局。
 }
 </style>
 ```
+
+**el-row**: 代表一行。
+
+**el-col**: 代表一列，span 屬性表示佔用列數，offset 屬性表示向右偏移的列數。
+
 ## 3. 使用 Element UI 的 Dialog 組件（若需要模態框效果）
 
 如果希望將按鈕放在一個模態框中，並讓模態框居中，可以使用 el-dialog 組件。
