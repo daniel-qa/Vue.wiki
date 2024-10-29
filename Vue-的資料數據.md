@@ -41,3 +41,10 @@ let constructorData = ref({
 </div>
 ```
 
+* 数据类型总结：
+```
+字符串：title, content, skipUrl, callbackFn, receiveType, source, systemType, timeType
+布尔值：skipstate, callbackstate
+数组：area, school, personage, batchPersonage
+数字：time
+```
