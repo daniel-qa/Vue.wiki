@@ -1,3 +1,4 @@
+* [Element UI](https://github.com/daniel-qa/Vue/wiki/Element-UI)
 
 
 * [基本HTML，及組件](https://github.com/daniel-qa/Vue/wiki/%E5%9F%BA%E6%9C%ACHTML%EF%BC%8C%E5%8F%8A%E7%B5%84%E4%BB%B6)
@@ -8,7 +9,6 @@
 
 * [Vue cli](https://github.com/daniel-qa/Vue/wiki/Vue-CLI) 
 
-* [Element UI](https://github.com/daniel-qa/Vue/wiki/Element-UI)
 
 * [元件盒](https://github.com/daniel-qa/Vue/wiki/%E5%85%83%E4%BB%B6%E7%9B%92)
 
