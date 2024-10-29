@@ -10,7 +10,7 @@
 * [Vue cli](https://github.com/daniel-qa/Vue/wiki/Vue-CLI) 
 
 
-* [元件盒](https://github.com/daniel-qa/Vue/wiki/%E5%85%83%E4%BB%B6%E7%9B%92)
+* [Dialog](https://github.com/daniel-qa/Vue/wiki/%E5%85%83%E4%BB%B6%E7%9B%92)
 
 * [Vuex](https://github.com/daniel-qa/Vue/wiki/Vuex)
 
