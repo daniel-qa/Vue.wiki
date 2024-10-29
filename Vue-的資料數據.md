@@ -48,3 +48,28 @@ let constructorData = ref({
 数组：area, school, personage, batchPersonage
 数字：time
 ```
+
+
+## 時間
+
+在 JavaScript 中，没有专门处理时间的原生数据类型，通常使用以下几种方式来处理时间和日期：
+
+* 1 . Date 对象：
+
+JavaScript 提供了内置的 Date 对象，可以用来表示日期和时间。
+你可以使用 new Date() 来创建一个新的日期对象，并使用各种方法来获取和设置日期及时间。
+
+```
+const now = new Date(); // 当前日期和时间
+const specificDate = new Date('2024-01-01T00:00:00'); // 指定日期
+```
+* 2 .时间戳：
+
+使用时间戳（毫秒数）来表示自1970年1月1日以来的时间。
+可以通过 Date.now() 获取当前时间的时间戳，或通过 getTime() 方法获取某个日期对象的时间戳。
+
+```
+const timestamp = Date.now(); // 当前时间戳
+```
+
+* 3 .或都使用第三方套件
