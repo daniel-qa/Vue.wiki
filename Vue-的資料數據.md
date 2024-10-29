@@ -72,4 +72,4 @@ const specificDate = new Date('2024-01-01T00:00:00'); // 指定日期
 const timestamp = Date.now(); // 当前时间戳
 ```
 
-* 3 .或都使用第三方套件
+* 3 .或者使用第三方套件
