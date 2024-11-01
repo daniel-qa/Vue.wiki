@@ -1,37 +1,78 @@
 # Aside 側邊欄
 
+* 1 . 設置 Vue Router
 
-构建一个 Vue 项目的侧边栏组件（Aside）可以使用 Vue 的单文件组件结构。下面是一个基本的示例：
+在 src/router 目錄中的 index.js 文件，並添加以下代碼：
 
-* 1 . 創建 Sidebar 組件
+```
+import { createRouter, createWebHistory } from 'vue-router';
+import Home from './views/Home.vue';
+import About from './views/About.vue';
+import Contact from './views/Contact.vue';
 
-在 **src/components** 目錄下創建一個名為 Sidebar.vue 的文件，並將以下代碼放入其中：
+const routes = [
+  { path: '/', component: Home },
+  { path: '/about', component: About },
+  { path: '/contact', component: Contact },
+];
+
+const router = createRouter({
+  history: createWebHistory(),
+  routes,
+});
+
+export default router;
+```
+
+* 2 . 創建視圖組件
+
+在 src/views 目錄中，創建三個文件：Home.vue、About.vue 和 Contact.vue。
+
+Home.vue：
 
 ```
 <template>
+  <div>
+    <h1>首頁</h1>
+    <p>這是首頁內容。</p>
+  </div>
+</template>
+```
+About.vue：
+
+```
+<template>
+  <div>
+    <h1>關於我們</h1>
+    <p>這是關於我們的內容。</p>
+  </div>
+</template>
+```
+Contact.vue：
+
+```
+<template>
+  <div>
+    <h1>聯繫我們</h1>
+    <p>這是聯繫我們的內容。</p>
+  </div>
+</template>
+```
+
+* 3 . 創建 Sidebar 組件
+
+在 src/components 目錄中創建 Sidebar.vue 文件，並添加以下代碼：
+
+```
   <aside class="sidebar">
     <h2>側邊欄</h2>
     <ul>
-      <li v-for="item in items" :key="item.id">
-        {{ item.name }}
-      </li>
+      <li><router-link to="/">首頁</router-link></li>
+      <li><router-link to="/about">關於我們</router-link></li>
+      <li><router-link to="/contact">聯繫我們</router-link></li>
     </ul>
   </aside>
 </template>
-
-<script>
-export default {
-  data() {
-    return {
-      items: [
-        { id: 1, name: '項目 1' },
-        { id: 2, name: '項目 2' },
-        { id: 3, name: '項目 3' },
-      ],
-    };
-  },
-};
-</script>
 
 <style scoped>
 .sidebar {
@@ -41,19 +82,18 @@ export default {
   box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
 }
 </style>
+
 ```
+* 4 . 修改 App.vue
 
-* 2 . 修改 App.vue
-
-然後在 src/App.vue 文件中，將其內容修改為以下代碼：
+在 src/App.vue 文件中，更新代碼如下：
 
 ```
 <template>
   <div id="app">
     <Sidebar />
     <main class="content">
-      <h1>主內容區域</h1>
-      <p>這裡是主內容的文本。</p>
+      <router-view />
     </main>
   </div>
 </template>
@@ -78,4 +118,26 @@ export default {
   padding: 20px;
 }
 </style>
+```
+
+* 5 在 main.js 中註冊 Router
+
+最後，在 src/main.js 文件中註冊 Vue Router：
+
+```
+import { createApp } from 'vue';
+import App from './App.vue';
+import router from './router';
+
+createApp(App)
+  .use(router)
+  .mount('#app');
+```
+
+* 6：啟動應用
+
+在命令行中運行以下命令來啟動開發伺服器：
+
+```
+npm run serve
 ```
