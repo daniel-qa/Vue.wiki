@@ -27,8 +27,11 @@ const router = createRouter({
     history: createWebHashHistory(),
     routes,
 });
-在這種情況下，當你訪問 /about 時，實際的 URL 會是 http://example.com/#/about。這樣，路由的改變不會導致整個頁面重新加載，增強了用戶體驗。
 ```
+在這種情況下，當你**訪問 /about 時，實際的 URL 會是 http://example.com/#/about**。
+
+**這樣，路由的改變不會導致整個頁面重新加載，增強了用戶體驗**。
+
 
 ***
 
