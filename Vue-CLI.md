@@ -1,8 +1,8 @@
 # Vue CLI 
 
-```
-选择 "Manually select features": 可以选择包含 Vue Router 和视图组件。
-``
+
+选择 **"Manually select features"**: 可以选择**包含 Vue Router 和视图组件**。
+
 
 * 安裝
 ```
