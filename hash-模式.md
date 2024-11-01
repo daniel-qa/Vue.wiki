@@ -39,7 +39,7 @@ Vue 預設是使用 hash 模式，但可選擇使用 history 模式。
 
 **hash 模式時的 URL 會帶 # 符號**，例如 https://example.com/#/about **跳轉時不會發出 HTTP 請求，只會按 # 後的內容來顯示相應的元件**。
 
-**history 模式不會帶 #，例如 https://example.com/about**。
+**history 模式不會帶 #**，例如 https://example.com/about。
 
 **跳轉頁面時會發 HTTP 請求**。
 
