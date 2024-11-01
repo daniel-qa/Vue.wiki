@@ -3,11 +3,9 @@
 
 构建一个 Vue 项目的侧边栏组件（Aside）可以使用 Vue 的单文件组件结构。下面是一个基本的示例：
 
-* 1. 创建 Aside 组件
+* 1 . 創建 Sidebar 組件
 
-首先，创建一个新的 Vue 文件，比如 **Aside.vue**：
-
-vue
+在 **src/components** 目錄下創建一個名為 Sidebar.vue 的文件，並將以下代碼放入其中：
 
 ```
 <template>
