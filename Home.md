@@ -1,4 +1,4 @@
-* [aside 側邊欄](https://github.com/daniel-qa/Vue/wiki/aside-%E5%81%B4%E9%82%8A%E6%AC%84)
+* [Aside 側邊欄](https://github.com/daniel-qa/Vue/wiki/aside-%E5%81%B4%E9%82%8A%E6%AC%84)
 
 * [Element UI](https://github.com/daniel-qa/Vue/wiki/Element-UI)
 
