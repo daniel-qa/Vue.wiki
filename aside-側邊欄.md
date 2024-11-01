@@ -5,7 +5,7 @@
 
 * 1. 创建 Aside 组件
 
-首先，创建一个新的 Vue 文件，比如 Aside.vue：
+首先，创建一个新的 Vue 文件，比如 **Aside.vue**：
 
 vue
 
