@@ -42,3 +42,42 @@ export default {
 }
 </style>
 ```
+
+* 2 . 修改 App.vue
+
+然後在 src/App.vue 文件中，將其內容修改為以下代碼：
+
+```
+<template>
+  <div id="app">
+    <Sidebar />
+    <main class="content">
+      <h1>主內容區域</h1>
+      <p>這裡是主內容的文本。</p>
+    </main>
+  </div>
+</template>
+
+<script>
+import Sidebar from './components/Sidebar.vue';
+
+export default {
+  components: {
+    Sidebar,
+  },
+};
+</script>
+
+<style>
+#app {
+  display: flex;
+}
+
+.content {
+  flex: 1;
+  padding: 20px;
+}
+</style>
+
+
+```
