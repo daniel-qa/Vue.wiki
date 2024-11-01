@@ -15,7 +15,7 @@
   </script>		
 ```	
 
-* vue 頁面如果放在 vue的 compent 裡
+* vue 頁面如果放在 vue的 compent 裡 。( src/components)
 
 形式會如下:
 
