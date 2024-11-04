@@ -53,7 +53,7 @@ import MyComponent from './MyComponent.vue'; // 引入组件
 
   2 . 引入组件：在 index.vue 中，使用 import MyComponent from './MyComponent.vue'; 引入组件。
 
-  3 . 使用 <script setup>：在 index.vue 中使用 <script setup> 标签，这样可以简化组件的书写方式，自动处理导入的组件。
+  3 . 使用 <script setup>：在 index.vue 中使用 **<script setup>** 标签，这样可以**简化组件的书写方式，自动处理导入的组件**。
 
   4 . 使用组件：在 index.vue 的模板中使用 **< MyComponent /> 来渲染该组件**。
 
