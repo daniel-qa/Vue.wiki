@@ -4,6 +4,7 @@
 
 ```
 <style scoped>
+
 .msgbox {
   width: 100%;
   padding: 1%;
