@@ -39,7 +39,7 @@ margin: 10px 20px 30px 40px;
 第四个值（40px）应用于左边距。
 
 
-* 上 下 左 右 ，各別設定
+* 上 下 左 右 ，個別設定
 ```
 margin-top: 10px; /* 增加上方距離 */
 margin-bottom: 10px; /* 增加下方距離 */
