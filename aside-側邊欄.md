@@ -122,9 +122,9 @@ export default {
 </style>
 ```
 
-* 5 在 main.js 中註冊 Router
+* 5 **在 main.js 中註冊 Router**
 
-最後，在 src/main.js 文件中註冊 Vue Router：
+最後，**在 src/main.js 文件中註冊 Vue Router**：
 
 ```
 import { createApp } from 'vue';
