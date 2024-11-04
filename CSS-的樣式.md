@@ -39,6 +39,13 @@ margin: 10px 20px 30px 40px;
 第四个值（40px）应用于左边距。
 
 
+* 上 下 左 右 ，各別設定
+```
+margin-top: 10px; /* 增加上方距離 */
+margin-bottom: 10px; /* 增加下方距離 */
+margin-left: 20px; /* 左側距離 20px */
+margin-right: 20px; /* 右側距離 20px */
+```
 
 ***
 **< style scoped>** 是 Vue.js 中的一种样式作用域策略，用于确保组件的样式只应用于该组件，而不会影响到全局或其他组件的样式。
