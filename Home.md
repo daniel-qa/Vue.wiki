@@ -1,3 +1,6 @@
+
+* [index.vue 中引入另一个 Vue 组件](https://github.com/daniel-qa/Vue/wiki/index.vue-%E4%B8%AD%E5%BC%95%E5%85%A5%E5%8F%A6%E4%B8%80%E4%B8%AA-Vue-%E7%BB%84%E4%BB%B6)
+
 * [Aside 側邊欄](https://github.com/daniel-qa/Vue/wiki/aside-%E5%81%B4%E9%82%8A%E6%AC%84)
 
 * [Element UI](https://github.com/daniel-qa/Vue/wiki/Element-UI)
