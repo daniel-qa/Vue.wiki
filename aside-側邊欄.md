@@ -1,6 +1,6 @@
 # Aside 側邊欄
 
-aside bar 是一個 component，屬於 Element UI 組件; < Sidebar /> 和  < router-view /> 會搭配使用(透過 Router )
+aside bar 是一個 component，屬於 Element UI 組件; < Sidebar /> 和  < router-view /> 會搭配使用(透過 < /router-link>)
 
 * 1 . **設置 Vue Router**
 
