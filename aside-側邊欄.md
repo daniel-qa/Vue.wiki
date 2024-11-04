@@ -24,7 +24,7 @@ const router = createRouter({
 export default router;
 ```
 
-* 2 . 創建視圖組件
+* 2 . **創建視圖組件**
 
 在 src/views 目錄中，創建三個文件：Home.vue、About.vue 和 Contact.vue。
 
