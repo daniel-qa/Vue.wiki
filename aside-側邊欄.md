@@ -59,9 +59,9 @@ Contact.vue：
 </template>
 ```
 
-* 3 . 創建 Sidebar 組件
+* 3 . **創建 Sidebar 組件**
 
-在 src/components 目錄中創建 Sidebar.vue 文件，並添加以下代碼：
+在 **src/components 目錄中創建 Sidebar.vue** 文件，並添加以下代碼：
 
 ```
   <aside class="sidebar">
