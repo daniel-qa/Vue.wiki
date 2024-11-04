@@ -2,7 +2,7 @@
 
 * 1 . **設置 Vue Router**
 
-在 src/router 目錄中的 **index.js** 文件，並添加以下代碼：
+在 **src/router 目錄中的 index.js** 文件，並添加以下代碼：
 
 ```
 import { createRouter, createWebHistory } from 'vue-router';
