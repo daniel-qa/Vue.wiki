@@ -1,6 +1,6 @@
 # Aside 側邊欄
 
-sider bar 是一個 component，屬於 Element UI 組件
+aside bar 是一個 component，屬於 Element UI 組件
 
 * 1 . **設置 Vue Router**
 
