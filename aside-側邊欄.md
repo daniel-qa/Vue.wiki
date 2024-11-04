@@ -86,9 +86,9 @@ Contact.vue：
 </style>
 
 ```
-* 4 . 修改 App.vue
+* 4 . **修改 App.vue**
 
-在 src/App.vue 文件中，更新代碼如下：
+在 **src/App.vue** 文件中，更新代碼如下：
 
 ```
 <template>
