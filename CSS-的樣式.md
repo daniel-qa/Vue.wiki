@@ -1,6 +1,6 @@
 # CSS 的樣式
 
-[Flexbox（彈性盒子布局）](https://github.com/daniel-qa/Vue/wiki/Flexbox)
+## [Flexbox（彈性盒子布局）](https://github.com/daniel-qa/Vue/wiki/Flexbox)
 
 ## Margin
 
