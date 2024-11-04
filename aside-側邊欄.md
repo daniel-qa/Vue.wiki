@@ -1,5 +1,7 @@
 # Aside 側邊欄
 
+sider bar 是一個 component，屬於 Element UI 組件
+
 * 1 . **設置 Vue Router**
 
 在 **src/router 目錄中的 index.js** 文件，並添加以下代碼：
