@@ -49,6 +49,7 @@ margin-left: 20px; /* 左側距離 20px */
 margin-right: 20px; /* 右側距離 20px */
 ```
 
+* 自動
 ```
 margin-left: auto; /* 左邊距自動調整 */
 ```
