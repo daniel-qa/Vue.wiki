@@ -49,6 +49,10 @@ margin-left: 20px; /* 左側距離 20px */
 margin-right: 20px; /* 右側距離 20px */
 ```
 
+```
+margin-left: auto; /* 左邊距自動調整 */
+```
+
 ***
 **< style scoped>** 是 Vue.js 中的一种样式作用域策略，用于确保组件的样式只应用于该组件，而不会影响到全局或其他组件的样式。
 
