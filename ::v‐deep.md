@@ -20,7 +20,72 @@
   它的作用是可以选择到嵌套在组件内部的子元素或外部库中的元素，打破样式的封装。
 
 
+* 示例：修改 Element UI 单选框样式
 
+**假设你使用了 Element UI 库，并想要调整其中的 el-radio 元素，修改它的字体大小、选中状态的颜色等。你可以通过 ::v-deep 来实现**。
+
+```
+<template>
+  <div>
+    <el-card class="card">
+      <template #header>
+        <span>選擇發送類型</span>
+      </template>
+      <el-radio-group v-model="firstCardSelection" class="radio-group">
+        <el-radio label="option1">端外通知</el-radio>
+        <el-radio label="option2">Email</el-radio>
+        <el-radio label="option3">簡訊</el-radio>
+      </el-radio-group>
+    </el-card>
+  </div>
+</template>
+
+<script>
+export default {
+  name: 'MyComponent',
+  data() {
+    return {
+      firstCardSelection: 'option1',
+    };
+  },
+};
+</script>
+
+<style scoped>
+/* 使用 ::v-deep 修改 el-radio 样式 */
+::v-deep .el-radio-group {
+  font-size: 18px; /* 调整整个单选框组的字体大小 */
+}
+
+::v-deep .el-radio {
+  font-size: 20px; /* 调整单个 el-radio 组件的字体大小 */
+}
+
+::v-deep .el-radio__input {
+  width: 18px; /* 调整单选框按钮的大小 */
+  height: 18px;
+}
+
+::v-deep .el-radio__inner {
+  border-width: 2px; /* 修改单选框内圆的边框宽度 */
+  border-color: #409EFF; /* 修改圆的边框颜色 */
+}
+
+::v-deep .el-radio__label {
+  font-size: 18px; /* 增大标签文本字体 */
+  color: #333; /* 修改文本颜色 */
+}
+
+::v-deep .el-radio.is-checked .el-radio__inner {
+  background-color: #409EFF; /* 修改选中时的背景颜色 */
+  border-color: #409EFF; /* 修改选中时的边框颜色 */
+}
+
+::v-deep .el-radio.is-checked .el-radio__label {
+  color: #409EFF; /* 修改选中时的标签文本颜色 */
+}
+</style>
+```
 
 
 
