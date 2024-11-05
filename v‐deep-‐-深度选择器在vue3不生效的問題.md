@@ -6,6 +6,37 @@
 
 **设置 append-to-body="false"，将 el-dialog 或其他组件的内容渲染到组件内部，而不是 body 中，这样就可以通过 scoped 样式或者深度选择器 ::v-deep 来修改样式**。
 
+
+```
+<template>
+  <el-dialog :visible.sync="dialogVisible" append-to-body="false">
+    <el-radio-group v-model="selectedOption">
+      <el-radio label="option1">选项 1</el-radio>
+      <el-radio label="option2">选项 2</el-radio>
+    </el-radio-group>
+  </el-dialog>
+</template>
+
+<script>
+export default {
+  data() {
+    return {
+      dialogVisible: false,
+      selectedOption: 'option1',
+    };
+  },
+};
+</script>
+
+<style scoped>
+/* 使用 ::v-deep 修改 el-radio 样式 */
+::v-deep .el-radio {
+  font-size: 20px;
+  color: red;
+}
+</style>
+```
+
 ***
 
 ##  ::v-deep 和 append-to-body 配合使用的问题
