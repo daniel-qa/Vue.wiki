@@ -1,5 +1,26 @@
 # CSS 的樣式
 
+## 調整字型
+```
+  /* 标题字體 */
+  <span class="header-text">選擇發送類型</span>
+
+ .header-text {
+        font-size: 20px;  /* 增大标题字体 */
+        font-weight: bold;
+    }
+```
+
+
+```
+  /* radio 按鍵字體 */  
+   <el-radio label="optionA" class="radio-text">個別挑選</el-radio>
+ 
+  .radio-text {
+         font-size: 16px;  /* 增大单选框文字大小 */
+  }
+```
+
 ## [Flexbox（彈性盒子布局）](https://github.com/daniel-qa/Vue/wiki/Flexbox)
 
 ## Margin
