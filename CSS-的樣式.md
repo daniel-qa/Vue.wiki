@@ -11,13 +11,6 @@
     }
 ```
 
-* 具有 CSS Select 功能
-
-```
-    .radio-group .el-radio {
-        margin-bottom: 50px; /* 给每个 radio 添加底部间距 */
-    }
-```
 
 
 ```
@@ -28,6 +21,15 @@
          font-size: 16px;  /* 增大单选框文字大小 */
   }
 ```
+
+* 具有 CSS Select 功能
+
+```
+    .radio-group .el-radio {
+        margin-bottom: 50px; /* 给每个 radio 添加底部间距 */
+    }
+```
+
 
 ## [Flexbox（彈性盒子布局）](https://github.com/daniel-qa/Vue/wiki/Flexbox)
 
