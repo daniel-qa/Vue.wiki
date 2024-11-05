@@ -9,9 +9,11 @@
 
 ```
 /* global.css 或在 scoped 样式外部 */
+<style>
 .el-radio__label {
   font-size: 18px;
 }
+</style>
 ```
 ***
 
