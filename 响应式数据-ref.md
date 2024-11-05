@@ -1,6 +1,42 @@
 # 响应式数据 ref
 
 
+响应式数据对象 constructorData，它是通过 ref 函数创建的，用来存储一个复杂的数据结构。
+
+使用 ref 包裹基本类型或对象，使其变为响应式，这意味着当你修改 constructorData 中的值时，视图会自动更新。
+
+constructorData 不是 JSON 字符串，而是一个 JavaScript 对象，
+虽然构很像 JSON，但你可以直接在代码中对它进行修改和操作，并且 Vue 会自动跟踪它的变化。
+
+可以将其转换为 JSON 字符串（通过 **JSON.stringify()**），然后在需要的时候解析回 JavaScript 对象（通过 **JSON.parse()**）
+
+* 範例
+
+```
+let constructorData = ref({
+  basic: {
+    title: '',
+    content: '',
+    skipstate: false,
+    skipUrl: '',
+    callbackstate: false,
+    callbackFn: '2',
+  },
+  receivedata: {
+    area: [],
+    school: [],
+    personage: [],
+    batchPersonage: []
+  },
+  receiveType: 'hita5',
+  source: '',
+  systemType: '',
+  timeType: 'immediately',
+  time: 0,
+});
+```
+
+
 *** 
 
 # Vue 的响应式系统
