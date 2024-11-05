@@ -26,7 +26,9 @@
 
 
 ***
-* **SFC 是 Single File Component（单文件组件）的缩写**，是 Vue.js 提供的一种组织代码的方式，用于在一个文件中包含 HTML 模板、JavaScript 逻辑 和 CSS 样式。这种结构使得 Vue 组件更易于管理和维护，同时也使得开发者可以清晰地把各部分内容集中在一个文件中，增强了开发体验。
+* **SFC ; Single File Component（单文件组件）**
+
+SFC 是 Vue.js 提供的一种组织代码的方式，用于在一个文件中包含 HTML 模板、JavaScript 逻辑 和 CSS 样式。这种结构使得 Vue 组件更易于管理和维护，同时也使得开发者可以清晰地把各部分内容集中在一个文件中，增强了开发体验。
 
 * Vue SFC 结构
 
