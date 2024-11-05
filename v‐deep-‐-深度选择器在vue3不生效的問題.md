@@ -15,7 +15,8 @@
 
 解决这个问题的方式有两种：
 
-* 1 . 为 el-dialog 添加外部 div 包裹元素
+* **1 . 为 el-dialog 添加外部 div 包裹元素**
+
   通过在 <template> 中增加一个外部的 div 元素来包裹 el-dialog，使其不再直接渲染到 body 中。这样，el-dialog 就会渲染到组件内部，从而使 ::v-deep 或 :deep() 等深度选择器能够正确生效。
 
 ```
@@ -46,9 +47,9 @@ export default {
 ```
 通过这种方式，**el-dialog 被包裹在 div 中，因此它将会被渲染在当前组件的 DOM 树中，深度选择器（::v-deep 或 :deep()）就能正常应用**。
 
-* 2 . 修改 append-to-body 属性
+* **2 . 修改 append-to-body 属性**
 
-另一种方法是通过修改 append-to-body 属性，将 el-dialog 的渲染方式调整为渲染在 body 中。然后，如果你仍然需要修改 el-dialog 样式，可以使用全局 CSS 或者使用其他方式来应用样式。
+另一种方法是**通过修改 append-to-body 属性，将 el-dialog 的渲染方式调整为渲染在 body 中**。然后，如果你仍然需要修改 el-dialog 样式，可以使用全局 CSS 或者使用其他方式来应用样式。
 
 ```
 <template>
