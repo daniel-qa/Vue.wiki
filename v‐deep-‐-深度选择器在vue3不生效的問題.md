@@ -44,7 +44,7 @@ export default {
 }
 </style>
 ```
-通过这种方式，el-dialog 被包裹在 div 中，因此它将会被渲染在当前组件的 DOM 树中，深度选择器（::v-deep 或 :deep()）就能正常应用。
+通过这种方式，**el-dialog 被包裹在 div 中，因此它将会被渲染在当前组件的 DOM 树中，深度选择器（::v-deep 或 :deep()）就能正常应用**。
 
 * 2 . 修改 append-to-body 属性
 
