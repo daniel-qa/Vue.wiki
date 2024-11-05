@@ -4,6 +4,17 @@
 
 解决方法是：
 
+* 使用全局样式
+如果你想修改全局范围内的 el-radio 字体大小，可以通过全局 CSS 来实现。
+
+```
+/* global.css 或在 scoped 样式外部 */
+.el-radio__label {
+  font-size: 18px;
+}
+```
+***
+
 **设置 append-to-body="false"，将 el-dialog 或其他组件的内容渲染到组件内部，而不是 body 中，这样就可以通过 scoped 样式或者深度选择器 ::v-deep 来修改样式**。
 
 
