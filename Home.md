@@ -1,4 +1,6 @@
 
+* [通过 props 和 emits 来处理父子组件之间的数据传递和事件通知](https://github.com/daniel-qa/Vue/wiki/%E9%80%9A%E8%BF%87-props-%E5%92%8C-emits-%E6%9D%A5%E5%A4%84%E7%90%86%E7%88%B6%E5%AD%90%E7%BB%84%E4%BB%B6%E4%B9%8B%E9%97%B4%E7%9A%84%E6%95%B0%E6%8D%AE%E4%BC%A0%E9%80%92%E5%92%8C%E4%BA%8B%E4%BB%B6%E9%80%9A%E7%9F%A5)
+
 * [index.vue 中引入另一个 Vue 组件](https://github.com/daniel-qa/Vue/wiki/index.vue-%E4%B8%AD%E5%BC%95%E5%85%A5%E5%8F%A6%E4%B8%80%E4%B8%AA-Vue-%E7%BB%84%E4%BB%B6)
 
 * [Aside 側邊欄](https://github.com/daniel-qa/Vue/wiki/aside-%E5%81%B4%E9%82%8A%E6%AC%84)
