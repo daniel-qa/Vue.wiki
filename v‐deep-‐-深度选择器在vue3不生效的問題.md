@@ -1,18 +1,22 @@
 # v-deep - 深度选择器在vue3不生效的問題
 
- ::v-deep 和 append-to-body 配合使用的问题
+##  ::v-deep 和 append-to-body 配合使用的问题
+
 由于 el-dialog 在 Vue 3 中被渲染到 body 中，即使它被嵌套在父组件的 div 中，样式选择器（如 ::v-deep）可能无法正常生效，原因如下：
 
 el-dialog 被渲染到 body 下，与当前组件的样式作用域并不在同一 DOM 树中。
+
 深度选择器 只能穿透当前组件内的样式封装（通过 scoped 样式），无法影响全局或其他非当前组件内的元素。
-4. 解决方法
+
+
+### 解决方法
+
 解决这个问题的方式有两种：
 
-1. 为 el-dialog 添加外部 div 包裹元素
-通过在 <template> 中增加一个外部的 div 元素来包裹 el-dialog，使其不再直接渲染到 body 中。这样，el-dialog 就会渲染到组件内部，从而使 ::v-deep 或 :deep() 等深度选择器能够正确生效。
+* 1. 为 el-dialog 添加外部 div 包裹元素
+  通过在 <template> 中增加一个外部的 div 元素来包裹 el-dialog，使其不再直接渲染到 body 中。这样，el-dialog 就会渲染到组件内部，从而使 ::v-deep 或 :deep() 等深度选择器能够正确生效。
 
-vue
-複製程式碼
+```
 <template>
   <div>
     <el-dialog :visible.sync="dialogVisible" append-to-body="false">
@@ -37,13 +41,14 @@ export default {
   background-color: red;
 }
 </style>
+```
 通过这种方式，el-dialog 被包裹在 div 中，因此它将会被渲染在当前组件的 DOM 树中，深度选择器（::v-deep 或 :deep()）就能正常应用。
 
-2. 修改 append-to-body 属性
+* 2 . 修改 append-to-body 属性
+
 另一种方法是通过修改 append-to-body 属性，将 el-dialog 的渲染方式调整为渲染在 body 中。然后，如果你仍然需要修改 el-dialog 样式，可以使用全局 CSS 或者使用其他方式来应用样式。
 
-vue
-複製程式碼
+```
 <template>
   <el-dialog :visible.sync="dialogVisible" append-to-body>
     <!-- Dialog content goes here -->
@@ -66,4 +71,5 @@ export default {
   background-color: red;
 }
 </style>
+```
 在这种情况下，由于 el-dialog 渲染到 body 中，因此样式选择器就不再需要依赖深度选择器，直接通过全局样式或父组件的样式修改即可。
