@@ -1,5 +1,12 @@
 # Router 範例
 
+```
+// Router 用法
+function backtoindex () {
+  router.push('/home/pushmsg')
+}
+```
+
 ## Router 模式
 
 **Hash 模式**：如果你的路由使用 hash 模式（例如 Vue Router 的默认模式），那么路由前面会加 #。这在 URL 中的格式是 http://example.com/#/route。
