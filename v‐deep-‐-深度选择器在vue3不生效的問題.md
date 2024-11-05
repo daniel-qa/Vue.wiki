@@ -1,8 +1,10 @@
 # v-deep - 深度选择器在vue3不生效的問題
 
-在 Vue 3 中，el-dialog 等一些组件（比如 el-dropdown）可以使用 append-to-body 属性，它将组件的内容直接插入到 body 中。这可能导致你在使用 ::v-deep 或全局样式时，无法直接修改这些内容的样式。解决方法是：
+在 Vue 3 中，el-dialog 等一些组件（比如 el-dropdown）可以使用 append-to-body 属性，它将组件的内容直接插入到 body 中。这可能导致你在使用 ::v-deep 或全局样式时，无法直接修改这些内容的样式。
 
-设置 append-to-body="false"，将 el-dialog 或其他组件的内容渲染到组件内部，而不是 body 中，这样就可以通过 scoped 样式或者深度选择器 ::v-deep 来修改样式。
+解决方法是：
+
+**设置 append-to-body="false"，将 el-dialog 或其他组件的内容渲染到组件内部，而不是 body 中，这样就可以通过 scoped 样式或者深度选择器 ::v-deep 来修改样式**。
 
 ***
 
