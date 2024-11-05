@@ -35,6 +35,7 @@ const updateActive = (newActive) => {
 </template>
 
 <script setup>
+import { ref } from 'vue'; // 引入 ref，創建響應式變量
 import { defineProps, defineEmits } from 'vue';
 
 // 定义父组件传递过来的 props
