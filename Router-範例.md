@@ -64,3 +64,33 @@ router.beforeEach((to, from, next) => {
 // 导出路由实例
 export default router;
 ```
+
+***
+## Router 觀念
+
+**Router ，最終就只是指向一個 vue 而己**
+
+**/home/system** ，只是指向 **require(`@/view/systemConfig/index.vue`))**
+
+```
+path: "/home",
+name: "home",
+component: () => require.ensure([], (require) => require(`@/view/home.vue`)),
+children: [{
+        name: "index",
+        path: "index",
+        permission: "teacher-read|teacher-upd",
+        roles: ['all'],
+        isShow: true,
+        component: () => require.ensure([], (require) => require(`@/view/index/index.vue`))
+    },
+    //系统配置
+    {
+        name: "system",
+        path: "system",
+        permission: "batcharea-read|batcharea-upd|batchschool-read|batchschool-upd",
+        roles: ['admin'],
+        isShow: true,
+        component: () => require.ensure([], (require) => require(`@/view/systemConfig/index.vue`))
+    },
+```
