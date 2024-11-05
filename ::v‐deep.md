@@ -87,7 +87,7 @@ export default {
 </style>
 ```
 
-
+##  [v-deep - 深度选择器在vue3不生效的問題](https://github.com/daniel-qa/Vue/wiki/v%E2%80%90deep-%E2%80%90-%E6%B7%B1%E5%BA%A6%E9%80%89%E6%8B%A9%E5%99%A8%E5%9C%A8vue3%E4%B8%8D%E7%94%9F%E6%95%88%E7%9A%84%E5%95%8F%E9%A1%8C)
 
 
 ***
