@@ -1,6 +1,6 @@
 # Vue3 的排版
 
-* [vue 視窗大小配置]()
+* [vue 視窗大小配置](https://github.com/daniel-qa/Vue/wiki/vue-%E8%A6%96%E7%AA%97%E5%A4%A7%E5%B0%8F%E9%85%8D%E7%BD%AE)
 
 ***
 
