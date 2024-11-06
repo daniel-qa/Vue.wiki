@@ -5,7 +5,6 @@
 
 * [Aside 側邊欄](https://github.com/daniel-qa/Vue/wiki/aside-%E5%81%B4%E9%82%8A%E6%AC%84)
 
-* [Element UI 的 CDN](https://github.com/daniel-qa/Vue/wiki/Element-UI)
 
 * [基本HTML，及組件](https://github.com/daniel-qa/Vue/wiki/%E5%9F%BA%E6%9C%ACHTML%EF%BC%8C%E5%8F%8A%E7%B5%84%E4%BB%B6)
 
