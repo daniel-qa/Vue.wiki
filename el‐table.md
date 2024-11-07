@@ -51,10 +51,10 @@
 </html>
 ```
 
-el-container 是 Element Plus 中的容器组件，用于创建布局。
+**el-container** 是 Element Plus 中的容器组件，用于创建布局。
 
-el-main 是一个主要内容区域的组件。
+**el-main** 是一个主要内容区域的组件。
 
-el-table 是表格组件，:data="tableData" 表示数据绑定到 tableData 响应式变量。
+**el-table** 是表格组件，:data="tableData" 表示数据绑定到 tableData 响应式变量。
 
-el-table-column 用于定义表格的每一列，通过 prop 属性绑定对应数据字段，label 属性定义列名，width 用来设置列宽度。
+**el-table-column** 用于定义表格的每一列，通过 prop 属性绑定对应数据字段，label 属性定义列名，width 用来设置列宽度。
