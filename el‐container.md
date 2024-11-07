@@ -44,6 +44,4 @@
     align-items: center; /* 垂直居中 */
 }
 </style>
-
-
 ```
