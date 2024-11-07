@@ -26,6 +26,9 @@ el-container 和它的子组件（如 el-header, el-main, el-footer, el-aside）
 
 
 ## 示例：
+
+假设我们在页面上需要一个包含头部、主内容区和底部的布局。使用 el-container 可以非常简单地实现这一结构：
+
 ```
 <el-container style="height: 100vh">
   <!-- 页面头部 -->
