@@ -24,6 +24,8 @@ el-container 和它的子组件（如 el-header, el-main, el-footer, el-aside）
 
 **el-container 自带一些常用的布局样式，比如垂直和水平居中、自动调整高度等，这些可以节省开发者大量的样式设置工作**。它的布局结构已经为你预设了许多合理的默认值和样式，帮助你快速搭建出功能完善的页面。
 
+
+## 示例：
 ```
 <el-container style="height: 100vh">
   <!-- 页面头部 -->
