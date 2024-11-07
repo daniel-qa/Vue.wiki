@@ -12,8 +12,6 @@ el-container 和它的子组件（如 el-header, el-main, el-footer, el-aside）
 
 * **el-aside**: 页面侧边栏区域
 
-
-
 ## 優點
 
 **el-container 可以方便地控制不同区域的大小，尤其是配合 el-aside、el-header 和 el-footer 使用时，可以很容易地调整这些区域的占比或者布局方式**。
@@ -25,3 +23,16 @@ el-container 和它的子组件（如 el-header, el-main, el-footer, el-aside）
 例如，**传统布局可能需要很多额外的 div 和 class 来实现类似的效果，而 el-container 通过组件化的方式，减少了这种重复性的代码**。
 
 **el-container 自带一些常用的布局样式，比如垂直和水平居中、自动调整高度等，这些可以节省开发者大量的样式设置工作**。它的布局结构已经为你预设了许多合理的默认值和样式，帮助你快速搭建出功能完善的页面。
+
+```
+<el-container style="height: 100vh">
+  <!-- 页面头部 -->
+  <el-header>头部</el-header>
+
+  <!-- 页面主体内容 -->
+  <el-main>主内容</el-main>
+
+  <!-- 页面底部 -->
+  <el-footer>底部</el-footer>
+</el-container>
+```
