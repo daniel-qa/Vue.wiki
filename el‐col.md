@@ -1,0 +1,63 @@
+# el-col
+
+* 1 . 栅格系统的默认宽度：24 栅格
+
+* 2 . 要配合 row 使用 
+
+```
+<div id="app">
+  <el-row type="flex" justify="center" align="middle"> 
+    <el-col :span="22" >
+      <div class="grid-content bg-purple">
+
+        这是一个22栅格宽的列, 水平垂直居中:
+        type="flex" justify="center" align="middle"    
+
+      </div>    
+    </el-col>
+ </el-row>
+  
+  <el-row>
+    <el-col :span="12"><div class="grid-content bg-purple"></div></el-col>
+    <el-col :span="12"><div class="grid-content bg-purple-light"></div></el-col>
+  </el-row>
+</div>
+```
+
+* style 
+
+要設寬度，高度
+
+```
+.el-row {
+    margin-bottom: 20px;
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+  .el-col {
+    border-radius: 4px;
+  }
+  .bg-purple-dark {
+    background: #99a9bf;
+  }
+  .bg-purple {
+    background: #d3dce6;
+  }
+  .bg-purple-light {
+    background: #e5e9f2;
+  }
+  .grid-content {
+    border-radius: 4px;
+    min-height: 50vh;
+  }
+  .row-bg {
+    padding: 10px 0;
+    background-color: #f9fafc;
+  }
+```
+
+* **< el-row> 中的 type="flex" 属性**
+在 Element Plus 中，<el-row> 组件默认是基于**流式布局（block-level）** 的。当你为 < el-row> 设置 type="flex" 时，它会启用 Flexbox 布局，允许你通过灵活的对齐方式来管理其中的 el-col 子元素。
+
+* **当 type="flex" 被添加到 <el-row> 时，可以通过其他的属性（如 justify 和 align）来进一步控制布局**。
