@@ -14,9 +14,34 @@ el-container 和它的子组件（如 el-header, el-main, el-footer, el-aside）
 
 ### el-container 的高度
 
-**el-container 没有默认固定的高度，它会根据子元素自动调整。**
+  **el-container 没有默认固定的高度，它会根据子元素自动调整。**
 
-**如果需要它填充整个视口或设定特定的高度，可以通过给 el-container 或其子元素设置 height 或 flex 来调整**。
+  **如果需要它填充整个视口或设定特定的高度，可以通过给 el-container 或其子元素设置 height 或 flex 来调整**。
+
+* **使其他部分填满剩余空间：**
+
+如果你希望 el-main 或 div.container 填充剩余空间，可以使用 flex 布局来实现。
+
+在这种情况下，**需要确保 el-header 的高度被计算好，剩余的空间就会分配给 div.container**，
+
+例如：
+
+```
+<el-container style="display: flex; flex-direction: column; height: 100vh;">
+    <el-header style="color: white; height: 60px;">
+        <h1>New Message</h1>
+    </el-header>
+
+    <div class="container" v-if="active === 0" style="flex: 1;">
+        <New_Msg_Type :active="active" @update-active="updateActive" />
+    </div>
+
+    <div class="container" v-if="active === 1" style="flex: 1;">
+        <New_Msg_BatchSelect active="active" @update-active="updateActive" />
+    </div>
+</el-container>
+```
+
 
 ### 優點
 
