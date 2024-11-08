@@ -41,7 +41,13 @@ el-container 和它的子组件（如 el-header, el-main, el-footer, el-aside）
     </div>
 </el-container>
 ```
+**调整样式的效果：**
 
+height: 100vh;：使 el-container 的高度为视口的高度。
+
+**flex: 1;**：使 div.container 占据剩余空间，保持在 el-header 下面，并填充剩余空间。
+
+el-header 的高度：可以根据需求调整，如设置为 60px 等。
 
 ### 優點
 
