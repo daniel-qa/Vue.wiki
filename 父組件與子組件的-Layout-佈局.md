@@ -51,9 +51,6 @@
     const updateActive = (newActive) => {
         active.value = newActive;
     };
-
-    let vhHeight = window.innerHeight;  // 取得視窗高度
-    console.log("100vh 的高度 : " + vhHeight + "px");
 </script>
 
 <style scoped>
