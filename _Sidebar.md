@@ -6,4 +6,4 @@
 
 * [套件修改](https://github.com/daniel-qa/Vue/wiki/%E5%A5%97%E4%BB%B6%E4%BF%AE%E6%94%B9)
 
-* [Color Wheel](https://color.adobe.com/zh/create/color-wheel)
+* [HTML Color](https://htmlcolorcodes.com/)
