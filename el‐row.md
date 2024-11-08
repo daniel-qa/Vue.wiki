@@ -6,6 +6,19 @@
  2 . 要配合 row 使用 
 ```
 
+* el-row 的三等分範例，不需要放在 container 中
+
+
+```
+    <el-row style="background-color: #FFFFFF;">
+        <el-col :span="8">Column 1</el-col>
+        <el-col :span="8">Column 2</el-col>
+        <el-col :span="8">Column 3</el-col>
+    </el-row>
+```
+
+
+***
 
 
 * 最大寬度，會限制在父組器的設定寬度範圍
