@@ -29,6 +29,7 @@
         border-radius: 4px;  /* 圓角 */
         min-height: 100vh;
         width: 100vw;
+        background-color: #FFFFFF; /* 白色 */
     }
 ```
 
