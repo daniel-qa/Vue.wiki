@@ -11,12 +11,12 @@
 
 ```
 <el-row>            
-	<el-col :span="24">
-		<div class="grid-content bg-purple-light">
-			<span class="head-text">選擇發送類型</span>
-		</div>
-	</el-col>
-</el-row>        
+  <el-col :span="24">
+    <div class="grid-content bg-purple-light">
+	  <span class="head-text">選擇發送類型</span>
+	</div>
+  </el-col>
+</el-row>
 ```
 
 
