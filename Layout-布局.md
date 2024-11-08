@@ -104,6 +104,10 @@ el-header 的高度：可以根据需求调整，如设置为 60px 等。
 
 
 示例：在 Vue 3 中显示 100vh 的像素值
+
+```
+console.log(window.innerHeight);  //  console 輸出
+```
 首先创建一个 Vue 组件，然后在组件中获取当前视口的高度（window.innerHeight）并显示它。
 
 ```
