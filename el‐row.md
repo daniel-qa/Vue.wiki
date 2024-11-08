@@ -23,7 +23,7 @@
 **先設滿版，再調整，(確認目前顯示的範圍)**
 ```
     .grid-content {
-        border-radius: 4px;
+        border-radius: 4px;  /* 圓角 */
         min-height: 100vh;
         width: 100vw;
     }
