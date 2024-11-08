@@ -101,3 +101,53 @@ el-header 的高度：可以根据需求调整，如设置为 60px 等。
 当页面缩小时（比如缩小到 80%）时：
 
 如果页面缩小，浏览器的视口高度仍然是原来大小（例如 800px），但是因为页面的缩小，可能会使内容显得更加紧凑。
+
+
+示例：在 Vue 3 中显示 100vh 的像素值
+首先创建一个 Vue 组件，然后在组件中获取当前视口的高度（window.innerHeight）并显示它。
+
+```
+<template>
+  <div>
+    <h1>100vh 等于多少 px</h1>
+    <p>{{ viewportHeight }} px</p>
+  </div>
+</template>
+
+<script setup>
+import { ref, onMounted, onBeforeUnmount } from 'vue';
+
+// 创建一个响应式变量来存储视口高度
+const viewportHeight = ref(0);
+
+// 获取当前视口高度并更新响应式变量
+const updateViewportHeight = () => {
+  viewportHeight.value = window.innerHeight;
+};
+
+// 在组件挂载时更新视口高度
+onMounted(() => {
+  updateViewportHeight();
+  // 监听窗口大小变化，实时更新视口高度
+  window.addEventListener('resize', updateViewportHeight);
+});
+
+// 在组件销毁前移除事件监听器
+onBeforeUnmount(() => {
+  window.removeEventListener('resize', updateViewportHeight);
+});
+</script>
+
+<style scoped>
+/* 可选：添加样式 */
+h1 {
+  font-size: 24px;
+  color: #333;
+}
+
+p {
+  font-size: 20px;
+  color: #007bff;
+}
+</style>
+```
