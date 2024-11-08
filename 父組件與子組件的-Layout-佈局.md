@@ -52,10 +52,6 @@
         active.value = newActive;
     };
 </script>
-
-<style scoped>
-
-</style>
 ```
 
 * 子組件
