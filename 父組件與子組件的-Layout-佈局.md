@@ -24,23 +24,17 @@
 * 父組件
 ```
 <template>
-
     <el-container>
-
         <el-header style="color: white;width:100%;">
             <h1> New Message </h1>
         </el-header>
-
         <div v-if="active === 0">
             <New_Msg_Type :active="active" @update-active="updateActive" />
         </div>
-
         <div class="container" v-if="active === 1">
             <New_Msg_BatchSelect active="active" @update-active="updateActive" />
         </div>
-
     </el-container>
-
 </template>
 
 <script setup>
