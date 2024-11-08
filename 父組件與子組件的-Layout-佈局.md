@@ -31,7 +31,7 @@
         <div v-if="active === 0">
             <New_Msg_Type :active="active" @update-active="updateActive" />
         </div>
-        <div class="container" v-if="active === 1">
+        <div v-if="active === 1">
             <New_Msg_BatchSelect active="active" @update-active="updateActive" />
         </div>
     </el-container>
