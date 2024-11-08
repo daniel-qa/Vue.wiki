@@ -39,7 +39,6 @@
 
 <script setup>
     import { ref } from 'vue'; // 引入 ref 函數
-    //import MyComponent from './MyComponent.vue'; // 引入组件
     import New_Msg_Type from './new_msg_type.vue'; // 引入组件
     import New_Msg_BatchSelect from './new_msg_BatchSelect.vue'; // 引入组件
     import { ChatDotSquare } from '@element-plus/icons-vue'
