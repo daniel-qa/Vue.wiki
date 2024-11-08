@@ -12,7 +12,24 @@ el-container 和它的子组件（如 el-header, el-main, el-footer, el-aside）
 
 * **el-aside**: 页面侧边栏区域
 
-## 優點
+### el-container 的高度
+
+
+**el-container 本身并没有预设的固定高度，它的高度是由其父容器决定的。**
+
+通常，el-container 作为父容器，可以包含以下几个子组件：
+
+el-header（头部）
+
+el-aside（侧边栏）
+
+el-main（主内容区域）
+
+el-footer（底部）
+
+**这些子组件的高度会影响 el-container 的总高度。如果这些子组件的高度没有被明确设置，el-container 的高度就会继承自其父级容器。**
+
+### 優點
 
 **el-container 可以方便地控制不同区域的大小，尤其是配合 el-aside、el-header 和 el-footer 使用时，可以很容易地调整这些区域的占比或者布局方式**。
 
