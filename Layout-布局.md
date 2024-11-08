@@ -14,20 +14,9 @@ el-container 和它的子组件（如 el-header, el-main, el-footer, el-aside）
 
 ### el-container 的高度
 
+**el-container 没有默认固定的高度，它会根据子元素自动调整。**
 
-**el-container 本身并没有预设的固定高度，它的高度是由其父容器决定的。**
-
-通常，el-container 作为父容器，可以包含以下几个子组件：
-
-el-header（头部）
-
-el-aside（侧边栏）
-
-el-main（主内容区域）
-
-el-footer（底部）
-
-**这些子组件的高度会影响 el-container 的总高度。如果这些子组件的高度没有被明确设置，el-container 的高度就会继承自其父级容器。**
+**如果需要它填充整个视口或设定特定的高度，可以通过给 el-container 或其子元素设置 height 或 flex 来调整**。
 
 ### 優點
 
