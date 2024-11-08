@@ -4,6 +4,24 @@
 
 * 2 . 要配合 row 使用 
 
+
+* ex
+
+最大寬度，會限制在父組器的設定寬度範圍
+
+```
+        <el-row>            
+            <el-col :span="24">
+                <div class="grid-content bg-purple-light">
+                    <span class="head-text">選擇發送類型</span>
+                </div>
+            </el-col>
+        </el-row>
+```
+
+
+***
+
 ```
 <div id="app">
   <el-row type="flex" justify="center" align="middle"> 
