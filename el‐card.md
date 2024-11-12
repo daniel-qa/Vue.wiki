@@ -42,3 +42,17 @@
 
 **在 Element UI（或 Element Plus）中，< div slot="header" class="clearfix"> 是一個常見的用法，通常出現在使用 el-card 組件時。這段程式碼是用來設置卡片（el-card）的標題區域（header）的內容和樣式**。
 
+
+**EX3**
+
+```
+      <!-- 第二张子卡片，标题为 接收名單 -->
+      <el-card class="card">
+        <template #header>
+          <span class="head-text">接收名單</span>
+        </template>
+        <!-- 其他内容 -->
+        <div class="card-content">內容區域</div>
+      </el-card>
+```
+
