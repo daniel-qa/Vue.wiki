@@ -19,14 +19,4 @@
 * **box-card** 是一個常見的自定義類別，用來為 el-card 添加自定義樣式。
 Element UI 並沒有提供預設的 .box-card 類別，這只是開發者在實際開發中自行使用的命名習慣或慣例。
 
-
-```
-/* 自定義 .box-card 樣式 */
-.box-card {
-  border: 1px solid #ddd;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
-  padding: 20px;
-  margin: 10px;
-  border-radius: 8px;
-}
-```
+即使不使用 box-card 類別，el-card 本身也會有預設的樣式，例如：邊框、陰影效果, 頭部區域（如果使用了 slot="header"）, 內容區域的排版等。
