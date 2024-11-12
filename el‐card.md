@@ -59,6 +59,6 @@
 </el-card>
 ```
 
-* **template #header 是 Element Plus（或較新版本的 Element UI）中的插槽寫法**。這裡使用了 #header 插槽來插入標題，這種寫法更加現代化和靈活，支持多個插槽和更複雜的內容。
+* **template #header 是 Element Plus（或較新版本的 Element UI）中的插槽寫法**。這裡使用了 #header 插槽來插入標題，**這種寫法更加現代化和靈活**，支持多個插槽和更複雜的內容。
 
 * **slot="header" 用來定義卡片的標題區域。這是 Element UI 的原生方式。**
