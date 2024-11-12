@@ -58,6 +58,16 @@
   </div>	
 </el-card>
 ```
+```
+/* CSS */
+.outer-head-text {
+	font-size: 23px; /* 外层卡片标题字体 */
+	font-weight: bold;
+	text-align: center;
+	color: #333;
+}
+```
+
 
 * **template #header 是 Element Plus（或較新版本的 Element UI）中的插槽寫法**。這裡使用了 #header 插槽來插入標題，**這種寫法更加現代化和靈活**，支持多個插槽和更複雜的內容。
 
