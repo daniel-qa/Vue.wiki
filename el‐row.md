@@ -6,8 +6,7 @@
  2 . 要配合 row 使用 
 ```
 
-* el-row 的三等分範例，不需要放在 container 中
-
+* el-row 的三等分範例
 
 ```
     <el-row style="background-color: #FFFFFF;">
@@ -17,6 +16,14 @@
     </el-row>
 ```
 
+
+* row  中的 col 置中
+```
+  <el-row :gutter="20" justify="center" align="middle">
+    <el-col :span="8">Column 4</el-col>
+    <el-col :span="8">Column 5</el-col>
+  </el-row>
+```
 
 ***
 
