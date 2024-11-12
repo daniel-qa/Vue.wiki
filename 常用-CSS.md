@@ -15,7 +15,7 @@
 
 ## 水平置中
 
-flexbox — 使用 display: flex 和 justify-content: center
+**flexbox — 使用 display: flex 和 justify-content: center**
 
 Flexbox 是一個非常強大的工具，能夠實現各種居中布局。對父元素設置 display: flex，然後使用 justify-content: center 來實現水平方向上的居中。
 
