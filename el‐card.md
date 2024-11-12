@@ -46,13 +46,16 @@
 **EX3**
 
 ```
-      <!-- 第二张子卡片，标题为 接收名單 -->
-      <el-card class="card">
-        <template #header>
-          <span class="head-text">接收名單</span>
-        </template>
-        <!-- 其他内容 -->
-        <div class="card-content">內容區域</div>
-      </el-card>
+<!-- 第二张子卡片，标题为 接收名單 -->
+<el-card class="card">
+  <template #header>
+  	<span class="head-text">接收名單</span>
+  </template>
+  
+  <!-- 其他内容 -->
+  <div class="card-content">
+  	內容區域
+  </div>	
+</el-card>
 ```
 
