@@ -40,6 +40,5 @@
 </el-card>
 ```
 
-**在 Element UI（或 Element Plus）中，<div slot="header" class="clearfix"> 是一個常見的用法，通常出現在使用 el-card 組件時。這段程式碼是用來設置卡片（el-card）的標題區域（header）的內容和樣式**。
-
+**在 Element UI（或 Element Plus）中，< div slot="header" class="clearfix"> 是一個常見的用法，通常出現在使用 el-card 組件時。這段程式碼是用來設置卡片（el-card）的標題區域（header）的內容和樣式**。
 
