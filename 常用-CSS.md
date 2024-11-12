@@ -33,3 +33,12 @@ HTML：
   <div class="child">這是用Flexbox水平居中的元素</div>
 </div>
 ```
+
+* ex: row 的 Button 置中
+```
+  <el-row style="height: 15vh; display: flex; justify-content: center; align-items: center;">
+    <!-- 上一步按钮，触发父组件事件，将 active 设置为 0 -->
+    <el-button type="primary" @click="goPreviousStep">上一步</el-button>
+    <el-button type="primary" @click="goNextStep">下一步</el-button>
+  </el-row>
+```
