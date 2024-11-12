@@ -15,8 +15,34 @@
   </el-col>
 </el-row>
 ```
+如果你想為 el-card 加上自定義的樣式，class="box-card" 就會派上用場。例如：
+
+```
+/* 自定義 .box-card 樣式 */
+.box-card {
+  border: 1px solid #ddd;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  margin: 10px;
+  border-radius: 8px;
+}
+```
+**box-card 是一個常見的自定義類別，用來為 el-card 添加自定義樣式**。即使不使用 box-card 類別，el-card 本身也會有預設的樣式，例如：邊框、陰影效果, 頭部區域（如果使用了 slot="header"）, 內容區域的排版等。
+
+**EX2**
+
+```
+<el-card class="box-card">
+  <div slot="header" class="clearfix">
+    <span>區塊 1</span>
+  </div>
+  <div>內容區域 1</div>
+</el-card>
+```
+
+**在 Element UI（或 Element Plus）中，<div slot="header" class="clearfix"> 是一個常見的用法，通常出現在使用 el-card 組件時。這段程式碼是用來設置卡片（el-card）的標題區域（header）的內容和樣式**。
 
 * **box-card** 是一個常見的自定義類別，用來為 el-card 添加自定義樣式。
 Element UI 並沒有提供預設的 .box-card 類別，這只是開發者在實際開發中自行使用的命名習慣或慣例。
 
-即使不使用 box-card 類別，el-card 本身也會有預設的樣式，例如：邊框、陰影效果, 頭部區域（如果使用了 slot="header"）, 內容區域的排版等。
+
