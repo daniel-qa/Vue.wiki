@@ -35,6 +35,8 @@ HTML：
 ```
 
 * ex: row 的 Button 置中
+
+你可以给 el-row **添加 display: flex 并设置 justify-content: center** 来使其中的按钮水平居中。
 ```
   <el-row style="height: 15vh; display: flex; justify-content: center; align-items: center;">
     <!-- 上一步按钮，触发父组件事件，将 active 设置为 0 -->
