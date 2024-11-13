@@ -71,6 +71,10 @@ export default {
   padding: 50px;
 }
 </style>
-
 ```
+
+* 接著，就可以用 npm run serve 看執行結果
+
+***
+
 * [icon](https://github.com/daniel-qa/Vue/wiki/Element-Icon)
