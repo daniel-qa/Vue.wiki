@@ -1,6 +1,6 @@
 # el-menu
 
-[#](https://element-plus.org/en-US/component/mention.html)
+[#](https://element-plus.org/en-US/component/menu.html#menu)
 
 ```
 <template>
