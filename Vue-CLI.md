@@ -6,7 +6,10 @@
 
 * 安裝
 ```
-npm install -g @vue/cli
+npm install -g @vue/cli       # 安裝 Vue Cli
+```
+```
+npm install element-plus      # 安裝 Element UI
 ```
 
 * 創建 vue cli 專案
