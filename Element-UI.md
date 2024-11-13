@@ -40,7 +40,37 @@ app.use(ElementPlus)
 app.mount('#app')
 ```
 
+## 在组件中使用 Element Plus 组件
 
+现在，Element Plus 已经成功集成到项目中。你可以在任意组件中使用 Element Plus 提供的 UI 组件。下面是一个使用 Element Plus 按钮组件的示例。
 
+* **src/App.vue 示例代码：**
 
+```
+<template>
+  <div id="app">
+    <el-button type="primary" @click="handleClick">点击我</el-button>
+    <el-alert title="这是一条消息" type="success" show-icon></el-alert>
+  </div>
+</template>
+
+<script>
+export default {
+  name: 'App',
+  methods: {
+    handleClick() {
+      this.$message.success('你点击了按钮！');
+    }
+  }
+}
+</script>
+
+<style>
+#app {
+  text-align: center;
+  padding: 50px;
+}
+</style>
+
+```
 * [icon](https://github.com/daniel-qa/Vue/wiki/Element-Icon)
