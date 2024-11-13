@@ -1,5 +1,9 @@
 # [Element UI](https://element-plus.org/en-US/component/checkbox.html)
 
+```
+element-ui：是舊版本，僅支持 Vue 2.x。
+element-plus：是針對 Vue 3 重新設計的版本，支持 Vue 3.x。
+```
 * Vue 和 Element UI CDN
 
 ```
