@@ -9,7 +9,7 @@
 npm install -g @vue/cli       # 安裝 Vue Cli
 ```
 ```
-npm install element-plus      # 安裝 Element UI
+npm install element-plus      # 安裝 Element UI , for Vue3
 ```
 
 * 創建 vue cli 專案
