@@ -56,27 +56,35 @@ app.mount('#app')
 
 ```
 <template>
-  <div id="app">
-    <el-button type="primary" @click="handleClick">点击我</el-button>
-    <el-alert title="这是一条消息" type="success" show-icon></el-alert>
+  <div>
+    <img alt="Vue logo" src="./assets/logo.png">
+    <HelloWorld msg="Welcome to Your Vue.js App"/>
+
+    <!-- Element Plus 按鈕，並綁定 click 事件 -->
+    <el-button type="primary" @click="handleClick">這是 Element Plus 按鈕</el-button>
   </div>
 </template>
 
-<script>
-export default {
-  name: 'App',
-  methods: {
-    handleClick() {
-      this.$message.success('你点击了按钮！');
-    }
-  }
+<script setup>
+import HelloWorld from './components/HelloWorld.vue'
+import { ElButton } from 'element-plus'
+import 'element-plus/dist/index.css'
+
+// 定義點擊事件的處理函數
+const handleClick = () => {
+  console.log("按鈕被點擊了！")
+  alert("按鈕被點擊了！")
 }
 </script>
 
 <style>
 #app {
+  font-family: Avenir, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
   text-align: center;
-  padding: 50px;
+  color: #2c3e50;
+  margin-top: 60px;
 }
 </style>
 ```
