@@ -96,7 +96,7 @@
 
 ## Cascader 的插槽功能
 
-用來對 Menu-Item 進行客製，比如增加 Button
+用來對 Menu-Item **進行客製**，比如增加 Button
 
 ```
 <template>
