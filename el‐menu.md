@@ -1,5 +1,7 @@
 # el-menu
 
+[#](https://element-plus.org/en-US/component/mention.html)
+
 ```
 <template>
   <el-menu
