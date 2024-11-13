@@ -4,7 +4,15 @@
 element-ui：是舊版本，僅支持 Vue 2.x。
 element-plus：是針對 Vue 3 重新設計的版本，支持 Vue 3.x。
 ```
-* Vue 和 Element UI CDN
+* 安裝 Element Plus
+
+```
+npm install element-plus # 安裝 Emement Plus
+
+npm list element-plus    # 檢查 Emement Plus
+```
+
+* Vue 和 Element Plus CDN
 
 ```
 <!-- 引入 Vue 3 -->
