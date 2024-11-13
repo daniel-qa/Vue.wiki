@@ -93,3 +93,78 @@
 
 </script>
 ```
+
+## Cascader 的插槽功能
+
+用來對 Menu-Item 進行客製，比如增加 Button
+
+```
+<template>
+  <el-cascader
+    :options="options"
+    v-model="selectedValue"
+    expand-trigger="hover"
+  >
+    <!-- 自定義插槽 -->
+    <template #default="{ node, data }">
+      <div class="custom-menu-item">
+        <span>{{ data.label }}</span>
+        <el-button
+          type="text"
+          size="mini"
+          @click.stop="onButtonClick(data)"
+        >
+          按鈕
+        </el-button>
+      </div>
+    </template>
+  </el-cascader>
+</template>
+
+<script>
+import { defineComponent, ref } from "vue";
+
+export default defineComponent({
+  setup() {
+    const options = ref([
+      {
+        value: "option1",
+        label: "選項 1",
+        children: [
+          {
+            value: "option1-1",
+            label: "選項 1-1",
+          },
+        ],
+      },
+      {
+        value: "option2",
+        label: "選項 2",
+      },
+    ]);
+
+    const selectedValue = ref([]);
+
+    const onButtonClick = (data) => {
+      alert(`你點擊了按鈕: ${data.label}`);
+    };
+
+    return {
+      options,
+      selectedValue,
+      onButtonClick,
+    };
+  },
+});
+</script>
+
+<style>
+.custom-menu-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+</style>
+```
+
+
