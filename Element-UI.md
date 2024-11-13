@@ -12,7 +12,7 @@ npm install element-plus # 安裝 Emement Plus
 npm list element-plus    # 檢查 Emement Plus
 ```
 
-* Vue 和 Element Plus CDN  (==>如果只想用一般 HTML 網頁空間)
+* Vue 和 Element Plus CDN  ( 如果只想用一般 HTML 網頁空間 )
 
 ```
 <!-- 引入 Vue 3 -->
