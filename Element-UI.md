@@ -73,7 +73,7 @@ export default {
 </style>
 ```
 
-* 接著，就可以用 npm run serve 看執行結果
+* 接著，就可以用 **npm run serve** 看執行結果
 
 ***
 
