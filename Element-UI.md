@@ -29,7 +29,7 @@ npm list element-plus    # 檢查 Emement Plus
 
 现在，我们可以在 Vue 项目中使用 Element Plus。打开 src/main.js，并在其中进行如下修改：
 
-**src/main.js 示例代码：**
+**src/main.js**
 
 ```
 import { createApp } from 'vue'
