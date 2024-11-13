@@ -1,4 +1,6 @@
 
+* [多層組件的資料傳輸](https://github.com/daniel-qa/Vue/wiki/%E5%A4%9A%E5%B1%A4%E7%B5%84%E4%BB%B6%E7%9A%84%E8%B3%87%E6%96%99%E5%82%B3%E8%BC%B8)
+
 * [父組件與子組件的 Layout 佈局](https://github.com/daniel-qa/Vue/wiki/%E7%88%B6%E7%B5%84%E4%BB%B6%E8%88%87%E5%AD%90%E7%B5%84%E4%BB%B6%E7%9A%84-Layout-%E4%BD%88%E5%B1%80)
 
 * [Element UI 的 Layout 布局](https://github.com/daniel-qa/Vue/wiki/Layout-%E5%B8%83%E5%B1%80)
