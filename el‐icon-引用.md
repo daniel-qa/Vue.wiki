@@ -2,10 +2,12 @@
 
 [#](https://element-plus.org/en-US/component/icon.html#combined-with-el-icon)
 
+
+* 安裝 icon 套件
 ```
 npm install @element-plus/icons-vue
 ```
-
+* 範例
 ```
 <template>
   <p>
