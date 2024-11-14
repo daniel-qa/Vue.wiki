@@ -7,6 +7,24 @@
 ```
 npm install @element-plus/icons-vue
 ```
+
+```
+<template>
+  <el-icon :size="20">
+    <Search />
+  </el-icon>
+</template>
+
+<script>
+import { Search } from '@element-plus/icons-vue';
+
+export default {
+  components: {
+    Search
+  }
+}
+```
+
 * 範例
 ```
 <template>
