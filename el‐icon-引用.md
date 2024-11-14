@@ -10,19 +10,16 @@ npm install @element-plus/icons-vue
 
 ```
 <template>
-  <el-icon :size="20">
-    <Search />
-  </el-icon>
+  <el-button @click="handleClick">
+    <el-icon>
+      <Plus />
+    </el-icon>
+    新增
+  </el-button>
 </template>
 
-<script>
-import { Search } from '@element-plus/icons-vue';
-
-export default {
-  components: {
-    Search
-  }
-}
+<script setup>
+import { Plus } from '@element-plus/icons-vue';
 ```
 
 * 範例
