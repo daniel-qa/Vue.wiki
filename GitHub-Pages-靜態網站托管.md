@@ -47,7 +47,9 @@ git commit -m "Initial commit"
 ```
 git remote add origin https://github.com/你的帳號/你的專案名稱.git
 ```
-
+```
+git remote add origin https://github.com/daniel-qa/my-project.git
+```
 4 . 推送程式碼:
 
 ```
