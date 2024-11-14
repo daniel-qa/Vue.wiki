@@ -3,6 +3,8 @@
 [#](https://element-plus.org/en-US/component/icon.html#combined-with-el-icon)
 
 
+> 一律使用 < script setup> 的語法，不然很麻煩
+
 * 安裝 icon 套件
 ```
 npm install @element-plus/icons-vue
