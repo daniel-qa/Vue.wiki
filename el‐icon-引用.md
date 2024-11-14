@@ -3,6 +3,10 @@
 [#](https://element-plus.org/en-US/component/icon.html#combined-with-el-icon)
 
 ```
+npm install @element-plus/icons-vue
+```
+
+```
 <template>
   <p>
     with extra class <b>is-loading</b>, your icon is able to rotate 360 deg in 2
