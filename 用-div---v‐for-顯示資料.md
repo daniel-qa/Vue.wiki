@@ -1,5 +1,7 @@
 # 用 div + v-for 顯示資料
 
+* 顯示學校清單，有按鍵
+
 ```
 <template>
     <div class="menu-container">
