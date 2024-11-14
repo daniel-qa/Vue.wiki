@@ -77,6 +77,11 @@ module.exports = {
 }
 ```
 
+要把這行設定加進去
+```
+publicPath: '/my-project/'  // 确保替换成你的 GitHub 仓库名称
+```
+
 重新編譯你的專案。
 
 部署時，確保將 dist 資料夾中的內容複製到 GitHub 儲存庫的根目錄。
