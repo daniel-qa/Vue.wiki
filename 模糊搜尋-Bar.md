@@ -9,6 +9,8 @@ showData 檢查 wordFilter 的值：
 
 **wordFilter 有值，則使用 filter() 方法篩選 tableData 中的每個項目**，檢查其 name 或 shortCode 是否包含 wordFilter 中的值。
 
+> item.shortCode.includes(wordFilter.value)
+
 ```
 <template>
     <div style="margin-bottom: 10px; margin-top: 70px;">
