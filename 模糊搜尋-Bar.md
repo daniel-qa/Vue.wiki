@@ -65,6 +65,23 @@ showData 檢查 wordFilter 的值：
 
 ***
 
-* 說明
+## 說明
 
 **Slot 插槽 (< template #default>)** 是 Vue 提供的一種機制，**允許你定制組件的內部顯示內容**。Element Plus 的組件很多都支持插槽，讓開發者可以自定義顯示邏輯和樣式。
+
+
+**插槽作用域**
+
+{ node, data } 是 el-cascader 組件暴露的作用域對象，它包含了當前節點的信息：
+
+```
+node: 節點相關的資料和屬性，比如節點的層級、選中狀態等。
+node.level: 當前節點的層級（例如 1 表示第一層，2 表示第二層）。
+node.isLeaf: 是否是葉子節點（沒有子節點的節點）。
+node.path: 節點的完整層級路徑。
+data: 當前節點的原始數據，即來自 options 數據結構中定義的內容。
+data.label: 節點的顯示名稱。
+data.value: 節點的值。
+```
+
+**這些數據是 el-cascader 自動傳遞的**，幫助開發者實現靈活的顯示和交互邏輯。
