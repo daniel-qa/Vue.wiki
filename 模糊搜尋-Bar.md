@@ -2,7 +2,7 @@
 
 **wordFilter** 是一個 ref 變量，用來存儲用戶在搜尋框中的輸入值。這是 **el-input 的 v-model 直接綁定的數據**，因此當用戶輸入內容時，wordFilter 會隨之更新。
 
-* **showData** 是一個計算屬性 (computed)，它根據 wordFilter 的值動態過濾 tableData 中的數據。
+* **showData** 是一個計算屬性 (computed)，它**根據 wordFilter 的值動態過濾 tableData **中的數據。
 showData 檢查 wordFilter 的值：
 
 **wordFilter 是空字符串（即沒有輸入），則返回 tableData 中的所有數據**。
