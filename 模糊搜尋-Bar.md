@@ -1,5 +1,7 @@
 # 模糊搜尋 Bar
 
+**wordFilter** 是一個 ref 變量，用來存儲用戶在搜尋框中的輸入值。這是 el-input 的 v-model 直接綁定的數據，因此當用戶輸入內容時，wordFilter 會隨之更新。
+
 ```
 <template>
     <div style="margin-bottom: 10px; margin-top: 70px;">
