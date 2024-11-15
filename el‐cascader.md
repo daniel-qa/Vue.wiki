@@ -2,6 +2,8 @@
 
 * [**多級選擇器**](https://github.com/daniel-qa/Vue/wiki/el%E2%80%90cascader%E2%80%90Ex)
 
+* [**Cascarder + Slot**](https://github.com/daniel-qa/Vue/wiki/Cascarder---Slot)
+
 
 ## Cascader 的插槽功能
 
