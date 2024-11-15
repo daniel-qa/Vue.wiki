@@ -1,0 +1,50 @@
+# 模糊搜尋 Bar
+
+```
+<template>
+    <div style="margin-bottom: 10px; margin-top: 70px;">
+        <div style="display: flex; justify-content: center; align-items: center;">
+            <span style="font-weight: bold; font-size: 23px; margin-right: 5px;">搜尋</span>
+            <el-input v-model="wordFilter" placeholder="請填入簡碼或學校名稱" style="width: 500px;" />
+        </div>
+        <el-table :data="showData" stripe style="width: 100%">
+            <el-table-column prop="code" label="代碼" />
+            <el-table-column prop="shortCode" label="簡碼" />
+            <el-table-column prop="name" label="學校名稱" />
+            <el-table-column label="">
+                <template #default="scope">
+                    <el-button type="primary" size="small" @click="handleUpdSchoolW(scope.row.id, scope.row.name, scope.row.shortCode)">歸戶</el-button>
+                </template>
+            </el-table-column>
+        </el-table>
+    </div>
+</template>
+
+<script setup>
+    import { ref, computed } from 'vue';
+
+    // 三筆硬編碼假資料
+    const tableData = ref([
+        { id: 1, code: "SCHOOL001", shortCode: "SC1", name: "台灣大學1" },
+        { id: 2, code: "SCHOOL002", shortCode: "SC2", name: "台北大學2" },
+        { id: 3, code: "SCHOOL003", shortCode: "SC3", name: "中央大學3" },
+    ]);
+
+    const wordFilter = ref('');
+
+    // 過濾數據
+    const showData = computed(() => {
+        if (!wordFilter.value) return tableData.value;
+        return tableData.value.filter(item =>
+            item.name.includes(wordFilter.value) ||
+            item.shortCode.includes(wordFilter.value)
+        );
+    });
+
+    // 歸戶操作
+    const handleUpdSchoolW = (id, name, shortCode) => {
+        console.log(`歸戶操作: ${name} (${shortCode}), ID: ${id}`);
+        alert(`歸戶成功: ${name} (${shortCode}), ID: ${id}`);
+    };
+</script>
+```
