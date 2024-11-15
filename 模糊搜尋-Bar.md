@@ -67,7 +67,7 @@ showData 檢查 wordFilter 的值：
 
 ## 說明
 
-**Slot 插槽 (< template #default>)** 是 Vue 提供的一種機制，**允許你定制組件的內部顯示內容**。Element Plus 的組件很多都支持插槽，讓開發者可以自定義顯示邏輯和樣式。
+**Slot 插槽 (< template #default>)** 是 Vue 提供的一種機制，**允許你定制組件的內部顯示內容**。Element Plus 的組件很多都支持插槽，可以自定義顯示邏輯和樣式。
 
 
 **插槽作用域**
