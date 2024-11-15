@@ -72,7 +72,7 @@ showData 檢查 wordFilter 的值：
 
 **插槽作用域**
 
-{ node, data } 是 el-cascader 組件暴露的作用域對象，它包含了當前節點的信息：
+**{ node, data } 是 el-cascader 組件暴露的作用域對象，它包含了當前節點的信息**：
 
 ```
 node: 節點相關的資料和屬性，比如節點的層級、選中狀態等。
