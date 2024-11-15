@@ -45,7 +45,9 @@ showData 檢查 wordFilter 的值：
 
     // 過濾數據
     const showData = computed(() => {
+
         if (!wordFilter.value) return tableData.value;
+
         return tableData.value.filter(item =>
             item.name.includes(wordFilter.value) ||
             item.shortCode.includes(wordFilter.value)
