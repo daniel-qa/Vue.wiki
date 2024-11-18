@@ -53,7 +53,9 @@ const fetchData = async () => {
 };
 ```
 
+
 ```
+// 檢查內容
 console.log("status :" + response.data.state);
 
 console.log("id :" + response.data.result[0].id);
