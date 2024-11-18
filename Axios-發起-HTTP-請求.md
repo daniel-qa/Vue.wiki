@@ -53,8 +53,15 @@ const fetchData = async () => {
 };
 ```
 
+```
+console.log("status :" + response.data.state);
 
+console.log("id :" + response.data.result[0].id);
 
+console.log("school name:" + response.data.result[0].schools[0].name);
+
+console.log("school id:" + response.data.result[0].schools[0].id);
+```
 
 ***
 
