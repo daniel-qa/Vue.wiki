@@ -1,4 +1,6 @@
 
+* [Axios 發起 HTTP 請求](https://github.com/daniel-qa/Vue/wiki/Axios-%E7%99%BC%E8%B5%B7-HTTP-%E8%AB%8B%E6%B1%82)
+
 * [el-icon 引用](https://github.com/daniel-qa/Vue/wiki/el%E2%80%90icon-%E5%BC%95%E7%94%A8) 
 
 * [多層組件的資料傳輸](https://github.com/daniel-qa/Vue/wiki/%E5%A4%9A%E5%B1%A4%E7%B5%84%E4%BB%B6%E7%9A%84%E8%B3%87%E6%96%99%E5%82%B3%E8%BC%B8)
