@@ -1,5 +1,65 @@
 # Axios 發起 HTTP 請求
 
+* EX
+
+```
+import axios from 'axios';
+
+const fetchData = async () => {
+    const data = {
+        // 可以随意定义需要传递的内容
+        areaId: '12345',
+        showSchool: true,
+    };
+
+    const response = {
+        data: {
+            state: 200,
+            result: [
+                {
+                    id: '02944f32-f534-3397-ea56-e6f1fc6c3714',
+                    name: '醍摩豆智慧学区',
+                    scCnt: 1,
+                    tchCnt: 7,
+                    schools: [],
+                },
+            ],
+        },
+    };
+
+    try {
+        const response = await axios.post('https://localhost:5001/notice/get-areas', data);
+        
+        // 解构数据
+        const { state, result } = response.data;
+
+        if (state === 200) {
+            console.log('请求成功，解析结果:');
+            result.forEach((area, index) => {
+                console.log(`=== 学区 ${index + 1} ===`);
+                console.log(`学区ID: ${area.id}`);
+                console.log(`学区名称: ${area.name}`);
+                console.log(`学校数量: ${area.scCnt}`);
+                console.log(`老师数量: ${area.tchCnt}`);
+                console.log(`学校列表: ${JSON.stringify(area.schools)}`); // JSON 序列化空数组
+            });
+        } else {
+            console.error('请求失败，状态码或响应状态异常:', response.status, response.data.state);
+        }
+
+    } catch (error) {
+        console.error('请求失败:', error);
+    }
+};
+```
+
+
+
+
+***
+
+* EX2 :
+
 ```
 <template>
   <div>
