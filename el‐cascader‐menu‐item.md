@@ -12,6 +12,8 @@
 
 **若要实现垂直排列**，需要设置 **flex-direction: column。**
 
+
+
 ```
 <el-cascader-menu-item style="width: 800px; height: 500px; display: flex>
 
@@ -21,8 +23,11 @@
 
 * **調整層級 (z-index) 和定位 (position)**
 
-使用 position: relative 或 absolute 與 z-index 設置，使內容位於正確的層級上，避免被遮蔽。
+使用 **position: relative 或 absolute 與 z-index** 設置，使內容位於正確的層級上，避免被遮蔽。
 
+```
+... position: relative; z-index: 10; overflow: auto;">
+```
 ```
 <el-cascader-menu-item 
   style="width: 300px; height: 300px; display: flex; justify-content: center; align-items: center; flex-direction: column; position: relative; z-index: 10; overflow: auto;">
