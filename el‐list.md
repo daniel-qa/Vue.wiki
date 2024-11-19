@@ -71,3 +71,20 @@ height: auto;   /* 確保高度是根據內容自動調整，而不是被默認�
 ```
 這樣就不需要為每個 el-list-item 單獨設置樣式。
 
+## 配合 el-scroll
+
+```
+<template>
+  <el-scrollbar style="max-height: 300px;">
+    <el-list>
+      <el-list-item v-for="(item, index) in items" :key="index">
+        {{ item }}
+      </el-list-item>
+    </el-list>
+  </el-scrollbar>
+</template>
+
+<script setup>
+const items = Array.from({ length: 50 }, (_, i) => `學校 ${i + 1}`);
+</script>
+```
