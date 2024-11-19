@@ -4,6 +4,7 @@
 
 * [**Cascarder 加上 Slot**](https://github.com/daniel-qa/Vue/wiki/Cascader-%E5%8A%A0%E4%B8%8A-Slot)
 
+* [el‐cascader‐menu‐item](https://github.com/daniel-qa/Vue/wiki/el%E2%80%90cascader%E2%80%90menu%E2%80%90item)
 
 ## Cascader 的插槽功能
 
