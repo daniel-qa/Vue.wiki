@@ -4,7 +4,7 @@
 
 ```
 .element {
-  background-color: color;
+  background-color: #FFFFFF;
 }
 ```
 
