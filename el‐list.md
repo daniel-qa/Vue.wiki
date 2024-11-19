@@ -88,3 +88,6 @@ height: auto;   /* 確保高度是根據內容自動調整，而不是被默認�
 const items = Array.from({ length: 50 }, (_, i) => `學校 ${i + 1}`);
 </script>
 ```
+**比起原生滾動條，el-scrollbar 提供了更細緻且風格統一的滾動條。**
+
+**支持事件如 scroll，可以在滾動時觸發回調函數。**
