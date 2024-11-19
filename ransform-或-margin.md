@@ -1,7 +1,7 @@
 # ransform 或 margin
 
 
-transform 和 margin 在偏移元素位置時的主要區別是其影響範圍和應用方式。以下是詳細比較：
+**transform 和 margin 在偏移元素位置時的主要區別是其影響範圍和應用方式**。以下是詳細比較：
 
 ## 1. transform 偏移
 
