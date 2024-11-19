@@ -71,7 +71,7 @@ height: auto;   /* 確保高度是根據內容自動調整，而不是被默認�
 ```
 這樣就不需要為每個 el-list-item 單獨設置樣式。
 
-## 配合 el-scroll
+## 配合 l-scrollbar
 
 ```
 <template>
