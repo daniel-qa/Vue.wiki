@@ -71,15 +71,15 @@ align-items: flex-start; /* 不垂直置中，從頂部對齊 */
 
 ```
 <el-row>
-<el-col :span="8" class="scroll-col">
-  <div>
-	<p>這是第一行文字</p>
-	<p>這是第二行文字</p>
-	<p>這是第三行文字</p>      
-  </div>
-</el-col>
-<el-col :span="8">Column 2</el-col>
-<el-col :span="8">Column 3</el-col>
+	<el-col :span="8" class="scroll-col">
+	  <div>
+		<p>這是第一行文字</p>
+		<p>這是第二行文字</p>
+		<p>這是第三行文字</p>      
+	  </div>
+	</el-col>
+	<el-col :span="8">Column 2</el-col>
+	<el-col :span="8">Column 3</el-col>
 </el-row>
 ```
 
