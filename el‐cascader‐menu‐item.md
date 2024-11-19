@@ -1,4 +1,4 @@
-# 什麼是 <el-cascader-menu-item>？
+# 什麼是 < el-cascader-menu-item>？
 
 功能： 它代表 <el-cascader> 的單個選單項目。
 角色： 用於渲染選擇器中的每一個條目，處理點擊事件、層級顯示、是否可選等行為。
