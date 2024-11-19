@@ -24,3 +24,9 @@ export default {
 };
 </script>
 ```
+
+* 行高调整本质上是 CSS 的 line-height 属性，通过自定义样式或 input-style 参数实现。
+
+* 如果调整后出现高度不对齐，可以同时调整 height 和 padding，以确保整体样式一致。
+
+* el-input 不直接提供行高参数，但开放了样式覆盖的灵活性。
