@@ -4,6 +4,17 @@
 角色： 用於渲染選擇器中的每一個條目，處理點擊事件、層級顯示、是否可選等行為。
 使用場景： 當你需要自定義顯示樣式或行為時，可能需要直0接操作這個組件。
 
+* 調整尺寸大小
+
+```
+<el-cascader-menu-item style="width: 800px; height: 500px; display: flex>
+
+</el-cascader-menu-item>
+```
+
+
+
+***
 
 * 建議的改進方式
 
