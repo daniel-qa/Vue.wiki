@@ -2,7 +2,7 @@
 
 ##  基礎用法：
 
-以下是使用 el-card 的基本代碼範例：
+### 1 以下是使用 el-card 的基本代碼範例：
 
 ```
 <template>
@@ -18,6 +18,25 @@
 
 **卡片內的內容是通過插槽直接放置。**
 
+
+### 插槽自定義：
+
+可以使用插槽來進一步自定義卡片的內容和標題：
+
+```
+<template>
+  <el-card shadow="hover">
+    <template #header>
+      <div style="font-weight: bold;">自定義標題區域</div>
+    </template>
+    <div>這是卡片的主要內容，可以放圖片、文字等。</div>
+  </el-card>
+</template>
+```
+
+**使用 #header 插槽完全自定義標題內容。**
+
+**當鼠標懸停在卡片上時才會顯示陰影。**
 
 ***
 * **EX**
