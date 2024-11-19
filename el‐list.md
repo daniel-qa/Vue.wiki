@@ -20,11 +20,6 @@ const items = ref([
   'Item 3',
   'Item 4',
   'Item 5',
-  'Item 6',
-  'Item 7',
-  'Item 8',
-  'Item 9',
-  'Item 10'
 ]);
 </script>
 
@@ -51,3 +46,13 @@ const items = ref([
 </style>
 ```
 這樣就不需要為每個 el-list-item 單獨設置樣式。
+
+* 關鍵樣式解釋
+
+```
+padding: 5px 10px;    /* 減少內邊距，讓每列的高度變得更緊湊。*/
+
+line-height: 1.5;   /* 設置行高為 1.5，以控制文字的垂直間距。*/
+
+height: auto;   /* 確保高度是根據內容自動調整，而不是被默認的高度限制。*/
+```
