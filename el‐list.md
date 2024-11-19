@@ -36,3 +36,18 @@ const items = ref([
 }
 </style>
 ```
+
+* **el-list-item 使用更緊湊的樣式**
+
+如果想讓所有 el-list-item 都使用更緊湊的樣式，可以在 style 中添加全局樣式：
+
+```
+<style>
+.el-list-item {
+  padding: 5px 10px !important;
+  line-height: 1.5 !important;
+  height: auto !important;
+}
+</style>
+```
+這樣就不需要為每個 el-list-item 單獨設置樣式。
