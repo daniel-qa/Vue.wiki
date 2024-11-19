@@ -58,6 +58,30 @@
 
 **尤其是 justify-content: center; 和 align-items: center;，這種設置會讓所有內容居中，如果內容高度超過可見範圍，部分內容會被裁剪。**
 
+
+**修改建議 1：調整對齊方式**
+
+**讓內容從上到下正常排列：**
+
+```
+<el-cascader-menu-item style="
+    width: 500px;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    z-index: 10;
+    overflow: auto;">
+    
+    <div style="padding: 10px;">
+        1234567890abcdefghijk1234567890
+    </div>
+    <div style="padding: 10px;">
+        1234567890abcdefghijk1234567890
+    </div>
+   
+</el-cascader-menu-item>
+```
 ***
 
 * 建議的改進方式
