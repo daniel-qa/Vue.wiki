@@ -33,6 +33,17 @@
 </el-cascader-menu-item>
 ```
 
+* **position: relative; 的作用：**
+
+**相對定位**：相對於元素原本的位置進行偏移，但它仍占據原本的位置空間，不會影響兄弟元素的佈局。
+
+在不偏移的情況下，啟用 z-index 屬性：若沒有設置 position 或設置為 static，z-index 不會生效。
+
+**z-index: 10; 的作用**：
+
+**堆疊順序控制**：指定元素在 z 軸上的堆疊層級，數值越大，越在上層顯示。
+
+**生效條件**：**z-index 只有在 position 設置為非 static 時有效（如 relative、absolute 或 fixed）**。
 
 ***
 
