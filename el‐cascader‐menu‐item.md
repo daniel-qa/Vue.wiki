@@ -19,9 +19,19 @@
 ```
 
 
-* 調整層級 (z-index) 和定位 (position)
+* **調整層級 (z-index) 和定位 (position)**
 
 使用 position: relative 或 absolute 與 z-index 設置，使內容位於正確的層級上，避免被遮蔽。
+
+```
+<el-cascader-menu-item 
+  style="width: 300px; height: 300px; display: flex; justify-content: center; align-items: center; flex-direction: column; position: relative; z-index: 10; overflow: auto;">
+
+  <div>
+    只有一個學校項目1只有一個學校項目2只有一個學校項目3只有一個學校項目4只有一個學校項目5   
+  </div>
+</el-cascader-menu-item>
+```
 
 
 ***
