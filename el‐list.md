@@ -36,6 +36,17 @@ const items = ref([
 
 ## el-list-item 使用更緊湊的樣式
 
+```
+<el-list>
+  <el-list-item v-for="(school, index) in schoolList" :key="index" style="display: flex; justify-content: space-between; align-items: center; padding: 5px 10px; line-height: 1.5; height: auto;">
+    <span>{{ school.name }}</span>
+    <el-button type="primary" size="small" @click="addSchool(school)">加入</el-button>
+  </el-list-item>
+</el-list>
+
+```
+
+
 * 關鍵樣式解釋
 
 ```
