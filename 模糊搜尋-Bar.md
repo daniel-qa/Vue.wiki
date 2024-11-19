@@ -14,10 +14,12 @@ showData 檢查 wordFilter 的值：
 ```
 <template>
     <div style="margin-bottom: 10px; margin-top: 70px;">
+
         <div style="display: flex; justify-content: center; align-items: center;">
             <span style="font-weight: bold; font-size: 23px; margin-right: 5px;">搜尋</span>
             <el-input v-model="wordFilter" placeholder="請填入簡碼或學校名稱" style="width: 500px;" />
         </div>
+
         <el-table :data="showData" stripe style="width: 100%">
             <el-table-column prop="code" label="代碼" />
             <el-table-column prop="shortCode" label="簡碼" />
