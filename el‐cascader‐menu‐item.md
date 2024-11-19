@@ -50,6 +50,14 @@
 
 **生效條件**：**z-index 只有在 position 設置為非 static 時有效（如 relative、absolute 或 fixed）**。
 
+
+
+* **子元件最上面超框**
+
+**因為父容器內部的布局未考慮到內容的實際高度：**
+
+**尤其是 justify-content: center; 和 align-items: center;，這種設置會讓所有內容居中，如果內容高度超過可見範圍，部分內容會被裁剪。**
+
 ***
 
 * 建議的改進方式
