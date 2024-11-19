@@ -24,7 +24,14 @@ margin-left: 0;
   margin: 5px 0;
 }
 ```
+## 邊框
 
+* div 加邊框
+```
+.bordered-div {
+  border: 2px solid #000000; /* 邊框寬度 2px，實線，顏色為黑色 */
+}
+```
 
 ## 背景色
 
