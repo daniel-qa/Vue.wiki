@@ -26,10 +26,15 @@
 ```
 
 * row 不垂直置中，從頂部對齊
-
+el-row 的 stylle
 ```
 align-items: flex-start; /* 不垂直置中，從頂部對齊 */
 ```
+```
+<el-row style="background-color: #FFFFFF; align-items: flex-start;">
+```
+
+
 
 ***
 
