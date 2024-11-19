@@ -52,13 +52,9 @@ export default {
 }
 </style>
 
-<script>
-export default {
-  data() {
-    return {
-      inputValue: "",
-    };
-  },
-};
+<script setup>
+import { ref } from 'vue';
+
+const inputValue = ref('');
 </script>
 ```
