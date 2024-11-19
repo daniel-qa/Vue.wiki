@@ -82,6 +82,32 @@
    
 </el-cascader-menu-item>
 ```
+
+* 使用 margin 偏移, 修正被父組件遮避的問題
+
+```
+  margin-left: 100px; /* 向右偏移 100px */">
+```
+
+```
+<el-cascader-menu-item style="
+    width: 500px;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: auto;
+    margin-left: 100px; /* 向右偏移 100px */">
+
+    <div style="padding: 10px; text-align: center;">
+        只有一個學校項目1只有一個學校項目2只有一個學校項目3
+    </div>
+</el-cascader-menu-item>
+```
+
+
+
 ***
 
 * 建議的改進方式
