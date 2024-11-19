@@ -6,6 +6,12 @@
 
 * 調整尺寸大小
 
+**Flex 布局默认行为：**
+
+设置 display: flex 后，子元素默认水平排列。
+
+**若要实现垂直排列**，需要设置 **flex-direction: column。**
+
 ```
 <el-cascader-menu-item style="width: 800px; height: 500px; display: flex>
 
