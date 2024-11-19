@@ -34,8 +34,30 @@ align-items: flex-start; /* 不垂直置中，從頂部對齊 */
 <el-row style="background-color: #FFFFFF; align-items: flex-start;">
 ```
 
+## el-col
 
 
+* **line-height**
+
+**要修改 el-col 中每行文字的高度，你可以利用 CSS 控制文本的 line-height 屬性來設定行高。這樣可以確保每行文字之間的垂直間距符合你的需求。**
+
+```
+.text-content p {
+  margin: 5px 0; /* 控制每行文字的上下間距 */
+  line-height: 1.8; /* 調整行高，改變行間距 */
+}
+```
+
+如果 line-height 設置為數字（如 1.8），它會根據元素的字體大小進行縮放。
+
+如果 line-height 設置為具體像素（如 20px），則每行文字的高度會固定為指定值。
+
+
+```
+.custom-col * {
+  line-height: 1.8; /* 這樣所有子元素的文字行高都會改變 */
+}
+```
 ***
 
 
