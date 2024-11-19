@@ -1,5 +1,16 @@
 # 常用 CSS
 
+## 強制套用
+
+**!important 是一個 CSS 關鍵字，用於強制覆蓋其他樣式規則。無論樣式的優先級如何，帶有 !important 的規則都會優先應用**
+
+```
+.element {
+  padding: 10px !important;
+  color: red !important;
+}
+```
+
 ## 限制文字高度
 
 
