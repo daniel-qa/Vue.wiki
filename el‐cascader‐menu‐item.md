@@ -1,0 +1,30 @@
+# 什麼是 <el-cascader-menu-item>？
+
+功能： 它代表 <el-cascader> 的單個選單項目。
+角色： 用於渲染選擇器中的每一個條目，處理點擊事件、層級顯示、是否可選等行為。
+使用場景： 當你需要自定義顯示樣式或行為時，可能需要直0接操作這個組件。
+
+
+* 建議的改進方式
+
+如果你擔心直接使用內部組件的風險，可以改用官方支持的插槽 (scoped slot)：
+
+```
+<el-cascader
+  v-model="selectedValue"
+  :options="areaOptions"
+  placeholder="請選擇學區和學校">
+  <template #default="{ node, data }">
+    <div v-if="node.level === 2" style="padding: 10px;">
+      <!-- 自定義內容 -->
+      <el-input v-model="wordFilter" placeholder="請填入簡碼或學校名稱" style="width: 150px;" clearable />
+      <el-table :data="filteredTableData" border style="width: 100%">
+        <el-table-column prop="date" label="日期" width="180"></el-table-column>
+        <el-table-column prop="name" label="姓名" width="180"></el-table-column>
+        <el-table-column prop="address" label="地址"></el-table-column>
+      </el-table>
+    </div>
+  </template>
+</el-cascader>
+```
+這樣能保證未來框架升級時代碼的兼容性，並避免直接操作內部組件。
