@@ -1,6 +1,23 @@
 # el-card
 
-**EX**
+##  基礎用法：
+
+以下是使用 el-card 的基本代碼範例：
+
+```
+<template>
+  <el-card
+    header="標題文字"
+    shadow="always">
+    <div>這是卡片的主要內容</div>
+  </el-card>
+</template>
+```
+
+
+
+***
+* **EX**
 
 ```
 <el-row gutter="20">
