@@ -1,5 +1,12 @@
 # 常用 CSS
 
+## 背景色
+
+```
+.element {
+  background-color: color;
+}
+```
 
 ## 標題
 
