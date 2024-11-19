@@ -58,6 +58,16 @@ align-items: flex-start; /* 不垂直置中，從頂部對齊 */
   line-height: 1.8; /* 這樣所有子元素的文字行高都會改變 */
 }
 ```
+
+* el-row 滾動的設定
+
+```
+.scroll-col {
+  height: 200px;         /* 設置固定高度 */
+  overflow-y: auto;      /* 垂直方向啟用滾動 */
+  padding: 10px;         /* 可選：為內容添加內邊距 */
+}
+```
 ***
 
 
