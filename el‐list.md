@@ -42,7 +42,7 @@ const items = ref([
 如果想讓所有 el-list-item 都使用更緊湊的樣式，可以在 style 中添加全局樣式：
 
 ```
-<style>
+<style scoped>
 .el-list-item {
   padding: 5px 10px !important;
   line-height: 1.5 !important;
