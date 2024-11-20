@@ -1,5 +1,7 @@
 # el-icon
 
+[#](https://element-plus.org/en-US/component/icon.html#icon-collection)
+
 * **直接在 <el-icon> 标签内部嵌套图标组件（如 < ArrowRight />**
 
 ```
