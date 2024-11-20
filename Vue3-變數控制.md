@@ -7,6 +7,12 @@
 要根據 selectedPath 的值來動態調整 el-col 的 span 值。當 selectedPath 為 0 時，span 的值為 8。
 
 ```
+const computedColWidth = computed(() => {
+  return selectedPath.value === 0 ? 8 : 12; // 其他條件下的值
+});
+```
+
+```
 <template>
   <el-row>
     <el-col :span="computedColWidth">
