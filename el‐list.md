@@ -39,7 +39,8 @@ const items = ref([
 ```
 
 ```
-<el-list class="custom-list">   <!--  套用 Class  -->
+<!-- 套用 Class -->
+<el-list class="custom-list">   
 ```
 
 ```
