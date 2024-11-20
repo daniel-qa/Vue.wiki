@@ -62,3 +62,9 @@ CloseBold  : (打 X )
             <CloseBold />
           </el-icon>
 ```
+```
+function removeSchool(index) {
+  showData.value.splice(index, 1); // 移除指定索引的学校
+  console.log('移除学校:', index);
+}
+```
