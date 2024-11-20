@@ -1,0 +1,13 @@
+# ElMessage
+
+* **ElMessage 主要用于简单的提示消息，如成功、错误、警告等，通常是短暂的、不需要用户交互的通知。**
+
+* **ElMessage 會自动关闭的，除非设置为手动关闭。**
+
+
+```
+ElMessage({
+    message: `已加入 ${school.name}`,  // 显示的提示信息，动态插入 school.name
+    type: "success",  // 消息类型为 "success"，表示成功
+});
+```
