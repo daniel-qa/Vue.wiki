@@ -23,11 +23,49 @@
 特性:
 
 异步操作: watch 可以執行异步操作，比如發送網絡請求、更新 DOM。
+
 副作用: watch 可以產生副作用，比如修改其他數據。
+
 回调函数: watch 接收一个回调函数，当监视的數據发生变化时，该回调函数会被调用。
 
+使用場景:
 
+監聽數據變化後執行异步操作，
 
+比如：
+
+輸入框輸入時，進行实时搜索
+
+數據變化時，保存到本地存储
+
+触发副作用，比如：
+
+顯示/隐藏元素
+
+开启/关闭动画
+
+```
+<template>
+  <input v-model="inputValue" />
+</template>
+
+<script>
+export default {
+  data() {
+    return {
+      inputValue: ''
+    }
+  },
+  watch: {
+    inputValue(newValue) {
+      console.log('Input changed:', newValue)
+      // 发送网络请求
+      this.fetchData(newValue)
+    }
+  }
+}
+</script>
+```
 
 
 ***
