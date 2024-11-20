@@ -27,6 +27,8 @@ function onClick() {
 
 * **EX**
 
+**在按钮中插入图标**
+
 ```
 <template>
   <div>
