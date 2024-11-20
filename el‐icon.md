@@ -50,6 +50,6 @@ function onSearch() {
 ## 常用
 
 ```
-CloseBold
+CloseBold  : (打 X )
 
 ```
