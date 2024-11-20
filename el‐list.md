@@ -50,7 +50,15 @@ const items = ref([
 }
 ```
 
+* **文字靠左對齊，按鍵靠右對齊**
 
+实现文字靠左对齐，按钮靠右对齐，可以使用 Flexbox 布局。
+
+**你可以在 el-list-item 上设置 display: flex，并使用 justify-content: space-between 来将文字和按钮分别放到两端。**
+
+```
+display: flex; justify-content: space-between;
+```
 
 
 ## el-list-item 使用更緊湊的樣式
