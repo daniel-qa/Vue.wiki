@@ -1,5 +1,31 @@
 # el-icon
 
+* 直接在 <el-icon> 标签内部嵌套图标组件（如 < ArrowRight />
+
+```
+<template>
+  <div>
+    <el-button type="primary" @click="onClick">
+      <el-icon>
+        <ArrowRight />
+      </el-icon>
+      下一步
+    </el-button>
+  </div>
+</template>
+
+<script setup>
+import { ArrowRight } from '@element-plus/icons-vue';
+
+function onClick() {
+  console.log('按钮点击了');
+}
+</script>
+
+```
+
+***
+
 * **EX**
 
 ```
