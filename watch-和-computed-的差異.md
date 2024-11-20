@@ -71,7 +71,6 @@ function fetchData(value) {
   // 在这里执行实际的网络请求逻辑
 }
 </script>
-
 ```
 
 
