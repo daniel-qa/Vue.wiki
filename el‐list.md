@@ -35,6 +35,10 @@ const items = ref([
 * el-list 垂直排列
 
 ```
+<el-list style="display: flex; flex-direction: column;">
+```
+
+```
 display: flex;
 flex-direction: column; 
 ```
