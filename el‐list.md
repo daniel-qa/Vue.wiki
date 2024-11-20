@@ -32,7 +32,7 @@ const items = ref([
 </style>
 ```
 
-* 垂直排列
+* el-list 垂直排列
 
 ```
 display: flex;
