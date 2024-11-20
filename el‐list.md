@@ -39,8 +39,14 @@ const items = ref([
 ```
 
 ```
-display: flex;
-flex-direction: column; 
+ <el-list class="custom-list">
+```
+
+```
+.custom-list {
+  display: flex;
+  flex-direction: column; /* 确保子元素按列排列 */
+}
 ```
 
 
