@@ -49,7 +49,16 @@ function onSearch() {
 
 ## 常用
 
+* 移除
 ```
 CloseBold  : (打 X )
-
+```
+```
+        <el-button 
+          type="danger" 
+          size="small" 
+          @click="removeSchool(index)">
+          <el-icon>
+            <CloseBold />
+          </el-icon>
 ```
