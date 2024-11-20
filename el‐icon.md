@@ -52,7 +52,7 @@ function onSearch() {
 * 移除
 ```
 CloseBold  : (打 X )
-Plus       : (加號  + )
+Plus       : (加號 + )
 ```
 ```
 <el-button size="small" @click="removeSchool(index)">
