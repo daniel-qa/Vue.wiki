@@ -54,10 +54,7 @@ function onSearch() {
 CloseBold  : (打 X )
 ```
 ```
-<el-button 
-	type="danger" 
-	size="small" 
-	@click="removeSchool(index)">
+<el-button size="small" @click="removeSchool(index)">
 	<el-icon>
 		<CloseBold />
 	</el-icon>
