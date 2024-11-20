@@ -13,4 +13,6 @@ ElMessage({
 ```
 
 
-**ElMessage 可以设置消息类型（如 success、error、warning）、持续时间、位置等，给开发者提供了更多的控制**。
+* **ElMessage 可以设置消息类型**
+
+**success、error、warning、持续时间、位置等，给开发者提供了更多的控制**。
