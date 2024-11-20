@@ -11,3 +11,6 @@ ElMessage({
     type: "success",  // 消息类型为 "success"，表示成功
 });
 ```
+
+
+**ElMessage 可以设置消息类型（如 success、error、warning）、持续时间、位置等，给开发者提供了更多的控制**。
