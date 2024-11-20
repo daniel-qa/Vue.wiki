@@ -49,22 +49,29 @@
   <input v-model="inputValue" />
 </template>
 
-<script>
-export default {
-  data() {
-    return {
-      inputValue: ''
-    }
-  },
-  watch: {
-    inputValue(newValue) {
-      console.log('Input changed:', newValue)
-      // 发送网络请求
-      this.fetchData(newValue)
-    }
+<script setup>
+import { ref, watch } from 'vue'
+
+// 定义响应式数据
+const inputValue = ref('')
+
+// 监听 inputValue 的变化
+watch(
+  inputValue,
+  (newValue, oldValue) => {
+    console.log(`Input changed from "${oldValue}" to "${newValue}"`)
+    // 发送网络请求
+    fetchData(newValue)
   }
+)
+
+// 模拟发送网络请求的函数
+function fetchData(value) {
+  console.log('Fetching data for:', value)
+  // 在这里执行实际的网络请求逻辑
 }
 </script>
+
 ```
 
 
