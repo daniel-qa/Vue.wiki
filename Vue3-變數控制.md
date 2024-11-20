@@ -1,5 +1,19 @@
 # Vue3 變數控制
 
+
+* **watch**
+```
+// 监听 inputValue 的变化
+watch(
+  inputValue,
+  (newValue, oldValue) => {
+    console.log(`Input changed from "${oldValue}" to "${newValue}"`)
+    // 发送网络请求
+    fetchData(newValue)
+  }
+)
+```
+
 * **computed** 
 
 監聽變數
