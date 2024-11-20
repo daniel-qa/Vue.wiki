@@ -32,6 +32,14 @@ const items = ref([
 </style>
 ```
 
+* 垂直排列
+
+```
+display: flex;
+flex-direction: column; 
+```
+
+
 
 
 ## el-list-item 使用更緊湊的樣式
