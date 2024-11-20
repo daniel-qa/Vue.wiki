@@ -19,6 +19,8 @@ const computedColWidth = computed(() => {
 watch(selectedPath, (newValue, oldValue) => {
   console.log('selectedPath has changed:', newValue, oldValue);
   // 在這裡執行其他操作，例如發送網絡請求
+
+   selectedPath.value === 0 ? 8 : 12;
 });
 </script>
 ```
