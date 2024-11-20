@@ -21,7 +21,6 @@ function onClick() {
   console.log('按钮点击了');
 }
 </script>
-
 ```
 
 ***
