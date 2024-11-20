@@ -1,6 +1,6 @@
 # el-icon
 
-* 直接在 <el-icon> 标签内部嵌套图标组件（如 < ArrowRight />
+* **直接在 <el-icon> 标签内部嵌套图标组件（如 < ArrowRight />**
 
 ```
 <template>
@@ -25,9 +25,7 @@ function onClick() {
 
 ***
 
-* **EX**
-
-**在按钮中插入图标**
+* **在按钮中插入图标**
 
 ```
 <template>
