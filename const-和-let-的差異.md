@@ -36,3 +36,30 @@ let arr = [1, 2, 3];
 arr = [4, 5, 6]; // ✅ 合法：允许重新赋值引用
 ```
 
+## 2. 作用域
+
+* **块级作用域（Block Scope）**
+
+**let 和 const 都是块级作用域声明方式，作用范围限制在 {} 内。**
+
+与 var 不同，var 是函数作用域。
+
+示例：
+
+```
+if (true) {
+    let a = 10;
+    const b = 20;
+}
+console.log(a); // ❌ 报错：a 未定义
+console.log(b); // ❌ 报错：b 未定义
+```
+
+对比 var：
+
+```
+if (true) {
+    var c = 30;
+}
+console.log(c); // ✅ 输出 30（`var` 是函数作用域）
+```
