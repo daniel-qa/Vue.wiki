@@ -63,3 +63,26 @@ if (true) {
 }
 console.log(c); // ✅ 输出 30（`var` 是函数作用域）
 ```
+
+## 3. 暂时性死区（Temporal Dead Zone）
+
+**let 和 const 都有暂时性死区，在声明之前无法访问变量。**
+
+**var 没有暂时性死区，虽然会被提升（Hoisting），但其值为 undefined。**
+
+示例：
+
+```
+console.log(a); // ❌ 报错：Cannot access 'a' before initialization
+let a = 10;
+```
+```
+console.log(b); // ❌ 报错：Cannot access 'b' before initialization
+const b = 20;
+```
+对比 var：
+
+```
+console.log(c); // ✅ 输出 undefined（被提升）
+var c = 30;
+```
