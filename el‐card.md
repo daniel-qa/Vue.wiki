@@ -123,3 +123,20 @@
 * **template #header 是 Element Plus（或較新版本的 Element UI）中的插槽寫法**。這裡使用了 #header 插槽來插入標題，**這種寫法更加現代化和靈活**，支持多個插槽和更複雜的內容。
 
 * **slot="header" 用來定義卡片的標題區域。這是 Element UI 的原生方式。**
+
+***
+
+## el-card 垂直排列
+
+```
+/* 自定義 .box-card 樣式 */
+.box-card {
+  border: 1px solid #ddd;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  margin: 10px;
+  border-radius: 8px;
+  display: flex;        /* 使用 Flexbox 布局 */
+  flex-direction: column; /* 子元素按列方向（纵向）排列 */
+}
+```
