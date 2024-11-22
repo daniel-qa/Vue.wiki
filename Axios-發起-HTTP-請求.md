@@ -1,5 +1,53 @@
 # Axios 發起 HTTP 請求
 
+* 取得資料 API
+
+```
+
+ import axios from 'axios';
+
+ // 获取组件实例的 proxy
+ const { proxy } = getCurrentInstance(); 
+
+  try {
+  	const response = await axios.post('https://localhost:5001/notice/get-areas', data);
+  
+  
+  	console.log("status :" + response.data.state);
+  
+  	console.log("id :" + response.data.result[0].id);
+  
+  	console.log("school name:" + response.data.result[0].schools[0].name);
+  
+  	console.log("school id:" + response.data.result[0].schools[0].id);
+  
+  	// 解构数据
+  	const { state, result } = response.data;
+  
+  	
+  	if (state === 200) {
+  		// 将返回的数据格式化为级联选择器需要的格式
+  		cascaderOptions.value = result.map(area => ({
+  			value: area.id, // 学区ID
+  			label: area.name, // 学区名称
+  			children: area.schools.map(school => ({
+  				value: school.id, // 学校ID
+  				label: school.name // 学校名称
+  			}))
+  		}))
+  	} else {
+  		console.error('请求失败，状态码或响应状态异常:', response.status, response.data.state)
+  	}
+  
+  	
+  
+  } catch (error) {
+  	console.error('请求失败:', error);
+  }
+```
+
+***
+
 * EX
 
 ```
