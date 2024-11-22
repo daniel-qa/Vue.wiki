@@ -1,6 +1,17 @@
 # script setup
 
-* async 函数与普通的 function 
+在 Vue 3 或现代 JavaScript 开发中，如果上下文绑定明确（如组件内部），箭头函数更常用
+
+```
+const fetchData = async () => {
+  // 更加简洁
+};
+```
+
+
+***
+
+* **async 函数与普通的 function** 
 
 ```
 function normalFunction() {
