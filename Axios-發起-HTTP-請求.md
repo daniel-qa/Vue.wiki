@@ -39,8 +39,6 @@
   		console.error('请求失败，状态码或响应状态异常:', response.status, response.data.state)
   	}
   
-  	
-  
   } catch (error) {
   	console.error('请求失败:', error);
   }
