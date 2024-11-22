@@ -1,6 +1,6 @@
 # el-row
 
-* 動態調組 row; 因使用 if-active，所以每個 div 還是獨立運作==> 直接調整需要的 span 就可以了
+* **動態調組 row** ; 因使用 if-active，所以每個 div 還是獨立運作==> 直接調整需要的 span 就可以了
  
   父組件要給予夠大的 span width，細節的佈局，由子組件自己完成( 由 pan 24 計算)
 
