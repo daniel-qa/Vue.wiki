@@ -85,6 +85,15 @@ margin-left: 0;
 
 ## 水平置中
 
+```
+margin: 0 auto;
+```
+```
+<div style="width: 50vh; margin: 0 auto;">
+```
+
+***
+
 **flexbox — 使用 display: flex 和 justify-content: center**
 
 Flexbox 是一個非常強大的工具，能夠實現各種居中布局。
