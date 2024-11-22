@@ -32,6 +32,15 @@
 ```
 
 
+
+在 Vue 3 中，使用 ref 可以直接绑定动态数据，而不需要预定义固定的数据结构。如果接口返回的数据格式是稳定的，你可以直接操作接口返回的数据，例如访问 school.tchCnt，不需要额外定义结构。
+
+```
+<li v-for="school in response" :key="school.id">
+  {{ school.name }} (教师数: {{ school.tchCnt || 0 }}, 学生数: {{ school.scCnt || 0 }})
+</li>
+```
+
 ***
 
 * 取得資料 API
