@@ -1,5 +1,39 @@
 # Axios 發起 HTTP 請求
 
+* **EX**
+```
+    const fetchGeosData = async () => {
+
+        const data = {
+            countryId: "CN",
+            provinceId: "51",
+            cityId: "511600"
+        };
+
+        try {
+            const response = await axios.post('https://localhost:5001/notice/get-geos', data);
+
+            console.log("status :" + response.data.state);
+
+            // 解构数据
+            const { state, result } = response.data;
+
+            if (state === 200) {
+
+                console.error('Success')
+            } else {
+                console.error('请求失败，状态码或响应状态异常:', response.status, response.data.state)
+            }
+
+        } catch (error) {
+            console.error('请求失败:', error);
+        }       
+    };
+```
+
+
+***
+
 * 取得資料 API
 
 ```
