@@ -1,10 +1,36 @@
 # el-cascader
 
+## 跨层自定义样式：
+
+ **不同层级的菜单宽度可以通过 node.level 条件单独设置样式。**
+
+
+* **通过层级判断（推荐）**：
+
+node.level 可以用来判断菜单的层级，并动态绑定样式：
+
+```
+<template #default="{ node, data }">
+  <div
+    :style="{
+      minWidth: node.level === 2 ? '300px' : '200px',
+      maxWidth: node.level === 2 ? '500px' : '300px',
+    }"
+  >
+    {{ data.label }}
+  </div>
+</template>
+```
+
+
+***
+
 * [**多級選擇器**](https://github.com/daniel-qa/Vue/wiki/el%E2%80%90cascader%E2%80%90Ex)
 
 * [**Cascarder 加上 Slot**](https://github.com/daniel-qa/Vue/wiki/Cascader-%E5%8A%A0%E4%B8%8A-Slot)
 
 * [**el‐cascader‐menu‐item**](https://github.com/daniel-qa/Vue/wiki/el%E2%80%90cascader%E2%80%90menu%E2%80%90item)
+
 
 ## Cascader 的插槽功能
 
