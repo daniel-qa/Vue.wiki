@@ -4,8 +4,39 @@
 
  **不同层级的菜单宽度可以通过 node.level 条件单独设置样式。**
 
+### 通过 popper-class 自定义样式，避免重复编写逻辑。
 
-* **通过层级判断（推荐）**：
+
+```
+<el-cascader
+  v-model="selected"
+  :options="options"
+  :props="props"
+  popper-class="custom-cascader-menu"
+  filterable
+>
+  <template #default="{ node, data }">
+    <div>
+      {{ data.label }}
+    </div>
+  </template>
+</el-cascader>
+
+<style>
+/* 全局设置第二层菜单高度 */
+.custom-cascader-menu .el-cascader-menu:nth-of-type(2) {
+  min-width: 300px;
+  max-width: 500px;
+  min-height: 150px; /* 设置最小高度 */
+  max-height: 300px; /* 设置最大高度 */
+  overflow: auto;    /* 内容超出时滚动 */
+}
+</style>
+
+```
+
+
+### **通过层级判断（推荐）**：
 
 node.level 可以用来判断菜单的层级，并动态绑定样式：
 
