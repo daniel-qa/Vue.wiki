@@ -10,16 +10,33 @@
 node.level 可以用来判断菜单的层级，并动态绑定样式：
 
 ```
+<!-- 自定义选项内容 -->
 <template #default="{ node, data }">
-  <div
-    :style="{
-      minWidth: node.level === 2 ? '300px' : '200px',
-      maxWidth: node.level === 2 ? '500px' : '300px',
-    }"
-  >
-    {{ data.label }}
-  </div>
-</template>
+
+       <!-- 第一層選單，显示选项的文字 -->
+       <template v-if="node.level === 1">
+           11111           
+       </template>
+
+       <!-- 第二層選單，显示选项的文字 -->
+       <template v-if="node.level === 2">
+             <div
+				:style="{
+				  minWidth: '300px',
+				  maxWidth: '500px',
+				  minHeight: '150px',
+				  maxHeight: '300px',
+				  overflow: 'auto'
+				}"
+			  >
+				<div style="display: flex; flex-direction: column; gap: 10px;">
+					{{ data.label }}
+				</div>		
+			</div>
+		</template>
+		
+</template>	
+		
 ```
 
 
