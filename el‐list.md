@@ -2,34 +2,39 @@
 
 ```
 <template>
-  <el-scrollbar style="height: 300px; width: 300px;">
-    <el-list>
-      <el-list-item v-for="(item, index) in items" :key="index">
-        {{ item }}
-      </el-list-item>
-    </el-list>
-  </el-scrollbar>
+    <el-scrollbar style="height: 100vh; width: 400px;">
+        <el-list>
+            <el-list-item v-for="(item, index) in items" :key="index">
+
+                <div style="display: flex; flex-direction:column; align-items: flex-start;height:100px;
+                          background:#ffffff;
+                          justify-content:center;
+                          align-items:center;
+                          padding: 0px;
+                          border: 2px solid #4CAF50;
+                          border-radius: 8px;
+                          box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+                            ">
+
+                    {{ item }}
+                </div>
+            </el-list-item>
+        </el-list>
+    </el-scrollbar>
 </template>
 
 <script setup>
-import { ref } from 'vue';
+    import { ref } from 'vue';
 
-const items = ref([
-  'Item 1',
-  'Item 2',
-  'Item 3',
-  'Item 4',
-  'Item 5',
-]);
+    const items = ref([
+        'Item 1',
+        'Item 2',
+        'Item 3',
+        'Item 4',
+        'Item 5',
+    ]);
 </script>
 
-<style scoped>
-.el-scrollbar {
-  /* 可以根据需要设置宽高 */
-  height: 300px;
-  max-height: 400px;
-}
-</style>
 ```
 
 * el-list 垂直排列
