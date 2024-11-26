@@ -34,9 +34,9 @@ padding: 5px 10px;
 
 
 ```
-  <div style="margin: 5px 0;">
-    <!-- 內容放這裡 -->
-  </div>
+<div style="margin: 5px 0;">
+  <!-- 內容放這裡 -->
+</div>
 ```
 
 **margin: 5px 0; 是用來設置元素上下邊距的 CSS 屬性。**
