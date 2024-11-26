@@ -16,7 +16,7 @@
                      class="list-item"
                      @click="setActive(index)">
                     {{ item }}
-                    <el-button size="small" @click.stop="addToColumn3(item)">加入</el-button>                    
+                    <el-button size="small" @click.stop="addToColumn3(item)" type="success">加入</el-button>                    
                 </div>
             </div>
         </el-col>
@@ -32,7 +32,7 @@
                      class="list-item sub-item"
                      @click="setActive2(subIndex)">
                     {{ subItem }}                    
-                    <el-button size="small" @click.stop="addToColumn3(subItem)">加入</el-button>
+                    <el-button size="small" @click.stop="addToColumn3(subItem)" type="success">加入</el-button>
                 </div>
             </div>
         </el-col>
@@ -46,7 +46,7 @@
                      class="list-item">
                     {{ item }}
                     
-                    <el-button @click.stop="removeFromColumn3(index)" size="small">刪除</el-button>
+                    <el-button @click.stop="removeFromColumn3(index)" size="small" type="warning">刪除</el-button>
                 </div>
             </div>
         </el-col>
@@ -143,21 +143,7 @@
             color: white;
         }
 
-    /* 按钮样式 */
-    button {
-        margin-left: 10px;
-        padding: 3px 6px; /* 缩小按钮的内边距 */
-        background-color: #4CAF50;
-        color: white;
-        border: none;
-        border-radius: 5px;
-        cursor: pointer;
-        font-size: 12px; /* 缩小字体大小 */
-    }
 
-        button:hover {
-            background-color: #45a049;
-        }
 
     /* Column 3 的样式，限制高度并开启滚动 */
     .column3 {
@@ -165,4 +151,5 @@
         overflow-y: auto; /* 启用垂直滚动条 */
     }
 </style>
+
 ```
