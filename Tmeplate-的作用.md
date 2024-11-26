@@ -68,3 +68,19 @@
 </div>
 ```
 使用 < template> 則避免了這個問題。
+
+
+***
+
+* **template 标签是逻辑性的，不会渲染到页面，因此不能定义 style，需要将样式应用到可渲染的 DOM 元素（如 div、span 等）上。**
+
+```
+<template>
+  <div style="display: flex; flex-direction: column; align-items: center;">
+    <!-- 第一层菜单，显示选项的文字 -->
+    <div v-if="node.level === 1" class="menu-option">
+      {{ node.text }}
+    </div>
+  </div>
+</template>
+```
