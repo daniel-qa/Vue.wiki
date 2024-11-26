@@ -1,5 +1,17 @@
 # script setup
 
+* 用 function，比較不會出錯
+
+```
+    function handleClick(index) {
+
+        selectedIndex.value = index;
+        //alert(index);
+    }
+```
+
+***
+
 在 Vue 3 或现代 JavaScript 开发中，如果上下文绑定明确（如组件内部），箭头函数更常用
 
 ```
