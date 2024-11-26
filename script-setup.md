@@ -3,11 +3,11 @@
 * 用 function，比較不會出錯
 
 ```
-    function handleClick(index) {
+function handleClick(index) {
 
-        selectedIndex.value = index;
-        //alert(index);
-    }
+    selectedIndex.value = index;
+    //alert(index);
+}
 ```
 
 ***
