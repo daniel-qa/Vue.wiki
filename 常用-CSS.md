@@ -33,6 +33,12 @@ padding: 5px 10px;
 ## 限制文字高度
 
 
+```
+  <div style="margin: 5px 0;">
+    <!-- 內容放這裡 -->
+  </div>
+```
+
 **margin: 5px 0; 是用來設置元素上下邊距的 CSS 屬性。**
 
 margin: 5px 0; 是一個簡寫形式，等價於：
