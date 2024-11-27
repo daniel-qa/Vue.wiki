@@ -4,12 +4,9 @@
 * http.js
 
 ```
-
-
 import axios from 'axios';
 axios.defaults.timeout = 1000000; //设置超时时长
 axios.defaults.baseURL = '';
-
 
 /**
  * 封装post请求
