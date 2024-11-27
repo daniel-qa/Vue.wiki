@@ -42,6 +42,7 @@ ext-align: left;
 ```
 
 
+
 ## 限制文字高度
 
 
@@ -72,6 +73,15 @@ margin-left: 0;
   margin: 5px 0;
 }
 ```
+
+## 佔空間
+
+```
+<span style="display: block; font-size: 10px; line-height: 1.2; text-align: left;">
+    <br>  <!-- 暫時排版用-->
+</span>
+```
+ 
 ## 邊框
 
 * div 加邊框
