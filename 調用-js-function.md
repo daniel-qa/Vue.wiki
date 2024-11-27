@@ -1,5 +1,17 @@
 # 調用 js function
 
+* index.js
+
+```
+import { post, fetch } from '@/until/http.js'
+export default {
+    //获取版本
+    versions(data) {
+        return post('/core/system-info', data)
+    }, 
+}	
+```
+
 
 * http.js
 
