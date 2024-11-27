@@ -36,7 +36,9 @@ padding: 5px 10px;
 ext-align: left;
 ```
 ```
-<span style="display: block; font-size: 10px; line-height: 1.2;text-align: left;"><el-button @click="mytest">測試</el-button></span>
+<span style="display: block; font-size: 10px; line-height: 1.2;text-align: left;">
+    <el-button @click="mytest">測試</el-button>
+</span>
 ```
 
 
