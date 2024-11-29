@@ -45,7 +45,6 @@ ext-align: left;
 
 ## 限制文字高度
 
-
 ```
 <div style="margin: 5px 0;">
   <!-- 內容放這裡 -->
@@ -72,6 +71,14 @@ margin-left: 0;
 .text-content p {
   margin: 5px 0;
 }
+```
+
+### 小按鍵
+
+```
+<span style="display: block; font-size: 10px; line-height: 1.2; text-align: left;">
+    <el-button @click="mytest" size="mini">測試</el-button>
+</span>
 ```
 
 ## 佔空間
