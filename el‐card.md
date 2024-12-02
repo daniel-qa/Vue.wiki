@@ -48,7 +48,7 @@
     style="width: 300px; height: 200px;">
 ```
 
-* el-card 的 header 區域有一個默認的 CSS 類名 .el-card__header，可以通過自定義樣式進行覆蓋：
+* el-card 的 header 區域有一個默認的 CSS 類名 **.el-card__header**，可以通過自定義樣式進行覆蓋：
 ```
     .header-container {
         height: 162px; /* 固定 header 的高度 */        
