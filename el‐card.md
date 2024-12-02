@@ -48,6 +48,13 @@
     style="width: 300px; height: 200px;">
 ```
 
+* 履寫 el-card 的內置設定高度
+```
+    .header-container {
+        height: 162px; /* 固定 header 的高度 */        
+    }
+```
+
 ***
 * **EX**
 
