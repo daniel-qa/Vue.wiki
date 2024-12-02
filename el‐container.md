@@ -1,6 +1,18 @@
 # el-container
 
-**示範如何使用 el-container，進行佈版，和用 v-if 進行顯示切換**
+* 標題列
+
+```
+<el-container style="display: flex; flex-direction: column;height:162px;">
+    
+        <h2> New Message </h2>
+    
+        <h1> New Message </h1>                            
+
+</el-container>
+```
+
+*  **示範如何使用 el-container，進行佈版，和用 v-if 進行顯示切換**
 
 ```
 <template>
