@@ -4,10 +4,10 @@ LESS 就是把 css 的設定值，改為變數，統一管理的方式
 
 * 範例
 
-```
+
 LESS 文件：styles.less
-less
-複製程式碼
+
+```
 // 定义变量
 @primary-color: #4CAF50;
 
