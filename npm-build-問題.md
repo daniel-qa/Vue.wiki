@@ -55,6 +55,18 @@ Webpack 或 Vite 配置被修改：自定义配置导致构建失败。
 
 
 ***
+## 什麼時候需要 npm run build ?
+
+您修改前端代码后，并非每次都需要运行 npm run build。在开发阶段，优先使用 npm run serve，以提升效率。只有在以下情况时才需要运行 npm run build：
+
+* 1 . 准备部署到生产环境。
+
+* 2 . 修改了会影响打包结果的配置。
+
+* 3 . 使用 ASP.NET 托管前端时，需要更新静态资源。
+
+
+***
 
 ## package-lock.json 的作用
 
