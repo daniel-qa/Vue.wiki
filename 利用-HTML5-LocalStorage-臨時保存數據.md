@@ -6,18 +6,17 @@
 
 ```
 watch: {
-  listData(newVal, oldVal) {
-    console.log("listData changed:", newVal, oldVal);
+    listData(newVal, oldVal) {
+        console.log('listData changed:', newVal, oldVal);
 
-    // 保存到 localStorage
-    const log = {
-      timestamp: new Date().toISOString(),
-      newValue: newVal,
-      oldValue: oldVal,
-    };
-    localStorage.setItem("listDataLog", JSON.stringify(log));
-  },
-},
+        // 保存到 localStorage
+        const log = {
+            timestamp: new Date().toISOString(),
+            newValue: newVal,
+            oldValue: oldVal,
+        };
+        localStorage.setItem("listDataLog", JSON.stringify(log));
+    },
 ```
 
 ## 查看存储内容
