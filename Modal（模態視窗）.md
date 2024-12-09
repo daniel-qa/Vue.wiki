@@ -24,3 +24,5 @@ Modal 畫面能解決這簡單的問題：使用者很容易分心，因此有�
 > Modal 產生注意力，讓人完成某項工作或略過訊息、畫面之前，無法做其他事情。 — Apple
 
 >「得要讓使用者進行某特定工作、決定或知曉的重要資訊」— [Google](https://material.io/design/components/dialogs.html#usage)
+
+> 盡可能不要使用 Modal。一般來說，人們喜歡以非線性的方式與 App 互動。只有在非得要抓住注意力、必須完成或放棄某項工作才可以繼續使用 App 的時候，才考慮做 Modal，要不然就是要儲存重要資料。— Apple
