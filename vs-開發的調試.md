@@ -1,7 +1,7 @@
 # vs 開發的調試
 
 
-* 忽然 憑證的檢查
+* 忽略憑證的檢查
 
 ```
  devServer: {
@@ -17,6 +17,7 @@
     },
 ```
 
+* 比較完整的代碼
 ```
 module.exports = {
     outputDir: '../wwwroot',
