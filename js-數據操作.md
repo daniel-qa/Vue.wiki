@@ -40,7 +40,7 @@ item1, item2, ...：
 
 要插入的新元素（可选）。
 
-如果没有提供这些参数，splice 只会删除元素。
+**如果没有提供这些参数，splice 只会删除元素。**
 
 ```
 items.value.splice(index, 1)
