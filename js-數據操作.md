@@ -19,6 +19,29 @@
 
 **splice() 用于添加、删除或替换数组中的元素，会直接修改原数组。**
 
+
+* 語法
+
+```
+array.splice(start, deleteCount, item1, item2, ...)
+```
+
+start：
+
+起始索引，从哪里开始操作。
+如果为负值，从数组末尾开始计算。
+
+deleteCount：
+
+要删除的元素个数。
+如果为 0，则不会删除任何元素。
+
+item1, item2, ...：
+
+要插入的新元素（可选）。
+
+如果没有提供这些参数，splice 只会删除元素。
+
 ```
 items.value.splice(index, 1)
 ```
