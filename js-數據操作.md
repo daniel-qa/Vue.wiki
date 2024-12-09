@@ -15,7 +15,9 @@
     };
 ```
 
-## **splice**
+### splice() 方法
+
+**splice() 用于添加、删除或替换数组中的元素，会直接修改原数组。**
 
 ```
 items.value.splice(index, 1)
