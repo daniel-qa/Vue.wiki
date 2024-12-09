@@ -17,3 +17,5 @@
 * [多層組件的資料傳輸](https://github.com/daniel-qa/Vue/wiki/%E5%A4%9A%E5%B1%A4%E7%B5%84%E4%BB%B6%E7%9A%84%E8%B3%87%E6%96%99%E5%82%B3%E8%BC%B8)
 
 * [數據觀察](https://github.com/daniel-qa/Vue/wiki/%E6%95%B8%E6%93%9A%E8%A7%80%E5%AF%9F)
+
+* [函式控制](https://github.com/daniel-qa/Vue/wiki/%E5%87%BD%E5%BC%8F%E6%8E%A7%E5%88%B6)
