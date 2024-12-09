@@ -20,3 +20,5 @@ Modal 對話框視窗具有其自己的消息循環和不同於主線程的視�
 ## 為什麼要使用 Modal 模式？
 
 Modal 畫面能解決這簡單的問題：使用者很容易分心，因此有時候要抓住他們的全部注意力（[來源](https://web.archive.org/web/20100227095647/quince.infragistics.com/Patterns/Modal%20Panel.html)）。而 Modal 就是在做這件事：要專注在某單一工作後才可以繼續。
+
+> Modal 產生注意力，讓人完成某項工作或略過訊息、畫面之前，無法做其他事情。 — Apple
