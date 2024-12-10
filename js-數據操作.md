@@ -1,5 +1,25 @@
 # js 數據操作
 
+## Map
+
+```
+items.value = result.map((area) => area.name);
+```
+result: 假设是一个包含多个对象的数组，每个对象都表示一个“学区”。
+
+```
+result = [
+  { id: 1, name: "学区A" },
+  { id: 2, name: "学区B" },
+  { id: 3, name: "学区C" },
+];
+```
+
+* map 方法:
+
+**map 是 JavaScript 数组的方法，用于对数组中的每个元素执行一次指定的回调函数，并返回一个新数组。**
+
+
 ## Array 
 
 * **push**
