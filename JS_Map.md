@@ -12,7 +12,7 @@ subItems.value = result.map((area) =>
 	}))
 );
 ```
-* 在 map 中直接添加固定字段
+* **在 map 中直接添加固定字段**
 
 **在 map 操作中为每一项添加 receiveType，默认值为 null：**
 
