@@ -3,6 +3,21 @@
 ## [Map](https://github.com/daniel-qa/Vue/wiki/JS_Map)
 
 
+## Array 
+
+* **push**
+
+```
+    const addSchool = (school) => {
+      // 添加新的学校
+      items.value.push(school.name);
+      ElMessage({
+        message: `已加入 ${school.name}`,
+        type: "success",
+      });
+    };
+```
+
 ### splice() 方法
 
 **splice() 用于添加、删除或替换数组中的元素，会直接修改原数组。**
