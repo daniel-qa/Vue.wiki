@@ -33,17 +33,3 @@ result = [
 ```
 items.value = ["学区A", "学区B", "学区C"];
 ```
-## Array 
-
-* **push**
-
-```
-    const addSchool = (school) => {
-      // 添加新的学校
-      items.value.push(school.name);
-      ElMessage({
-        message: `已加入 ${school.name}`,
-        type: "success",
-      });
-    };
-```
