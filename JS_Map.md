@@ -1,5 +1,19 @@
 # JS_Map
 
+* map 再 mapy
+
+```
+// 更新子级菜单（学校），存储完整信息
+subItems.value = result.map((area) =>
+	area.schools.map((school) => ({
+		id: school.id,
+		name: school.name,
+		tchCnt: school.tchCnt,
+	}))
+);
+```
+
+***
 
 ```
 items.value = result.map((area) => area.name);
