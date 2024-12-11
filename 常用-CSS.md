@@ -6,6 +6,7 @@
 
 ## 滑鼠懸停色
 
+* **hover** 
 ```
 <template>
     <div>
