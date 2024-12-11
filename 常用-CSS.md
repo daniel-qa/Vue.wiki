@@ -24,6 +24,9 @@
 }
 ```
 
+没有 style 时：使用 .list 的默认高度（例如 height: 680px;）。
+
+有 style 时：以 style 的值为准，覆盖默认高度。
 
 
 
