@@ -64,3 +64,15 @@ effect 屬性控制標籤的主題樣式。
 <el-tag style="background-color: #f56c6c; color: white;">自定義顏色</el-tag>
 <el-tag style="border-color: #e6a23c; color: #e6a23c;">自定義邊框</el-tag>
 ```
+
+### 參數屬性
+
+常用屬性
+
+| 屬性               | 說明                 | 類型     | 可選值                        | 預設值  |
+|--------------------|----------------------|----------|-------------------------------|---------|
+| `type`            | 標籤的樣式類型       | `string` | `success` / `info` / `warning` / `danger` | —       |
+| `size`            | 標籤的大小           | `string` | `large` / `default` / `small` | `default` |
+| `effect`          | 標籤的主題樣式       | `string` | `dark` / `light` / `plain`    | `light` |
+| `closable`        | 是否可關閉           | `boolean`| —                             | `false` |
+| `disable-transitions` | 是否禁用漸變動畫  | `boolean`| —                             | `false` |
