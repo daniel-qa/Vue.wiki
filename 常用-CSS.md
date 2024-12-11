@@ -4,6 +4,32 @@
 
 * **如果調不動，就是 element plus 已經寫死，要調 element plus 的參數**
 
+## 滑鼠懸停色
+
+```
+<template>
+    <div>
+        <div class="list-item">項目 1</div>
+        <div class="list-item">項目 2</div>
+        <div class="list-item">項目 3</div>
+    </div>
+</template>
+
+<style scoped>
+.list-item {
+    padding: 10px;
+    margin: 5px;
+    background-color: #f5f5f5; /* 默認背景顏色 */
+    cursor: pointer; /* 改變鼠標樣式 */
+    transition: background-color 0.3s ease; /* 添加背景顏色變化的過渡效果 */
+}
+
+.list-item:hover {
+    background-color: #e0f0ff; /* 懸停時的背景顏色 */
+}
+</style>
+```
+
 ## 增加空白
 
 ```
