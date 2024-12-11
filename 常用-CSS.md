@@ -4,6 +4,29 @@
 
 * **如果調不動，就是 element plus 已經寫死，要調 element plus 的參數**
 
+## 套用預設，及使用自定義
+
+```
+<div class="list">
+    <!-- 使用默认高度 680px -->
+</div>
+<div class="list" style="height: 700px;">
+    <!-- 自定义高度为 700px -->
+</div>
+```
+```
+.list {
+    width: 100%;
+    height: 680px; /* 默认高度 */
+    border: 1px solid #ccc;
+    padding: 10px;
+    overflow-y: auto;
+}
+```
+
+
+
+
 ## 滑鼠懸停色
 
 * **hover** 
