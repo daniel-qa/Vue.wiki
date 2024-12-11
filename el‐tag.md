@@ -27,6 +27,8 @@ const onTagClose = () => {
 
 type 屬性可用來快速設置標籤的顏色。
 
+
+![](https://github.com/daniel-qa/Vue/blob/main/PIC/el-tag2.png?raw=true)
 ```
 <el-tag type="success">成功</el-tag>
 <el-tag type="info">信息</el-tag>
