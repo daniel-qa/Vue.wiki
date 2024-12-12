@@ -3,3 +3,7 @@
 
 
 * **Debugger**;  vs 的 IDE 也要下中斷點，才會停住
+
+* 圖生程式
+
+https://claude.ai/onboarding
