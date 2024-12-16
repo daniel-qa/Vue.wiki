@@ -62,14 +62,10 @@ Column 3：目前是空白，尚未添加邏輯或功能。
                 </div>
             </div>
 
-
         </el-col>
-
-
 
         <el-col :span="8">Column 3</el-col>
     </el-row>
-
 
 </template>
 
