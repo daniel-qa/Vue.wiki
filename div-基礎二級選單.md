@@ -17,7 +17,7 @@ Column 3：目前是空白，尚未添加邏輯或功能。
 
 * **2 .邏輯狀態管理**
 
-items 和 items2：分別定義兩個列表數據。
+**items 和 items2：分別定義兩個列表數據。**
 
 **activeIndex 和 activeIndex2：使用 ref 定義兩個變數來儲存當前選中的索引**。
 
