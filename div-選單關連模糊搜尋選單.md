@@ -2,11 +2,17 @@
 
 ## 邏輯流程圖
 
-1 .用戶點擊學區 → setActive(index) 設置選中學區 → activeIndex 更新。
+* **1 .用戶點擊學區 → setActive(index) 設置選中學區 → activeIndex 更新。**
 
-2 .計算屬性 filteredSubItems 根據 activeIndex 和 searchQuery 過濾學校列表。
+* **2 .計算屬性 filteredSubItems 根據 activeIndex 和 searchQuery 過濾學校列表。**
 
-3 .第二級菜單渲染學校列表。
+```
+   這裡使用 ref，動態響應數據，當改變 activeIndex 時，觸發 computed
+   
+   計算公式 filteredSubItems ，進行數據的過濾，更新
+```
+
+* **3 .第二級菜單渲染學校列表。**
  
 > 用戶選擇學校 → setActive2(subIndex) 設置選中的學校。
 
