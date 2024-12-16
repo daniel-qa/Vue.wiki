@@ -27,6 +27,26 @@ Column 3：目前是空白，尚未添加邏輯或功能。
 
 **當點擊列表中的某個項目時，更新對應的 activeIndex 或 activeIndex2，以此來控制選中狀態。**
 
+
+* **3 .選中項目的樣式變化**
+
+* **使用動態 :class 綁定：**
+
+```
+:class="{'active': activeIndex === index}"
+```
+
+**判斷當前 index 是否等於 activeIndex，若相等則應用 active 樣式。**
+
+* **list-item.active 樣式定義：**
+
+```
+.list-item.active {
+  background-color: #409eff;
+  color: white;
+}
+```
+
 ```
 <template>
 
