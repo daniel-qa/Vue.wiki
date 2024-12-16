@@ -25,7 +25,7 @@
 ```
 // 过滤学校列表
 const filteredItems = currentSubItems.filter((item) => {
-    item.name.toLowerCase().includes(query); // 判断 name 是否包含关键字
+    return  item.name.toLowerCase().includes(query); // 判断 name 是否包含关键字
 });
 ```
 
