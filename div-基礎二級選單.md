@@ -15,7 +15,17 @@ Column 1 與 Column 2：
 Column 3：目前是空白，尚未添加邏輯或功能。
 
 
+* **2 .邏輯狀態管理**
 
+items 和 items2：分別定義兩個列表數據。
+
+**activeIndex 和 activeIndex2：使用 ref 定義兩個變數來儲存當前選中的索引**。
+
+預設值是 null，表示初始沒有選中任何項目。
+
+setActive(index) 和 setActive2(index)：
+
+當點擊列表中的某個項目時，更新對應的 activeIndex 或 activeIndex2，以此來控制選中狀態。
 
 ```
 <template>
