@@ -1,5 +1,22 @@
 # div 基礎二級選單
 
+* **1 . 元件結構**
+
+el-row：外層使用了 Element Plus 的 el-row 作為行容器。
+
+el-col：將頁面劃分成三個等寬的列（每列 span=8）。
+
+Column 1 與 Column 2：
+
+**使用 v-for 迭代顯示列表內容。**
+
+**點擊每個列表項目時，觸發對應的方法**，**記錄當前的索引並更改 activeIndex 和 activeIndex2**。
+
+Column 3：目前是空白，尚未添加邏輯或功能。
+
+
+
+
 ```
 <template>
 
