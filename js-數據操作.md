@@ -18,6 +18,19 @@
     };
 ```
 
+### filter() 方法
+
+filter() 是 JavaScript 中非常常用且强大的方法，它允许你从一个数组中筛选出满足条件的元素，并返回一个新的数组。
+
+```
+// 过滤学校列表
+const filteredItems = currentSubItems.filter((item) => {
+    item.name.toLowerCase().includes(query); // 判断 name 是否包含关键字
+});
+```
+
+
+
 ### splice() 方法
 
 **splice() 用于添加、删除或替换数组中的元素，会直接修改原数组。**
