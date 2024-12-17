@@ -30,9 +30,8 @@ const selectedValue = ref('')
 
 // 選項列表
 const options = [
-  { value: 'option1', label: '選項一' },
-  { value: 'option2', label: '選項二' },
-  { value: 'option3', label: '選項三' }
+  { value: 'School', label: '學校' },
+  { value: 'ID', label: 'ID' }
 ]
 </script>
 
