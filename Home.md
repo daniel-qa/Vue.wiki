@@ -7,3 +7,13 @@
 * 圖生程式
 
 https://claude.ai/onboarding
+
+* Windows 刪除資料夾
+
+```
+rmdir /s /q node_modules\.cache
+```
+
+/s：刪除指定目錄及其所有子目錄。
+
+/q：靜默模式，無需確認直接刪除。
