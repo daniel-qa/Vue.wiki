@@ -164,7 +164,7 @@ ext-align: left;
 
 margin: 5px 0; 是一個簡寫形式，等價於：
 
-> 上 左  下 右
+> 上 右 下 左
 
 ```
 margin-top: 5px;
