@@ -40,6 +40,12 @@ const options = [
 </style>
 ```
 
+
+***
+## 關於高度
+
+**如果想要调整 el-select 占用的版面高度，可以通过修改 height、padding、line-height、font-size 等属性来实现。**
+
 ***
 ## el-select 在 Element Plus 裡默认的样式
 
