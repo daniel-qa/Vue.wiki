@@ -18,4 +18,13 @@ array.reduce(callback(accumulator, currentValue, currentIndex, array), initialVa
 
 **array（可选）：原始数组。**
 
-initialValue（可选）：累加器的初始值。如果省略，则使用数组中的第一个元素作为初始值。
+**initialValue（可选）：累加器的初始值。如果省略，则使用数组中的第一个元素作为初始值。**
+
+* 示例：
+
+```
+const numbers = [1, 2, 3, 4];
+const sum = numbers.reduce((accumulator, currentValue) => accumulator + currentValue, 0);
+console.log(sum); // 输出 10
+```
+在这个例子中，reduce() 方法将数组中的所有数字相加，返回其和。0 是累加器的初始值。
