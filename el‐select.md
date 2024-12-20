@@ -43,7 +43,7 @@ const options = [
 ***
 ## el-select 在 Element Plus 裡默认的样式
 
-**l-select 在 Element Plus 中有一些默认的样式，这些样式会影响它的外观和布局。以下是一些常见的默认样式：**
+**el-select 在 Element Plus 中有一些默认的样式，这些样式会影响它的外观和布局。以下是一些常见的默认样式：**
 
 ### 1. 宽度和高度
 
