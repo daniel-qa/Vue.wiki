@@ -27,4 +27,6 @@ const numbers = [1, 2, 3, 4];
 const sum = numbers.reduce((accumulator, currentValue) => accumulator + currentValue, 0);
 console.log(sum); // 输出 10
 ```
-在这个例子中，reduce() 方法将数组中的所有数字相加，返回其和。0 是累加器的初始值。
+在这个例子中，reduce() 方法将数组中的所有数字相加，返回其和。
+
+**0 是累加器的初始值，就是  accumulator 一開始的值**
