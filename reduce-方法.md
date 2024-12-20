@@ -8,14 +8,14 @@
 array.reduce(callback(accumulator, currentValue, currentIndex, array), initialValue);
 ```
 
-callback：一个函数，接收四个参数：
+**callback：一个函数，接收四个参数：**
 
-accumulator：累加器，累计计算的结果。
+**accumulator：累加器，累计计算的结果。**
 
-currentValue：数组当前正在处理的元素。
+**currentValue：数组当前正在处理的元素。**
 
-currentIndex（可选）：当前元素的索引。
+**currentIndex（可选）：当前元素的索引。**
 
-array（可选）：原始数组。
+**array（可选）：原始数组。**
 
 initialValue（可选）：累加器的初始值。如果省略，则使用数组中的第一个元素作为初始值。
