@@ -5,7 +5,7 @@
 
 ## Array 
 
-* **push**
+### **push**
 
 ```
     const addSchool = (school) => {
@@ -18,6 +18,7 @@
     };
 ```
 
+### [reduce 方法](https://github.com/daniel-qa/Vue/wiki/reduce-%E6%96%B9%E6%B3%95)
 
 ### filter() 方法
 
