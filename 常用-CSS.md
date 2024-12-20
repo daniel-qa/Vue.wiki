@@ -14,6 +14,25 @@ margin: 10px;
 
 * **如果指定 2 个值，第 1 个值用于上下（top 和 bottom），第 2 个值用于左右（left 和 right）。**
 
+* **如果指定 3 个值：**
+
+第 1 个值用于 top（上）。
+
+第 2 个值用于 left 和 right（左右相同）。
+
+第 3 个值用于 bottom（下）。
+
+示例：
+```
+margin: 5px 10px 15px;
+```
+```
+margin-top: 5px;
+margin-left: 10px;
+margin-bottom: 15px;
+margin-right: 10px;
+```
+
 ## 套用預設，及使用自定義
 
 ```
