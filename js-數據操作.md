@@ -18,6 +18,41 @@
     };
 ```
 
+### concat 方法
+
+**concat 是数组的方法，用于将一个或多个数组或值合并为一个新数组。它不会改变原数组，而是返回一个新的数组。**
+
+* 语法
+
+```
+newArray = array1.concat(array2, array3, ..., value1, value2, ...);
+```
+
+array1：要合并的原始数组。
+array2, array3, ..., value1, value2：要连接到原数组的数组或值。
+
+ex1
+
+```
+const array1 = [1, 2];
+const array2 = [3, 4];
+const array3 = [5, 6];
+
+const result = array1.concat(array2, array3);
+
+console.log(result); // 输出 [1, 2, 3, 4, 5, 6]
+
+```
+ex2
+```
+const array1 = [1, 2];
+const result = array1.concat(3, [4, 5]);
+
+console.log(result); // 输出 [1, 2, 3, 4, 5]
+
+```
+
+
 ### [reduce 方法](https://github.com/daniel-qa/Vue/wiki/reduce-%E6%96%B9%E6%B3%95)
 
 ### filter() 方法
