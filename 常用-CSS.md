@@ -33,6 +33,27 @@ margin-bottom: 15px;
 margin-right: 10px;
 ```
 
+* **4 个值**
+
+第 1 个值用于 top（上）。
+
+第 2 个值用于 right（右）。
+
+第 3 个值用于 bottom（下）。
+
+第 4 个值用于 left（左）。
+
+示例：
+
+```
+margin: 5px 10px 15px 20px;
+```
+```
+margin-top: 5px;
+margin-right: 10px;
+margin-bottom: 15px;
+margin-left: 20px;
+```
 ## 套用預設，及使用自定義
 
 ```
