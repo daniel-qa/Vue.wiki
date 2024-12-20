@@ -31,7 +31,7 @@ newArray = array1.concat(array2, array3, ..., value1, value2, ...);
 array1：要合并的原始数组。
 array2, array3, ..., value1, value2：要连接到原数组的数组或值。
 
-ex1
+ex1:
 
 ```
 const array1 = [1, 2];
@@ -43,7 +43,7 @@ const result = array1.concat(array2, array3);
 console.log(result); // 输出 [1, 2, 3, 4, 5, 6]
 
 ```
-ex2
+ex2:
 ```
 const array1 = [1, 2];
 const result = array1.concat(3, [4, 5]);
