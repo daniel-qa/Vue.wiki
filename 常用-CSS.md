@@ -28,9 +28,9 @@ margin: 5px 10px 15px;
 ```
 ```
 margin-top: 5px;
-margin-left: 10px;
-margin-bottom: 15px;
 margin-right: 10px;
+margin-bottom: 15px;
+margin-left: 10px;
 ```
 
 * **4 个值**
