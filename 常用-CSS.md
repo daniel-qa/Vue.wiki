@@ -114,6 +114,8 @@ ext-align: left;
 
 margin: 5px 0; 是一個簡寫形式，等價於：
 
+> 上 右  下 右
+
 ```
 margin-top: 5px;
 margin-right: 0;
