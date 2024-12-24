@@ -47,6 +47,12 @@ const options = [
 </script>
 ```
 
+ **預設值**
+
+```
+ const value = ref('Option1') // 设置默认值为 Option1
+```
+
 * 範例2
 
 ```
