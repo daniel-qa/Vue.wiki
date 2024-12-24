@@ -2,7 +2,45 @@
 
 [#](https://element-plus.org/en-US/component/select.html)
 
-* 範例
+* 範例 1
+
+```
+<template>
+    <el-select
+      v-model="value"
+      placeholder="Select"
+      size="small"
+      style="width: 240px"
+    >
+      <el-option
+        v-for="item in options"
+        :key="item.value"
+        :label="item.label"
+        :value="item.value"
+      />
+    </el-select>
+  
+</template>
+
+<script lang="ts" setup>
+import { ref } from 'vue'
+
+const value = ref('')
+
+const options = [
+  {
+    value: 'Option1',
+    label: '學校',
+  },
+  {
+    value: 'Option2',
+    label: 'ID',
+  },  
+]
+</script>
+```
+
+* 範例2
 
 ```
 <template>
