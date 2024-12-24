@@ -4,8 +4,13 @@
 
 * 範例1
 
+> 靠左上
+
 ```
 <template>
+
+ <span style="display: block; font-size: 10px; line-height: 1.2; text-align: left;">
+
     <el-select
       v-model="value"
       placeholder="Select"
@@ -19,7 +24,9 @@
         :value="item.value"
       />
     </el-select>
-  
+
+  </span>
+
 </template>
 
 <script lang="ts" setup>
