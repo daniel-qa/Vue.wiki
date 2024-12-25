@@ -17,4 +17,4 @@ import { ref } from "vue";
 
 const radio1 = ref("Value 1");
 </script>
-``
+```
