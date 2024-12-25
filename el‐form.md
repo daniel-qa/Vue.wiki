@@ -2,6 +2,7 @@
 
 [#](https://element-plus.org/en-US/component/form.html)
 
+**範例**
 
 ```
 <template>
@@ -50,4 +51,23 @@ const submitForm = () => {
   margin-bottom: 15px;
 }
 </style>
+```
+
+
+## 常用設定
+
+### label-width
+
+類型: string | number
+
+作用: 設定標籤的固定寬度，單位可以是像素(px)或百分比(%)。
+
+範例:
+
+```
+<el-form :model="form" label-width="100px">
+  <el-form-item label="Email" prop="email">
+    <el-input v-model="form.email" />
+  </el-form-item>
+</el-form>
 ```
