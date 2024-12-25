@@ -20,3 +20,5 @@ import { ref } from "vue";
 const radio1 = ref("Value 1");
 </script>
 ```
+
+radio 不應該有太多的選擇。否則，請改用 Select 組件。
