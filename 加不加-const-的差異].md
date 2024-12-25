@@ -15,3 +15,13 @@
 ### 3 .代码可读性差：
 
 明确声明变量（const 或 let）可以让代码更加规范，便于维护。不加声明的变量容易让开发者误解为已有变量
+
+
+* 範例
+
+```
+// 计算属性：根据关键字过滤列表
+const filteredItems = computed(() => {
+  return items.value.filter((item) => item.includes(query.value));
+});
+```
