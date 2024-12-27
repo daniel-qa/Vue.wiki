@@ -1,6 +1,28 @@
 # flex: 1; 的具體含義
 
-等價於：
+## 什麼時候用 flex: 1;？
+
+### 1. 均匀分配剩余空间
+
+当需要让多个元素平均分配父容器的剩余空间时，可以使用 flex: 1;：
+
+```
+<template>
+  <div style="display: flex; height: 100px; border: 1px solid #ccc;">
+    <div style="flex: 1; background-color: lightblue;">區塊 1</div>
+    <div style="flex: 1; background-color: lightgreen;">區塊 2</div>
+    <div style="flex: 1; background-color: lightcoral;">區塊 3</div>
+  </div>
+</template>
+```
+* **結果：三個子元素平分父容器的寬度。**
+
+
+
+
+
+## 等價於：
+
 ```
 flex-grow: 1;
 flex-shrink: 1;
