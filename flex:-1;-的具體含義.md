@@ -31,7 +31,20 @@
 ```
 **結果：第一个区块宽度固定为 100px，第二个区块占用剩余所有宽度。**
 
+## 3. 自适应布局
 
+当某些子元素需要根据剩余空间动态变化，而其他元素保持固定大小时：
+
+```
+<template>
+  <div style="display: flex; height: 100px; border: 1px solid #ccc;">
+    <div style="width: 150px; background-color: lightblue;">固定大小</div>
+    <div style="flex: 1; background-color: lightgreen;">自適應大小</div>
+    <div style="width: 150px; background-color: lightcoral;">固定大小</div>
+  </div>
+</template>
+```
+**結果：中间的区块会根据父容器的大小动态伸缩，而两边的区块宽度固定。**
 
 ## flex: 1 的寫法等價於：
 
