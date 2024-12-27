@@ -2,6 +2,11 @@
 
 [#](https://element-plus.org/en-US/component/tag)
 
+* ex
+```
+ <el-tag type="info" effect="Light">端外通知</el-tag>
+```
+
 * 範例
 
 ![](https://github.com/daniel-qa/Vue/blob/main/PIC/el-tag.png?raw=true)
