@@ -34,7 +34,17 @@ const submitForm = () => {
 };
 </script>
 ```
+## 修改 el-form-item
 
+```
+<style scoped>
+.el-form-item__label {
+  font-size: 18px; /* 设置字体大小 */
+  font-weight: bold; /* 字体加粗 */
+  color: #333; /* 标签颜色 */
+}
+</style>
+```
 ## 验证功能
 
 配合 rules 实现表单验证
