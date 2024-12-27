@@ -148,7 +148,7 @@ padding: 5px 10px;
 ## DOM 靠左
 
 ```
-ext-align: left;
+text-align: left;
 ```
 ```
 <span style="display: block; font-size: 10px; line-height: 1.2;text-align: left;">
