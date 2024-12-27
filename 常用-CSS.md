@@ -257,6 +257,22 @@ margin-left: 0;
 }
 </style>
 ```
+### 隔絕父容器的影響
+
+包裹 .custom-title 的单独容器
+
+可以为 .custom-title 单独添加一层容器，并设置适当的样式。
+
+```
+<div style="width: 100%; text-align: left;">
+  <div class="custom-title">
+    <h1>端外通知</h1>
+  </div>
+</div>
+```
+通过给父容器设置 width: 100%; 和 text-align: left;，确保标题容器不会被 Flex 布局影响。
+
+
 ## 水平置中
 
 ```
