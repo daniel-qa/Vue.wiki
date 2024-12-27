@@ -9,6 +9,23 @@ relative 是 CSS 中的定位属性之一，用於設定一個元素相對於其
 **當一個父元素設置為 position: relative; 時，它可以作為子元素的定位參照，這對於使用 position: absolute; 的子元素來說尤其有用，因為子元素會相對於最近的 position: relative; 的父元素進行定位。**
 
 
+```
+<div class="parent">
+  <div class="child">這是子元素</div>
+</div>
+```
+```
+.parent {
+  position: relative; /* 父元素設置為 relative */
+}
+
+.child {
+  position: absolute; /* 子元素設置為 absolute */
+  top: 10px;
+  left: 20px;
+}
+```
+
 
 ## 加框線
 
