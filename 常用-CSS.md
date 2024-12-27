@@ -234,7 +234,29 @@ margin-left: 0;
 	color: #333;
 }
 ```
+## 自定義標題
 
+### 自定义标题组件
+
+可以封装一个通用的标题组件，根据需求灵活扩展。
+
+```
+<template>
+  <div class="custom-title">
+    <h2>{{ title }}</h2>
+    <slot></slot>
+  </div>
+</template>
+```
+```
+<style scoped>
+.custom-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+</style>
+```
 ## 水平置中
 
 ```
