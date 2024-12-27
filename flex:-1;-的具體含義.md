@@ -17,7 +17,19 @@
 ```
 * **結果：三個子元素平分父容器的寬度。**
 
+## 2. 让单个子元素占用所有剩余空间
 
+当某个子元素需要占用容器中所有剩余空间时，可以使用 flex: 1;：
+
+```
+<template>
+  <div style="display: flex; height: 100px; border: 1px solid #ccc;">
+    <div style="background-color: lightblue; width: 100px;">固定區塊</div>
+    <div style="flex: 1; background-color: lightgreen;">彈性區塊</div>
+  </div>
+</template>
+```
+**結果：第一个区块宽度固定为 100px，第二个区块占用剩余所有宽度。**
 
 
 
