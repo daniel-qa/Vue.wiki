@@ -33,6 +33,63 @@ const submitForm = () => {
   console.log('提交数据:', form);
 };
 </script>
+```
+
+## 验证功能
+
+配合 rules 实现表单验证
+
+```
+<template>
+  <el-form :model="form" :rules="rules" ref="formRef" label-width="120px">
+    <el-form-item label="用户名" prop="username">
+      <el-input v-model="form.username"></el-input>
+    </el-form-item>
+    <el-form-item label="密码" prop="password">
+      <el-input v-model="form.password" type="password"></el-input>
+    </el-form-item>
+    <el-form-item>
+      <el-button type="primary" @click="submitForm">提交</el-button>
+      <el-button @click="resetForm">重置</el-button>
+    </el-form-item>
+  </el-form>
+</template>
+
+<script setup>
+import { reactive, ref } from 'vue';
+
+const form = reactive({
+  username: '',
+  password: ''
+});
+
+const rules = {
+  username: [
+    { required: true, message: '请输入用户名', trigger: 'blur' },
+    { min: 3, max: 10, message: '用户名长度为 3 到 10 个字符', trigger: 'blur' }
+  ],
+  password: [
+    { required: true, message: '请输入密码', trigger: 'blur' },
+    { min: 6, message: '密码长度不能小于 6 个字符', trigger: 'blur' }
+  ]
+};
+
+const formRef = ref(null);
+
+const submitForm = () => {
+  formRef.value.validate((valid) => {
+    if (valid) {
+      console.log('验证通过:', form);
+    } else {
+      console.log('验证失败');
+    }
+  });
+};
+
+const resetForm = () => {
+  formRef.value.resetFields();
+};
+</script>
 
 ```
 
