@@ -1,12 +1,45 @@
 # el-form
 
+[#](https://element-plus.org/en-US/component/form.html)
+
 el-form,el-input,el-form-item三个组件。el-form是必要的,对布局有影响，el-form-item是做为关联表单元素的文字，el-input便是我们的输入框了。布局已经预设，用这三个便可以是最基本的表单。
 
+* 以下是一个基础的表单结构：
+ 
+```
+<template>
+  <el-form :model="form" label-width="120px">
+    <el-form-item label="用户名">
+      <el-input v-model="form.username"></el-input>
+    </el-form-item>
+    <el-form-item label="密码">
+      <el-input v-model="form.password" show-password></el-input>
+    </el-form-item>
+    <el-form-item>
+      <el-button type="primary" @click="submitForm">提交</el-button>
+    </el-form-item>
+  </el-form>
+</template>
+
+<script setup>
+import { reactive } from 'vue';
+
+const form = reactive({
+  username: '',
+  password: ''
+});
+
+const submitForm = () => {
+  console.log('提交数据:', form);
+};
+</script>
+
+```
 
 
 ***
 
-[#](https://element-plus.org/en-US/component/form.html)
+
 
 **範例**
 
