@@ -72,3 +72,39 @@ function removeSchool(index) {
   console.log('移除学校:', index);
 }
 ```
+
+## 設定 icon 顏色
+
+* 在 Element Plus 中，el-icon 是支持通过 CSS 来设置颜色的。你可以直接在 el-icon 的 style 属性或者通过添加类名来改变图标的颜色。
+
+```
+<template>
+  <el-icon :style="{ color: 'red' }">
+    <home />
+  </el-icon>
+</template>
+
+<script setup>
+import { Home } from '@element-plus/icons-vue'
+</script>
+```
+
+* 使用自定义类
+
+```
+<template>
+  <el-icon class="custom-icon">
+    <home />
+  </el-icon>
+</template>
+
+<script setup>
+import { Home } from '@element-plus/icons-vue'
+</script>
+
+<style>
+.custom-icon {
+  color: blue;
+}
+</style>
+```
