@@ -1,5 +1,56 @@
 # Array
 
+## 範例
+
+```
+// 定义按键数组
+const action = ref([
+  {
+    label: "hiteachCC使用說明",
+    url: "https://www.youtube.com",
+  },
+  {
+    label: "官方網站",
+    url: "https://www.example.com",
+  },
+]);
+
+// 新增按鈕
+const addAction = (label, url) => {
+  if (label && url) {
+    action.value.push({ label, url });
+  } else {
+    console.error("請提供按鈕名稱和網址！");
+  }
+};
+
+// 刪除指定的按鈕
+const removeAction = (index) => {
+  if (index >= 0 && index < action.value.length) {
+    action.value.splice(index, 1); // 根据索引删除
+  } else {
+    console.error("無效的索引！");
+  }
+};
+
+// 刪除最後一個按鈕
+const removeLastAction = () => {
+  if (action.value.length > 0) {
+    action.value.pop(); // 删除最后一个元素
+  } else {
+    console.error("沒有按鈕可以刪除！");
+  }
+};
+
+// 示例调用
+addAction("新按钮", "https://www.newlink.com"); // 增加一个新的按钮
+removeAction(1); // 删除索引为1的按钮
+removeLastAction(); // 删除最后一个按钮
+```
+
+
+***
+
 ### **push**
 
 ```
