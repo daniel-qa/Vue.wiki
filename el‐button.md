@@ -1,5 +1,7 @@
 # el-button
 
+[#](https://element-plus.org/en-US/component/button)
+
 ```
 <el-button type="primary" size="small" @click.stop="addToColumn3(item)">加入</el-button>
 ```
