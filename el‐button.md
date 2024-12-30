@@ -2,6 +2,19 @@
 
 [#](https://element-plus.org/en-US/component/button)
 
+* 增加
+
+```
+<el-button>
+    <el-icon :style="{ color: 'limegreen', fontSize: '24px' }">
+        <circle-plus-filled />
+    </el-icon>
+    添加
+</el-button>
+```
+
+* 範例
+
 ```
 <el-button type="primary" size="small" @click.stop="addToColumn3(item)">加入</el-button>
 ```
