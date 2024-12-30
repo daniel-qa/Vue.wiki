@@ -78,6 +78,11 @@ function removeSchool(index) {
 * 在 Element Plus 中，el-icon 是支持通过 CSS 来设置颜色的。你可以直接在 el-icon 的 style 属性或者通过添加类名来改变图标的颜色。
 
 ```
+  <i class="el-icon-caret-bottom" style="color: red"/>
+  <i class="el-icon-caret-top" style="color: green"/>
+```
+
+```
 <template>
   <el-icon :style="{ color: 'red' }">
     <home />
