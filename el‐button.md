@@ -15,6 +15,12 @@
 </el-button>
 ```
 
+* 刪除
+
+```
+<el-button type="danger" :icon="Delete" circle />
+```
+
 * 範例
 
 ```
