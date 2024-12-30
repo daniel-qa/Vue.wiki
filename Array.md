@@ -64,6 +64,12 @@ removeLastAction(); // 删除最后一个按钮
     };
 ```
 
+* 增加多個數值
+
+```
+items.value.push({ name: school.name, count: school.count });
+```
+
 ### concat 方法
 
 **concat 是数组的方法，用于将一个或多个数组或值合并为一个新数组。它不会改变原数组，而是返回一个新的数组。**
