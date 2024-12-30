@@ -55,6 +55,11 @@ CloseBold  : (打 X )
 Plus       : (加號 + )
 ```
 ```
+small
+medium
+large
+```
+```
 <el-button size="small" @click="removeSchool(index)">
 	<el-icon>
 		<CloseBold />
