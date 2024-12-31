@@ -269,8 +269,10 @@ margin-left: 0;
 </div>
 ```
 ```
-display: flex;
-align-items: flex-start; /* 靠上 */
+.form-container {
+  display: flex;
+  align-items: flex-start; /* 靠上 */
+}
 ```
 
 ## 自定義標題
