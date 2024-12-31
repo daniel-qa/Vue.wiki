@@ -8,7 +8,7 @@
  font-size: 23px;
  font-weight: bold;
 ```
-
+> 通常會搭配 text-align:left; 靠右
 
 ## 相對定位 : relative
 
