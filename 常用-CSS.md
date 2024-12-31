@@ -2,7 +2,13 @@
 
 ## 字體
 
+最重要的，只要調 font-size,font-weight
+
 ```
+ font-size: 23px;
+ font-weight: bold;
+```
+
 
 ## 相對定位 : relative
 
