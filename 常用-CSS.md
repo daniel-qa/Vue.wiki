@@ -261,6 +261,13 @@ margin-left: 0;
 	color: #333;
 }
 ```
+* 靠上
+
+```
+display: flex;
+align-items: flex-start; /* 靠上 */
+```
+
 ## 自定義標題
 
 ### 自定义标题组件
