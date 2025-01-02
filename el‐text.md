@@ -1,5 +1,7 @@
 # el-text
 
+[#](https://element-plus.org/en-US/component/text.html)
+
 ## Type
 
 ![](https://github.com/daniel-qa/Vue/blob/main/PIC/el-text_Type.png?raw=true)
