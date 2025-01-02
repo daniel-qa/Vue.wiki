@@ -55,6 +55,8 @@ border: 2px solid #ccc;
 
 ## margin 套用規則
 
+![](https://github.com/daniel-qa/Vue/blob/main/PIC/DOM%20%E9%96%93%E8%B7%9D%E8%AA%AA%E6%98%8E.png?raw=true)
+
 * **間距，不是調 margin, 就是調 padding  (外距，內距)**
 
 * **如果調不動，就是 element plus 已經寫死，要調 element plus 的參數**
