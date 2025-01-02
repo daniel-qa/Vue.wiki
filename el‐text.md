@@ -49,3 +49,5 @@
 ## Size
 
 Use attribute size to set additional sizes with **large, default or small.**
+
+![](https://github.com/daniel-qa/Vue/blob/main/PIC/el-text_Size.png?raw=true)
