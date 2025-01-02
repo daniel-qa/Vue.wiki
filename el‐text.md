@@ -1,5 +1,21 @@
 # el-text
 
+## Type
+
+![](https://github.com/daniel-qa/Vue/blob/main/PIC/el-text_Type.png?raw=true)
+
+```
+<template>
+  <el-text class="mx-1">Default</el-text>
+  <el-text class="mx-1" type="primary">Primary</el-text>
+  <el-text class="mx-1" type="success">Success</el-text>
+  <el-text class="mx-1" type="info">Info</el-text>
+  <el-text class="mx-1" type="warning">Warning</el-text>
+  <el-text class="mx-1" type="danger">Danger</el-text>
+</template>
+```
+
+
 [#](https://element-plus.org/en-US/component/text.html)
 
 
