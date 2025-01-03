@@ -1,5 +1,17 @@
 # Vue 3
 
+## v-for 
+
+[#](https://www.w3schools.com/vue/vue_v-for.php)
+
+```
+<el-row style="background-color: #FFFFFF;">
+  <el-col :span="12" v-for="(action, index) in new_msg_action" :key="index">
+    <el-button type="primary" @click="openLink(action.url)">{{ action.label }}</el-button>
+  </el-col>
+</el-row>
+```
+
 ## const { createApp } = Vue;
 
 ```
