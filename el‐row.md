@@ -31,7 +31,11 @@
 
 左右外边距为自动计算（margin-left: auto; margin-right: auto）。
 
+* **align-items: center;**
 
+```
+子元素在垂直方向居中对齐。
+```
 
 ***
 
