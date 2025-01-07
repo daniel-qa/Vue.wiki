@@ -12,6 +12,19 @@
 </el-row>
 ```
 
+## v-if
+
+```
+<div class="title" style="padding-bottom:10px;" v-if="new_msg_send === 0">
+  立即發送
+</div>
+<div class="title" style="padding-bottom:10px;" v-else>
+  {{ new_msg_send }}
+</div>
+```
+
+
+
 ## const { createApp } = Vue;
 
 ```
