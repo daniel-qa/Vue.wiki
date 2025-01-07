@@ -1,5 +1,7 @@
 # el-data-picker
 
+## 範例
+
 ```
 <template>
   <div>
@@ -26,9 +28,14 @@ const updateMessage = (date) => {
   new_msg_send.value = date; // 将选择的日期存储到 new_msg_send 中
 };
 </script>
-
-<style scoped>
-/* 可选样式 */
-</style>
-
 ```
+
+## 关键点：
+
+1 . 将 new_msg_send 定义为 ref，以便动态更新值。
+
+2 . 使用 @change 事件监听日期变化，每次用户选择日期时调用 updateMessage 方法，将日期值存入 new_msg_send。
+
+3 . 页面上会显示用户选择的日期和存储的消息。
+
+这样你就可以动态存储并显示日期了！
