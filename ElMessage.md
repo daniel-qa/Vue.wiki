@@ -6,6 +6,28 @@
 
 * **ElMessage 會自动关闭的，除非设置为手动关闭。**
 
+## 範例
+
+```
+<template>
+  <el-button type="primary" @click="showMessage">顯示訊息</el-button>
+</template>
+
+<script setup>
+import { ElMessage } from 'element-plus'
+
+const showMessage = () => {
+  ElMessage('這是一條簡單的提示訊息');
+}
+</script>
+
+<style scoped>
+/* 這裡可以加入樣式 */
+</style>
+
+```
+
+* 主要內容
 
 ```
 ElMessage({
