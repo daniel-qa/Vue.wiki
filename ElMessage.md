@@ -27,7 +27,7 @@ const showMessage = () => {
 
 ```
 
-* 主要內容
+* ElMessage 格式
 
 ```
 ElMessage({
