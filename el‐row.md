@@ -23,6 +23,18 @@
 </style>
 ```
 
+* **margin: 0 auto; 表示：**
+
+> 就是左右邊的 margin 自動調整，中間內容就會置中了
+
+上下外边距为 0（margin-top: 0; margin-bottom: 0）。
+
+左右外边距为自动计算（margin-left: auto; margin-right: auto）。
+
+
+
+***
+
 * **動態調組 row** ; 因使用 if-active，所以每個 div 還是獨立運作==> 直接調整需要的 span 就可以了
  
   父組件要給予夠大的 span width，細節的佈局，由子組件自己完成( 由 pan 24 計算)
