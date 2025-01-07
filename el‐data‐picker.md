@@ -101,3 +101,22 @@ const updateMessage = (date) => {
 3 . 页面上会显示用户选择的日期和存储的消息。
 
 这样你就可以动态存储并显示日期了！
+
+
+***
+
+## Timestamp 轉成 年月日時分
+
+```
+// Timestamp 轉成 年月日時分
+const formatDate = (date) => {
+    if (!date) return ''; // 确保 date 有值
+    const parsedDate = new Date(date); // 确保是 Date 类型
+    if (isNaN(parsedDate)) return ''; // 如果日期无效，返回空字符串
+    const year = parsedDate.getFullYear();
+    const month = String(parsedDate.getMonth() + 1).padStart(2, '0'); // 月份从 0 开始
+    const hours = String(parsedDate.getHours()).padStart(2, '0');
+    const minutes = String(parsedDate.getMinutes()).padStart(2, '0');
+    return `${year}-${month} ${hours}:${minutes}`;
+};
+```
