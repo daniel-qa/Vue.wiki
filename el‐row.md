@@ -25,7 +25,7 @@
 
 * **margin: 0 auto; 表示：**
 
-> 就是左右邊的 margin 自動調整，中間內容就會置中了
+> auto , 就是左右邊的 margin 自動調整，中間內容就會置中了
 
 上下外边距为 0（margin-top: 0; margin-bottom: 0）。
 
