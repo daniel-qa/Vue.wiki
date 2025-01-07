@@ -39,7 +39,7 @@ const updateMessage = (date) => {
 </style>
 ```
 
-* 轉換時間截記方法
+* 將 Date 轉換時間截記方法 Timestamp 的作法
 
 ```
 // 更新 new_msg_send 的方法
