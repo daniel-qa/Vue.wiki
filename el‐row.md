@@ -1,5 +1,28 @@
 # el-row
 
+## 水平居中，並縮小佔比
+
+```
+<template>
+  <el-row class="centered-row">
+    <el-col :span="12">列 1</el-col>
+    <el-col :span="12">列 2</el-col>
+  </el-row>
+</template>
+
+<script setup>
+</script>
+
+<style scoped>
+.centered-row {
+  display: flex;
+  width: 85%;            /* 设置宽度为 85% */
+  margin: 0 auto;        /* 水平居中 */
+  justify-content: center; /* 子元素（列）水平居中对齐 */
+}
+</style>
+```
+
 * **動態調組 row** ; 因使用 if-active，所以每個 div 還是獨立運作==> 直接調整需要的 span 就可以了
  
   父組件要給予夠大的 span width，細節的佈局，由子組件自己完成( 由 pan 24 計算)
