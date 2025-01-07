@@ -1,6 +1,57 @@
 # el-data-picker
 
-## 範例
+日期选择器需要一个日期值（null 或日期字符串/对象），而 0 是一个数字，与日期类型不匹配。
+
+所以将 new_msg_send 初始化为 ref(0)，要直接绑定到 el-date-picker ，需要做轉換為時間截記
+
+## 範例 1
+
+```
+<template>
+  <div>
+    <el-date-picker
+      v-model="dateValue"
+      type="date"
+      placeholder="选择日期"
+      @change="updateMessage"
+    />
+    <p>您选择的日期是：{{ dateValue }}</p>
+    <p>存储的消息是：{{ new_msg_send }}</p>
+  </div>
+</template>
+
+<script setup>
+import { ref } from 'vue';
+
+// 用于绑定日期选择器的值
+const dateValue = ref(null);
+// 初始化为 0 的变量，用于存储处理后的日期
+const new_msg_send = ref(0);
+
+// 更新 new_msg_send 的方法
+const updateMessage = (date) => {
+  new_msg_send.value = date ? new Date(date).getTime() : 0; // 将日期转换为时间戳存储
+};
+</script>
+
+<style scoped>
+/* 可选样式 */
+</style>
+```
+
+* 轉換時間截記方法
+
+```
+// 更新 new_msg_send 的方法
+const updateMessage = (date) => {
+  new_msg_send.value = date ? new Date(date).getTime() : 0; // 将日期转换为时间戳存储
+};
+```
+
+
+
+
+## 範例 2
 
 ```
 <template>
