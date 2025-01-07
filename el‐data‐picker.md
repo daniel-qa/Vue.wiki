@@ -48,6 +48,17 @@ const updateMessage = (date) => {
 };
 ```
 
+* 將 timestamp 轉為 DataType
+
+```
+ // 初始化 dateValue，如果 new_msg_send 不为 0，则设置 dateValue
+ onMounted(() => {
+     if (new_msg_send.value !== 0) {
+         // 将时间戳转为日期对象，并赋值给 dateValue
+         dateValue.value = new Date(new_msg_send.value);
+     }
+ });
+```
 
 
 
