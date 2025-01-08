@@ -1,5 +1,29 @@
 # Array
 
+## 陣列的賦值
+
+```
+// 添加 target - area（假设 area 是预定义或动态获取的）
+requestData.value.target = {
+	area: selectedArea, // 确保 selectedArea 包含选中的区域值
+	geo: selectedGeo || null,  // 示例：如果需要其他字段
+	unit: selectedUnit || null,
+	school: selectedSchool || null,
+	tmid: selectedTmid || null,
+};
+```
+
+```
+// 僅設定 area
+requestData.value.target = {
+	area: selectedArea, // 確保 selectedArea 已正確設置值
+};
+```	
+上列等同於下面的寫法
+```	
+requestData.value.target.area =selectedArea;
+```
+
 ## 宣告結構的陣列
 
 初始化資料：只有在需要特定結構時才加入空資料，否則建議初始化為空陣列。
