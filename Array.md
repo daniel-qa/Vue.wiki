@@ -2,8 +2,14 @@
 
 ## 陣列的賦值
 
-* **在原有資料加入 key value**
+### **在原有資料加入 key value**
 
+* 直接在 item 上新增键值对
+```
+ item["type"] = "1";
+```
+
+* 與 Item 同層，充增鍵值
 ```
 // 使用中介，增加欄位值 (key-value) 至 Item
 const newItem = { item, "type": "1" };
@@ -11,7 +17,6 @@ const newItem = { item, "type": "1" };
 // 将新对象推送到 column3Items
 column3Items.value.push(newItem);
 
-// 但這樣是與 Item 同層，不是在 Item 的資料
 ```
 
 
