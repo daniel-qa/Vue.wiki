@@ -5,6 +5,8 @@
 
 * 資料類型
 
+由 Object {} 包起來的物件; 裡面包含複雜資料類型; 包含 Object, Array
+
 ```
 // 定義發送請求的參數
 const requestData = ref({
