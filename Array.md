@@ -5,7 +5,7 @@
 * **在原有資料加入 key value**
 
 ```
-// 使用中間，增加欄位值 (key-value)
+// 使用中介，增加欄位值 (key-value) 至 Item
 const newItem = { item, "type": "1" };
 
 // 将新对象推送到 column3Items
