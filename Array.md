@@ -4,7 +4,7 @@
 
 ```
 const listArea = [];   // 宣告空陣列
-listArea.push({ id });  //新增一個 id 字串
+listArea.push(id);  //新增一個 id 字串
 ```
 
 ### **在原有資料加入 key value**
