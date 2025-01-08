@@ -9,5 +9,4 @@ for (const item of column3Items) {
     console.log(item);
   }
 }
-
 ```
