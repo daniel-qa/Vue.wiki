@@ -2,6 +2,16 @@
 
 ## 陣列的賦值
 
+* **在原有資料加入 key value**
+
+```
+// 使用中間，增加欄位值 (key-value)
+const newItem = { item, "type": "1" };
+
+// 将新对象推送到 column3Items
+column3Items.value.push(newItem);
+```
+
 
 * 資料類型
 
