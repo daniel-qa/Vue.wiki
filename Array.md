@@ -7,6 +7,8 @@
 
 由 Object {} 包起來的物件; 裡面包含複雜資料類型; 包含 Object, Array
 
+[] 陣陣;代表裡面有許多相同類型的資料
+
 ```
 // 定義發送請求的參數
 const requestData = ref({
