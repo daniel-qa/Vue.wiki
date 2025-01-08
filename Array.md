@@ -10,6 +10,8 @@ const newItem = { item, "type": "1" };
 
 // 将新对象推送到 column3Items
 column3Items.value.push(newItem);
+
+// 但這樣是與 Item 同層，不是在 Item 的資料
 ```
 
 
