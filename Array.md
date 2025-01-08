@@ -2,6 +2,30 @@
 
 ## 陣列的賦值
 
+
+* 資料類型
+
+```
+// 定義發送請求的參數
+const requestData = ref({
+    target: {
+        area: ["areaid"],
+        geo: [
+            {
+                countryId: "TW",
+                provinceId: null,
+                cityId: "30",
+            },
+        ],
+        unit: ["1", "2"],
+        school: ["habook", "hbgl"],
+        tmid: ["1522758684", "1595321354"],
+    },    
+});
+```
+
+* 給值
+
 ```
 // 添加 target - area（假设 area 是预定义或动态获取的）
 requestData.value.target = {
