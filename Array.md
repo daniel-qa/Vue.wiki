@@ -16,7 +16,6 @@ const newItem = { item, "type": "1" };
 
 // 将新对象推送到 column3Items
 column3Items.value.push(newItem);
-
 ```
 
 
