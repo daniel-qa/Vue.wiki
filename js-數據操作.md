@@ -5,7 +5,7 @@
 
 ## [Array](https://github.com/daniel-qa/Vue/wiki/Array) 
 
-## [For Of](https://github.com/daniel-qa/Vue/wiki/js-%E7%9A%84-For_Of)
+## [js Loop: For Of](https://github.com/daniel-qa/Vue/wiki/js-%E7%9A%84-For_Of)
 
 
 ## 
