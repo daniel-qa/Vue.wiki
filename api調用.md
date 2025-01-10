@@ -1,5 +1,30 @@
 # api調用
 
+## 調用 http.js 的 post
+
+* 封裝方法
+
+```
+//发送端外通知（消息通知）
+sendMsgs(data) {
+    return post('notice/push-info', data)
+},
+```
+
+* 實際調用
+
+```
+import { post, fetch } from '@/until/http.js'
+```
+
+[**http.js**]()
+
+```
+import { post, fetch } from '@/until/http.js'
+```
+
+
+***
 
 * 使用 api  post 調用方式
 
