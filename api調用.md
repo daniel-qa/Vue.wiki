@@ -2,6 +2,13 @@
 
 ## 調用 http.js 的 post
 
+使接使用
+```
+post('notice/push-info', data)
+```
+
+***
+
 * 封裝方法
 
 ```
