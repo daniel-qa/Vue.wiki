@@ -16,9 +16,10 @@ export default {
     jointEventGroupUpsert: function(data) {
         return post('/joint/event-group/upsert', data)
     },
+```
 
 
-
+```
  try {
    // 新增/更新活動API
    this.$api.htcommunity.jointEventUpsert(dataEvent).then(
