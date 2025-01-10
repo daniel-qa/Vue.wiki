@@ -19,6 +19,8 @@ export default {
 ```
 
 
+* 最後呼叫 jointEventUpsert() function
+
 ```
  try {
    // 新增/更新活動API
