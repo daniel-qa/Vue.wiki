@@ -22,9 +22,7 @@
 @：指向项目的根目录（通常是 src 文件夹）。
 @/api/http：表示 src/api/http.js 文件。
 ```
-* https.js
-
-部分內容
+* https.js 部分內容
 
 ```
 ...
