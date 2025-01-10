@@ -30,7 +30,11 @@ export default {
          if (res.jointEvent.id) {//如果成功新增/更新活動 新增/更新組別            
 ```
 
+* 調用方式
 
+```
+ this.$api.htcommunity.jointEventUpsert(data)
+```
 
 
 
