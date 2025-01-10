@@ -17,7 +17,7 @@ proxy 還允許你訪問全局屬性，例如通過 app.config.globalProperties 
 
 確定 proxy.$api 的來源：
 
-搜索 app.config.globalProperties.$api，找到全局 API 的註冊位置。
+**搜索 app.config.globalProperties.$api，找到全局 API 的註冊位置**。
 檢查其具體的模組或函數。
 
 ***
