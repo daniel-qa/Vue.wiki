@@ -40,6 +40,6 @@ console.log(count); // 输出 3
 
 **如果对象包含不可枚举属性（enumerable: false），Object.keys 和 for...in 不会包含这些属性。**
 
-如果对象有原型链上的属性，for...in 会遍历到原型链上的属性，但你可以使用 hasOwnProperty 来过滤。
+**如果对象有原型链上的属性，for...in 会遍历到原型链上的属性，但你可以使用 hasOwnProperty 来过滤。**
 
 **你可以根据实际需求选择适合的方式来获取对象的元素个数。**
