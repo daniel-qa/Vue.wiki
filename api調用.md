@@ -8,6 +8,19 @@ post('notice/push-info', data)
 ```
 
 ***
+**roxy 是 getCurrentInstance() 返回的實例中的核心屬性，主要用於解決上下文中對組件的操作需求：**
+
+proxy 還允許你訪問全局屬性，例如通過 app.config.globalProperties 註冊的屬性（例如 $api 或 $router）。
+
+
+定位 proxy.$api.sendMsgs 的本體
+
+確定 proxy.$api 的來源：
+
+搜索 app.config.globalProperties.$api，找到全局 API 的註冊位置。
+檢查其具體的模組或函數。
+
+***
 
 * 封裝方法
 
