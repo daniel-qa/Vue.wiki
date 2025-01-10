@@ -19,6 +19,8 @@ import { post, fetch } from '@/until/http.js'
 
 [**http.js**]()
 
+一般在 src\api 資料夾下
+
 ```
 import { post, fetch } from '@/until/http.js'
 ```
