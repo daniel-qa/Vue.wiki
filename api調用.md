@@ -1,7 +1,29 @@
 # api調用
 
 
+```
+說明，使用 api  pos 調用方式
 
+import { post } from '@/api/http'
+export default {
+    // 新增修改統測活動
+    jointEventUpsert: function(data) {
+        return post('/joint/event/upsert', data)
+    },
+    // 新增修改統測活動分組
+    jointEventGroupUpsert: function(data) {
+        return post('/joint/event-group/upsert', data)
+    },
+
+
+
+ try {
+   // 新增/更新活動API
+   this.$api.htcommunity.jointEventUpsert(dataEvent).then(
+     async res => {
+       if (res.errCode === "") {              
+         if (res.jointEvent.id) {//如果成功新增/更新活動 新增/更新組別            
+```
 
 
 
