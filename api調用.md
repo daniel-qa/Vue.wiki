@@ -21,6 +21,7 @@ export default {
 
 * 最後呼叫 jointEventUpsert() function
 
+> ClientApp\src\view\htcommunity\htMgtHome.vue
 ```
  try {
    // 新增/更新活動API
