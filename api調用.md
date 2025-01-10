@@ -20,7 +20,7 @@ proxy.$api.sendMsgs(submitdata).then((res) => {
 })
 ```
 
-**roxy 是 getCurrentInstance() 返回的實例中的核心屬性，主要用於解決上下文中對組件的操作需求：**
+**proxy 是 getCurrentInstance() 返回的實例中的核心屬性，主要用於解決上下文中對組件的操作需求：**
 
 proxy 還允許你訪問全局屬性，例如通過 app.config.globalProperties 註冊的屬性（例如 $api 或 $router）。
 
