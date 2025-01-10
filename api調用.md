@@ -32,6 +32,12 @@ import { post, fetch } from '@/until/http.js'
 import { post, fetch } from '@/until/http.js'
 ```
 
+* 最終調用的還是 axios
+
+```
+axios.post(url, params)
+```
+
 
 ***
 
