@@ -8,12 +8,24 @@ post('notice/push-info', data)
 ```
 
 ***
+
+* 範例
+
+```
+proxy.$api.sendMsgs(submitdata).then((res) => {
+  console.log(res, '发送消息返回')
+  res.state === 200 ? (ElMessage.success('消息发送成功'), clearData(), router.push('/home/pushmsg')) : ''
+}).catch((error) => {
+  ElMessage.error('API异常，消息发送失败！')
+})
+```
+
 **roxy 是 getCurrentInstance() 返回的實例中的核心屬性，主要用於解決上下文中對組件的操作需求：**
 
 proxy 還允許你訪問全局屬性，例如通過 app.config.globalProperties 註冊的屬性（例如 $api 或 $router）。
 
 
-定位 proxy.$api.sendMsgs 的本體
+定位 **proxy.$api.sendMsgs** 的本體
 
 確定 proxy.$api 的來源：
 
