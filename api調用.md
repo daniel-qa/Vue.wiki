@@ -1,9 +1,11 @@
 # api調用
 
 
-```
-說明，使用 api  pos 調用方式
+* 使用 api  post 調用方式
 
+> \ClientApp\src\api\htcommunity.js
+
+```
 import { post } from '@/api/http'
 export default {
     // 新增修改統測活動
