@@ -24,7 +24,7 @@ sendMsgs(data) {
 import { post, fetch } from '@/until/http.js'
 ```
 
-[**http.js**]()
+[**http.js**](https://github.com/daniel-qa/Vue/blob/main/Code/http.js)
 
 一般在 src\api 資料夾下
 
