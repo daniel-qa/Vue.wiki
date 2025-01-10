@@ -1,5 +1,16 @@
 # api調用
 
+* 取得服務 url
+
+**window.location.host 是一个 JavaScript 属性，用于获取当前页面 URL 的主机部分（主机名和端口号）。**
+
+會返回一个字符串，格式为：
+
+```
+<主机名>:<端口号>
+```
+
+
 ## 調用 http.js 的 post
 
 使接使用
