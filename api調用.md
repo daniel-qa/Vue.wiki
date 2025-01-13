@@ -1,5 +1,9 @@
 # api調用
 
+* 只要抓取到 Instance , 使用 getCurrentInstance
+
+proxy.$api.sendMsgs
+
 ```
 let { proxy } = getCurrentInstance()
 ```
