@@ -1,29 +1,24 @@
 # api調用
 
-* 只要抓取到 Instance , 使用 getCurrentInstance
-
-再由 Instance ，取得函式的 API
-
-proxy.$api.sendMsgs
+* 使用 getCurrentInstance 調用  API
 
 ```
+import { getCurrentInstance } from "vue";
 let { proxy } = getCurrentInstance()
-```
-```
-//发布消息
-function publish (data) {
-  
-  console.log(data)
-    
-  // 傳送訊訊
-  proxy.$api.sendMsgs(data).then((res) => {
+
+// 傳送訊訊
+proxy.$api.sendMessage(requestData.value).then((res) => {
     console.log(res, '发送消息返回')
-    res.state === 200 ? (ElMessage.success('消息发送成功'), clearData(), router.push('/home/pushmsg')) : ''
-  }).catch((error) => {
+
+    if (res.state === 200) {
+        ElMessage.success('消息发送成功')
+    }
+
+}).catch((error) => {
     ElMessage.error('API异常，消息发送失败！')
-  })
-}
+})
 ```
+
 
 
 ***
