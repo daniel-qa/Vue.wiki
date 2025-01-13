@@ -1,6 +1,28 @@
 # api調用
 
-* 使用 getCurrentInstance 調用  API
+## 使用 getCurrentInstance 調用  API
+
+
+* 取得資料
+
+```
+const response = await proxy.$api.getAreas(requestData);
+console.log(response, '发送消息返回');
+
+if (response.state === 200) {
+    // 在这里执行后续操作，确保数据已获取
+    const data = response.data; // 假设返回的数据在 `response.data` 中
+    console.log(data, '学区资料');
+    // 后续逻辑处理
+} else {
+    ElMessage.error('取得資訊失败，状态码错误');
+}    
+
+const { state, result } = response;
+```
+
+
+* 發送訊息
 
 ```
 import { getCurrentInstance } from "vue";
