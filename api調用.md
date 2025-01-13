@@ -13,7 +13,6 @@ if (response.state === 200) {
     // 在这里执行后续操作，确保数据已获取
     const data = response.data; // 假设返回的数据在 `response.data` 中
     console.log(data, '学区资料');
-    // 后续逻辑处理
 } else {
     ElMessage.error('取得資訊失败，状态码错误');
 }    
