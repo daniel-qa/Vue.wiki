@@ -19,6 +19,14 @@ proxy.$api.sendMessage(requestData.value).then((res) => {
 })
 ```
 
+這裡是會去抓取 /src/api/index.js 中的函式
+
+```
+//发送端外通知（new_msg 消息通知）
+sendMessage(data) {
+    return post('notice/send-message', data)
+},
+```
 
 
 ***
