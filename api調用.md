@@ -1,5 +1,27 @@
 # api調用
 
+```
+let { proxy } = getCurrentInstance()
+```
+```
+//发布消息
+function publish (data) {
+  
+  console.log(data)
+    
+  // 傳送訊訊
+  proxy.$api.sendMsgs(data).then((res) => {
+    console.log(res, '发送消息返回')
+    res.state === 200 ? (ElMessage.success('消息发送成功'), clearData(), router.push('/home/pushmsg')) : ''
+  }).catch((error) => {
+    ElMessage.error('API异常，消息发送失败！')
+  })
+}
+```
+
+
+***
+
 * **取得服務 url**
 
 **window.location.host 是一个 JavaScript 属性，用于获取当前页面 URL 的主机部分（主机名和端口号）。**
