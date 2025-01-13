@@ -2,6 +2,8 @@
 
 * 只要抓取到 Instance , 使用 getCurrentInstance
 
+再由 Instance ，取得函式的 API
+
 proxy.$api.sendMsgs
 
 ```
