@@ -1,6 +1,6 @@
 # Object
 
-## mapping 的方法
+## Mapping 的方法
 
 ```
 // 定義中介函式
