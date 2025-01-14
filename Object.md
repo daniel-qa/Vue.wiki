@@ -6,7 +6,7 @@
 // 定義中介函式
 const mapItemToGeoFormat = (item ) => {
     return {
-        countryId: item.countryId || "TW", // 默認為 "TW"，如果有動態值則使用動態值
+        countryId: item.countryId || "TW", // 默認為 "TW"
         provinceId: item.provinceId || null, // 默認為 null
         cityId: item.cityId || "30", // 默認為 "30"
         type: item.type // 使用 item.type 的值
