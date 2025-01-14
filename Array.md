@@ -7,10 +7,10 @@ const geo =[];
 
 // 動態新增資料
 listGeo.push({
-	countryId: item.countryId,
-	provinceId: null,
-	cityId: item.cityId || null,
-	type: item.type,
+  countryId: item.countryId,
+  provinceId: null,
+  cityId: item.cityId || null,
+  type: item.type,
 });
 ```
 
