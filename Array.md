@@ -6,11 +6,11 @@
 const geo =[];
 
 // 動態新增資料
-geo.push({
-    countryId: "US",
-    provinceId: "CA",
-    cityId: "101",
-    type: "tmid"
+listGeo.push({
+	countryId: item.countryId,
+	provinceId: null,
+	cityId: item.cityId || null,
+	type: item.type,
 });
 ```
 
