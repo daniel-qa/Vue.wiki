@@ -1,5 +1,19 @@
 # Array
 
+## 直接把值用 push 新增
+
+```
+const geo =[];
+
+// 動態新增資料
+geo.push({
+    countryId: "US",
+    provinceId: "CA",
+    cityId: "101",
+    type: "tmid"
+});
+```
+
 ## 陣列的賦值
 
 ```
