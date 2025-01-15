@@ -1,6 +1,6 @@
 # js 數據操作
 
-[#](https://developer.mozilla.org/zh-TW/docs/Web/JavaScript)
+[#](https://developer.mozilla.org/zh-TW/docs/Web/JavaScript/Guide)
 
 ## [Map](https://github.com/daniel-qa/Vue/wiki/JS_Map)
 
