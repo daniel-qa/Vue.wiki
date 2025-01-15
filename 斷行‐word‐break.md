@@ -4,12 +4,7 @@
 
 主要用於讓長單詞可以在必要時斷行
 
-一般調整這兩個參數設定就可以了
-
-```
-word-break: break-word;
-line-height: 1.4;
-```
+## 範例
 
 ```
     <!-- 標題 -->
@@ -26,5 +21,11 @@ line-height: 1.4;
         padding: 0;
       "
     >
+```
 
+一般調整這兩個參數設定就可以了
+
+```
+word-break: break-word;
+line-height: 1.4;
 ```
