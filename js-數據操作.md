@@ -11,7 +11,7 @@
 
 ## [三元運算式](https://github.com/daniel-qa/Vue/wiki/%E4%B8%89%E5%85%83%E9%81%8B%E7%AE%97%E5%BC%8F)
 
-## 
+## [js 常見邏輯運算符](https://github.com/daniel-qa/Vue/wiki/jS-%E5%B8%B8%E8%A6%8B%E9%82%8F%E8%BC%AF%E9%81%8B%E7%AE%97%E7%AC%A6)
 
 ***
 
