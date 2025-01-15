@@ -31,4 +31,4 @@ line-height: 1.4;
 ```
 不行，再調整 margin,padding
 
-上面如果有高度限制，記得不要寫死，要設成 "height: aout"
+上面如果有高度限制，記得不要寫死，要設成 "height: auto"
