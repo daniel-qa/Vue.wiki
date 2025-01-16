@@ -1,6 +1,6 @@
 # reactive 和 ref 的不同
 
-* **ref 是通过一个中间对象 RefImpl 持有数据**，并通过重写它的 **set** 和 **get** 方法实现数据劫持的，本质上依旧是通过 [Object.defineProperty ](https://link.juejin.cn/?target=https%3A%2F%2Fdeveloper.mozilla.org%2Fzh-CN%2Fdocs%2FWeb%2FJavaScript%2FReference%2FGlobal_Objects%2FObject%2FdefineProperty) 对 **RefImpl** 的 **value** 属性进行劫持。
+* **ref 是通过一个中间对象 RefImpl 持有数据**，并通过重写它的 **set** 和 **get** 方法实现数据劫持的，本质上依旧是通过 [Object.defineProperty ](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Object/defineProperty) 对 **RefImpl** 的 **value** 属性进行劫持。
 
 * **reactive 则是通过 [Proxy](https://link.juejin.cn/?target=https%3A%2F%2Fdeveloper.mozilla.org%2Fzh-CN%2Fdocs%2FWeb%2FJavaScript%2FReference%2FGlobal_Objects%2FProxy) 进行劫持的**。
 **Proxy 无法对基本数据类型进行操作**，进而导致 reactive 在面对基本数据类型时的束手无策
