@@ -15,6 +15,9 @@
 
 ## [js 常見邏輯運算符](https://github.com/daniel-qa/Vue/wiki/jS-%E5%B8%B8%E8%A6%8B%E9%82%8F%E8%BC%AF%E9%81%8B%E7%AE%97%E7%AC%A6)
 
+## [js 數據比對](https://github.com/daniel-qa/Vue/wiki/js-%E6%95%B8%E6%93%9A%E6%AF%94%E5%B0%8D)
+
+
 ***
 
 ## Ref 變數類型
