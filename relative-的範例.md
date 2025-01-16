@@ -26,3 +26,14 @@
     </div>
 </div>
 ```
+
+```
+.parent {
+    position: relative; /* 父元素設置為 relative */
+}
+.child {
+    position: absolute; /* 子元素設置為 absolute */
+    top: 20px;
+    left:20px;
+}
+```
