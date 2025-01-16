@@ -22,7 +22,7 @@
 ```
 > 通常會搭配 text-align:left; 靠左，或靠上 margin-top: 0;   
 
-## 相對定位 : relative
+## 相對定位 : relative   (大絕招)
 
 relative 是 CSS 中的定位属性之一，用於設定一個元素相對於其正常位置的定位方式。當一個元素被設定為 **position: relative**; 時，這個元素仍然保留在文檔流中，但是可以使用 **top、right、bottom 和 left** 這些屬性進行偏移，讓元素的位置相對於它原來的位置進行調整。
 
