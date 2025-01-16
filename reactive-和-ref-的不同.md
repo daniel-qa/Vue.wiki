@@ -19,7 +19,8 @@ Proxy(Object) {id: '2d157d5', name: 'TEST', scCnt: 2, tchCnt: 2, receiveType: 1,
 PS 說明:
 
 ```
-如果对 ref 数组进行迭代，ref 数组本身是响应式的，但是数组中的项（比如对象）默认不是响应式的，除非你显式使用 reactive 或 ref 对它们进行包装。
+如果对 ref 数组进行迭代，ref 数组本身是响应式的，但是数组中的项（比如对象）默认不是响应式的，
+除非你显式使用 reactive 或 ref 对它们进行包装。
 ```
 
 
