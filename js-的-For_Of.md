@@ -9,6 +9,8 @@ for (const column3 of column3Items.value) {
 }
 ```
 
+第一層，必須是 Array
+
 * 一般 Array 數據
 ```
 for (const item of column3Items) {
