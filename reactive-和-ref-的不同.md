@@ -6,6 +6,10 @@
 **Proxy 无法对基本数据类型进行操作**，进而导致 reactive 在面对基本数据类型时的束手无策
 
 
+```
+// proxy 資料範例
+Proxy(Object) {id: '2d157d5', name: 'TEST', scCnt: 2, tchCnt: 2, receiveType: 1, …}
+```
 
 
 ***
