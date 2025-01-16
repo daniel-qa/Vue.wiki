@@ -17,6 +17,7 @@
 
 ## [js 數據比對](https://github.com/daniel-qa/Vue/wiki/js-%E6%95%B8%E6%93%9A%E6%AF%94%E5%B0%8D)
 
+## [簡單字串處理](https://github.com/daniel-qa/Vue/wiki/%E7%B0%A1%E5%96%AE%E5%AD%97%E4%B8%B2%E8%99%95%E7%90%86)
 
 ***
 
