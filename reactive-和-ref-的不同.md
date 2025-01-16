@@ -5,6 +5,11 @@
 * **reactive 则是通过 [Proxy](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Proxy) 进行劫持的**。
 **Proxy 无法对基本数据类型进行操作**，进而导致 reactive 在面对基本数据类型时的束手无策
 
+* **Proxy 无法对基本数据类型进行操作**：
+
+Proxy 对象本身只能“劫持”引用类型的数据（例如**对象、数组**等），而无法“劫持”基本数据类型（例如 **string、number、boolean、null、undefined** 等）。这意味着，如果你尝试将一个基本数据类型传给 reactive，它不会变成响应式的，因为 Proxy 无法对这些数据类型进行“代理”。
+
+**reactive 只能作用于 引用类型，比如对象、数组等。**
 
 ```
 // proxy 資料範例
