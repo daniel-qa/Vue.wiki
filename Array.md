@@ -1,5 +1,30 @@
 # Array
 
+## some
+
+### 检查字符串数组中是否存在特定字符串
+
+```
+const fruits = ['apple', 'banana', 'cherry'];
+
+const hasBanana = fruits.some((fruit) => fruit === 'banana');
+
+console.log(hasBanana); // true，因为数组中存在 'banana'
+```
+### 检查对象数组中是否有某个条件
+
+```
+const users = [
+  { id: 1, name: 'Alice' },
+  { id: 2, name: 'Bob' },
+  { id: 3, name: 'Charlie' },
+];
+
+const hasUserWithId2 = users.some((user) => user.id === 2);
+
+console.log(hasUserWithId2); // true，因为有用户的 id 是 2
+```
+
 ## 直接把值用 push 新增
 
 ```
