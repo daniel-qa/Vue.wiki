@@ -1,6 +1,6 @@
 # js 數據比對
 
-* 使用  JSON.stringify 比對  ref 和 recative 數據
+* 使用  **JSON.stringify** 比對  ref 和 recative 數據
 ```
 if (JSON.stringify(refObj.value) === JSON.stringify(reactiveObj)) {
   console.log('兩個對象的內容相同');
