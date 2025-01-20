@@ -1,5 +1,23 @@
 # el-row
 
+* 直接套用 el-row 的屬性  
+
+```
+<el-row justify="center" align="middle" style="height: 10%; padding-top: 10%;">
+  <!-- 子元素放置區域 -->
+</el-row>
+```
+
+* justify="center"：水平居中，等效於 justify-content: center。
+
+
+* align="middle"：垂直居中，等效於 align-items: center。
+
+**不需要手動設置 display: flex，因為 el-row 已經是基於 flex 的布局。**
+
+
+```
+
 ## 水平居中，並縮小佔比
 
 ```
