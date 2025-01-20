@@ -8,10 +8,10 @@
 </el-row>
 ```
 
-* justify="center"：水平居中，等效於 justify-content: center。
+* **justify="center"：水平居中，等效於 justify-content: center。**
 
 
-* align="middle"：垂直居中，等效於 align-items: center。
+* **align="middle"：垂直居中，等效於 align-items: center。**
 
 **不需要手動設置 display: flex，因為 el-row 已經是基於 flex 的布局。**
 
