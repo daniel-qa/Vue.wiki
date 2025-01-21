@@ -10,7 +10,7 @@
 <el-card  :body-style="{ padding: '0px' }"></el-card>
 ```
 
-:body-style 的寫法只會影響當前的 el-card 組件，不會影響其他的元件。這是因為 body-style 是 Element Plus 中 el-card 組件的一個屬性，
+**:body-style 的寫法只會影響當前的 el-card 組件，不會影響其他的元件**。這是因為 body-style 是 Element Plus 中 el-card 組件的一個屬性，
 
 ##  基礎用法：
 
