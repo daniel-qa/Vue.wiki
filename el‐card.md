@@ -4,6 +4,14 @@
 
 **el-card 是 Element Plus 框架中的一個基礎組件，它提供了一個簡潔美觀的容器，可以用來包裹內容，並支持多種樣式和功能。**
 
+## Body Style
+
+```
+<el-card  :body-style="{ padding: '0px' }"></el-card>
+```
+
+:body-style 的寫法只會影響當前的 el-card 組件，不會影響其他的元件。這是因為 body-style 是 Element Plus 中 el-card 組件的一個屬性，
+
 ##  基礎用法：
 
 ### 1 以下是使用 el-card 的基本代碼範例：
