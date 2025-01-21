@@ -1,6 +1,6 @@
-# School Picker
+# School Picker 組件
 
-* SchoolPicker.vue
+* **SchoolPicker.vue**
 ```
 <template>
     <div v-if="activeIndex !== null" class="list2 parent">
@@ -99,7 +99,7 @@
 </style>
 ```
 
-* 載入組件
+* **載入組件**
 
 ```
 <!-- 第二列：子级菜单 -->
