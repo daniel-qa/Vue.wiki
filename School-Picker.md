@@ -63,9 +63,18 @@
 </script>
 
 <style scoped>
+    /* 样式与原程序保持一致 */
+    .list {
+        width: 100%;
+        height: 60vh;
+        border: 1px solid #ccc;
+        padding: 10px;
+        overflow-y: auto;
+    }
+
     .list2 {
         width: 100%;
-        height: 100%;
+        height: 60vh;
         border: 1px solid #ccc;
         padding: 10px;
     }
@@ -91,12 +100,36 @@
             color: white;
         }
 
+    .head-text {
+        font-weight: bold;
+        font-size: 18px;
+    }
+
+    .el-list-item {
+        padding: 5px 10px !important;
+        line-height: 1.5 !important;
+        height: auto !important;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    /* 自定義 select 高度 */
+    .custom-select {
+        line-height: 1; /* 調整外部行高，避免過多空間 */
+        margin: 0; /* 移除外部間距 */
+    }
+
+    .parent {
+        position: relative; /* 父元素設置為 relative */
+    }
+
     .child {
-        position: absolute;
+        position: absolute; /* 子元素設置為 absolute */
         top: 20px;
         left: 20px;
     }
 </style>
+
 ```
 
 **props 在 Vue 中的作用類似於函式的參數，它是父組件傳遞給子組件的數據或方法。**
