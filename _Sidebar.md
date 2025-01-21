@@ -14,7 +14,7 @@
 
 * [js 數據操作](https://github.com/daniel-qa/Vue/wiki/js-%E6%95%B8%E6%93%9A%E6%93%8D%E4%BD%9C)
 
-* [js 頁頁操作]()
+* [js 頁面操作]()
 
 * [多層組件的資料傳輸](https://github.com/daniel-qa/Vue/wiki/%E5%A4%9A%E5%B1%A4%E7%B5%84%E4%BB%B6%E7%9A%84%E8%B3%87%E6%96%99%E5%82%B3%E8%BC%B8)
 
