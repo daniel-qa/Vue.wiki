@@ -102,14 +102,14 @@
 * 載入組件
 
 ```
-        <!-- 第二列：子级菜单 -->
-        <el-col :span="8">
+<!-- 第二列：子级菜单 -->
+<el-col :span="8">
 
-            <SchoolPicker :activeIndex="activeIndex"
-                        :activeIndex2="activeIndex2"
-                        :searchQuery="searchQuery"
-                        :filteredSubItems="filteredSubItems"
-                        :setActive2="setActive2"
-                        :addToColumn3="addToColumn3" />
-        </el-col>
+	<SchoolPicker :activeIndex="activeIndex"
+				:activeIndex2="activeIndex2"
+				:searchQuery="searchQuery"
+				:filteredSubItems="filteredSubItems"
+				:setActive2="setActive2"
+				:addToColumn3="addToColumn3" />
+</el-col>
 ```
