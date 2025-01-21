@@ -20,6 +20,26 @@
 | **單獨設置** | 在每個 `el-card` 元件中設置 `--el-card-padding`，僅影響當前卡片。 | 當你希望不同卡片有不同的內邊距設定。 |
 
 
+```
+/* 在全局樣式文件或 <style> 中設置 */
+:root {
+  --el-card-padding: 0px;  /* 設定所有 el-card 內容區域的內邊距為 0 */
+}
+```
+```
+<template>
+  <!-- 單獨設置這一張卡片的內邊距為 0px -->
+  <el-card style="--el-card-padding: 0px;">
+    <div>這是內邊距為 0px 的卡片</div>
+  </el-card>
+
+  <!-- 單獨設置這一張卡片的內邊距為 20px -->
+  <el-card style="--el-card-padding: 20px;">
+    <div>這是內邊距為 20px 的卡片</div>
+  </el-card>
+</template>
+```
+
 
 
 ##  基礎用法：
