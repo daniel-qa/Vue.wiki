@@ -9,7 +9,10 @@
 ```
 <el-card  :body-style="{ padding: '0px' }"></el-card>
 ```
-## --el-card-padding 設置
+
+**:body-style 的寫法只會影響當前的 el-card 組件，不會影響其他的元件**。這是因為 body-style 是 Element Plus 中 el-card 組件的一個屬性，
+
+## el-card-padding 設置
 
 | 設置方式    | 說明                                                       | 適用場景                               |
 |-------------|------------------------------------------------------------|----------------------------------------|
@@ -17,7 +20,7 @@
 | **單獨設置** | 在每個 `el-card` 元件中設置 `--el-card-padding`，僅影響當前卡片。 | 當你希望不同卡片有不同的內邊距設定。 |
 
 
-**:body-style 的寫法只會影響當前的 el-card 組件，不會影響其他的元件**。這是因為 body-style 是 Element Plus 中 el-card 組件的一個屬性，
+
 
 ##  基礎用法：
 
