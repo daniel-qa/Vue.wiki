@@ -36,3 +36,36 @@ for (let i = 1; i <= 5; i++) {
 ## JavaScript的Wait
 
 为了让你的JavaScript代码Wait，使用[Promises](https://link.juejin.cn/?target=https%3A%2F%2Fappdividend.com%2F2018%2F10%2F12%2Fjavascript-promise-example-tutorial%2F)、[async/await](https://link.juejin.cn/?target=https%3A%2F%2Fappdividend.com%2F2018%2F01%2F16%2Fjavascript-es7-async-await-tutorial-example%2F)和[setTimeout()](https://link.juejin.cn/?target=https%3A%2F%2Fappdividend.com%2F2018%2F10%2F10%2Fjavascript-timer-example-tutorial-settimeout-setinterval-cleartimeout%2F) 函数的组合，通过它你可以写出等待函数，它将按照你的期望工作。然而，你只能在async函数中调用这个自定义的wait()函数，而且你需要在其中使用await关键字。
+
+
+## JavaScript中的wait()例子
+
+创建一个名为app.js 的新文件，在该文件中写下以下代码。
+
+```
+const list = [1, 2, 3, 4]
+const task = async () => {
+  for (const item of list) {
+    await new Promise(r => setTimeout(r, 1000));
+    console.log('Yello, D\'oh');
+  }
+}
+
+task();
+```
+
+输出
+
+```
+rust 代码解读复制代码node app
+Yello, D'oh
+Yello, D'oh
+Yello, D'oh
+Yello, D'oh
+```
+
+在这里，我们使用这只是一行代码，它将为我们等待。
+
+```
+await new Promise(r => setTimeout(r, 1000));
+```
