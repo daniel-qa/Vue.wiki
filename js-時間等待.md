@@ -6,7 +6,7 @@ const sleep = (ms) => new Promise(resolve => setTimeout(resolve, ms));
 await sleep(3000); // 等待 3 秒
 ```
 
-## 分解解釋：
+## 說明：
 
 ### 1 (ms)：
 
