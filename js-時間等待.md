@@ -1,6 +1,47 @@
 # js 時間等待
 
 ```
+const sleep = (ms) => new Promise(resolve => setTimeout(resolve, ms));
+
+await sleep(3000); // 等待 3 秒
+```
+
+## 分解解釋：
+
+### 1 (ms)：
+
+ms 是一個參數，代表延遲的時間，單位是毫秒（1 秒 = 1000 毫秒）。當呼叫 sleep 函式時，會傳入這個數值來控制延遲時間。
+
+new Promise(resolve => setTimeout(resolve, ms))：
+
+### 2 new Promise()：創建了一個新的 Promise 物件，Promise 是 JavaScript 中用來處理異步操作的機制。
+
+setTimeout(resolve, ms)：setTimeout 是 JavaScript 的一個定時器函式，用來設置延遲執行的動作。這裡它的作用是：
+
+resolve 是 Promise 物件的解析方法（也可以理解為 "完成" 的操作）。
+
+ms 是延遲的時間，告訴 setTimeout 等待多少毫秒後呼叫 resolve，表示延遲完成。
+
+### 3 resolve：
+
+當 setTimeout 計時完成後，resolve() 會被呼叫，並讓 Promise 變成「已解決」狀態，表示延遲已經結束。
+
+### 簡單來說：
+
+sleep 函式會返回一個 Promise，它會在 ms 毫秒後自動解決，實現等待的效果。
+在 async 函式中搭配 await 使用，會暫停程式執行，直到延遲結束。
+例如：
+
+```
+await sleep(3000);  // 這行會讓程式等待 3 秒
+```
+**這樣的設計讓程式能夠在需要等待的地方「停頓」一段時間，並且能在這段時間過後繼續執行後續的操作。**
+
+***
+
+##下面是概念說明
+
+```
 for (let i = 1; i <= 5; i++) {
   setTimeout(() => console.log(`#${i}`), 1000);
 }
