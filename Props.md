@@ -1,4 +1,35 @@
+# Props
+
 https://www.runoob.com/vue3/vue3-syntax.html
+
+* 範例
+
+```
+<SchoolPicker :filteredSubItems="filteredSubItems123" />
+```
+
+前面是父組件中的變數名稱，後面是父組件傳過去的名稱
+
+子組件中對 filteredSubItems 的引用不會受到父組件使用的變數名稱（如 filteredSubItems123）的影響，因為 **Vue 自動處理了名稱映射**。
+
+==> **所以還是要用原本父組件的變數名稱。**
+
+在子組件中的宣告，是必需的，而且**名稱要用原本的變數名稱**
+
+```
+props: {
+  filteredSubItems: {
+    type: Array,
+    required: true
+  }
+}
+```
+
+
+
+
+
+***
 
 * Props
 
