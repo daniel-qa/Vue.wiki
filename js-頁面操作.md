@@ -1,11 +1,7 @@
 # js 頁面操作
 
-## 時間等待
+## [時間等待](https://github.com/daniel-qa/Vue/wiki/js-%E6%99%82%E9%96%93%E7%AD%89%E5%BE%85)
 
-```
- // 等訊息顯示完成
- setTimeout(() => console.log("3 秒已過去，執行操作"), 3000);
-```
 ## 重整頁面（例如重新加載整個應用程序）
 
 * **1 . 使用 window.location.reload()**
