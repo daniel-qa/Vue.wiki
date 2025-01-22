@@ -1,5 +1,7 @@
 # School Picker 組件
 
+特別注意，computed(), 要和 ref 的變數在同一支檔案，避免邏輯的混亂
+
 * **SchoolPicker.vue**
 ```
 <template>
