@@ -69,3 +69,12 @@ Yello, D'oh
 ```
 await new Promise(r => setTimeout(r, 1000));
 ```
+
+这段代码的工作原理与你可能预期的完全一样，因为await会使代码的同步执行暂停，直到Promise被解决。
+
+## 总结
+
+**JavaScript可能没有睡眠或等待函数，但只要你对代码和使用方法非常小心，就可以很容易地使用内置的setTimeout()函数创建一个函数或编写一行代码。**
+
+**就其本身而言，setTimeout()函数不能作为sleep()方法使用，但你可以使用async和await创建一个自定义的JavaScriptWait()函数。**
+
