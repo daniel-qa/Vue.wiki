@@ -214,3 +214,11 @@ const addToColumn3 = (item) => {
     }
 };
 ```
+
+***
+
+* prop 變數的引用
+
+```
+props.activeIndex
+```
