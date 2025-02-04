@@ -2,6 +2,24 @@
 
 https://www.runoob.com/vue3/vue3-syntax.html
 
+* 變數調用
+
+
+```
+props.index
+```
+
+* 函式調用 (直接使用)
+
+```
+@click="setActive2(subIndex)"
+```
+直接使用 setActive2，因為它已經通過 defineProps 取得
+
+
+
+***
+
 * 範例
 
 ```
