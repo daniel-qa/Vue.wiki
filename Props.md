@@ -10,6 +10,7 @@ https://www.runoob.com/vue3/vue3-syntax.html
 
 ## [父組件向子組件傳遞 Ref 變數並反應數值變化](https://github.com/daniel-qa/Vue/wiki/%E7%88%B6%E7%B5%84%E4%BB%B6%E5%90%91%E5%AD%90%E7%B5%84%E4%BB%B6%E5%82%B3%E9%81%9E-Ref-%E8%AE%8A%E6%95%B8%E4%B8%A6%E5%8F%8D%E6%87%89%E6%95%B8%E5%80%BC%E8%AE%8A%E5%8C%96)
 
+## [子組件改變父組件ref變數的方法](https://github.com/daniel-qa/Vue/wiki/%E5%AD%90%E7%B5%84%E4%BB%B6%E6%94%B9%E8%AE%8A%E7%88%B6%E7%B5%84%E4%BB%B6ref%E8%AE%8A%E6%95%B8%E7%9A%84%E6%96%B9%E6%B3%95)
 
 ***
 
