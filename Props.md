@@ -2,8 +2,10 @@
 
 https://www.runoob.com/vue3/vue3-syntax.html
 
-* 變數調用
+## [子組件調用父函式](https://github.com/daniel-qa/Vue/wiki/%E5%AD%90%E7%B5%84%E4%BB%B6%E8%AA%BF%E7%94%A8%E7%88%B6%E5%87%BD%E5%BC%8F)
 
+
+* 變數調用
 
 ```
 props.index
