@@ -2,6 +2,8 @@
 
 你需要使用一個 ref 變數來管理搜尋框的值，並將這個 ref 變數的值傳遞給父組件。
 
+注意： 由於使用了 defineEmits，你需要確保你的 Vue 版本在 3.2 或以上。
+
 ```
 <template>
     <div v-if="activeIndex !== null" class="list2 parent">
