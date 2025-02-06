@@ -2,7 +2,13 @@
 
 https://www.runoob.com/vue3/vue3-syntax.html
 
+**在 Vue 中，props 是用來傳遞數據從父組件到子組件的，這是單向數據流（parent → child）。因此，子組件無法直接修改 props 的值。**
+
+**如果子組件想要改變父組件中的變數，傳統做法是通過 $emit 發送事件給父組件，然後由父組件來修改數據。**
+
 **在 setup script 中，props 是唯讀的，你不能直接修改 props 中的值。**
+
+**可以通過 v-model 和 update 事件，實現更簡單的 雙向綁定，讓子組件可以 "間接" 修改父組件的數據，避免了過多的事件傳遞和額外的複雜邏輯。**
 
 ## [子組件調用父函式](https://github.com/daniel-qa/Vue/wiki/%E5%AD%90%E7%B5%84%E4%BB%B6%E8%AA%BF%E7%94%A8%E7%88%B6%E5%87%BD%E5%BC%8F)
 
