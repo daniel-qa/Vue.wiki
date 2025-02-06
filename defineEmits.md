@@ -21,6 +21,10 @@
 * 子組件 (Child.vue)
 
 ```
+<template>
+  <button @click="sendMessage">點擊我</button>
+</template>
+
 <script setup>
 import { defineEmits } from 'vue'
 
@@ -30,15 +34,15 @@ const sendMessage = () => {
   emit('sayHello', 'Hello from child!')
 }
 </script>
-
-<template>
-  <button @click="sendMessage">點擊我</button>
-</template>
 ```
 
 * 父組件 (Parent.vue)
 
 ```
+<template>
+  <Child @sayHello="handleSayHello" />
+</template>
+
 <script setup>
 import Child from './Child.vue'
 
@@ -46,8 +50,4 @@ const handleSayHello = (message) => {
   alert(message) // 彈出 "Hello from child!"
 }
 </script>
-
-<template>
-  <Child @sayHello="handleSayHello" />
-</template>
 ```
