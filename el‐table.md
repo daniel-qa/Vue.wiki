@@ -25,7 +25,7 @@ const tableData = ref([
 </script>
 ```
 
-## 说明：
+* 说明：
 
 :data="tableData" 绑定数据列表。
 
