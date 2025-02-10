@@ -1,5 +1,7 @@
 # el-panel
 
+設定 el-tab-pane 的 name，到綁定的 v-model 變數，就可以切換 panel 頁面
+
 ```
 <template>
     <el-tabs v-model="activeTab">
