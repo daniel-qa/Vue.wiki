@@ -2,7 +2,7 @@
 
 * **區塊類的元素（如 < div>、< section>、< el-card>、< el-container> 等）都可以使用 v-loading，這是 Element Plus 提供的一種指令式加載效果。**
 
-設定 el-tab-pane 的 name，到 el-tabs 綁定的 v-model 變數，就可以切換 el-tab-pane 頁面
+* **要切換 el-tab-pane 頁面，設定 el-tabs 的 v-model 為 el-tabl-pane 的 name 名稱**
 
 ```
 <template>
