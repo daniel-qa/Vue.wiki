@@ -1,2 +1,24 @@
 # el-panel
 
+```
+<template>
+    <el-tabs v-model="activeTab">
+        <el-tab-pane label="用户管理" name="user">用户管理内容</el-tab-pane>
+        <el-tab-pane label="系统设置" name="settings">系统设置内容</el-tab-pane>
+        <el-tab-pane label="访问日志" name="logs">访问日志内容</el-tab-pane>
+    </el-tabs>
+
+    <div style="margin-top: 20px;">
+        <p>当前选中的标签页：{{ activeTab }}</p>
+        <p v-if="activeTab === 'user'">你正在查看【用户管理】</p>
+        <p v-else-if="activeTab === 'settings'">你正在查看【系统设置】</p>
+        <p v-else>你正在查看【访问日志】</p>
+    </div>
+</template>
+
+<script setup>
+    import { ref } from 'vue';
+
+    const activeTab = ref('user'); // 设定默认选中的 tab
+</script>
+```
