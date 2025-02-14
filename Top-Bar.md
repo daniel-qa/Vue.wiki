@@ -21,6 +21,7 @@
 </style>
 ```
 flex 是 CSS 的屬性，用來控制 div 內部元素的排列方式。
+justify-content 必須搭配 display: flex 或 display: grid 一起使用，它的作用是 調整「主軸（主方向）」上的內容對齊方式。
 
 
 ## 常見 justify-content 的值
