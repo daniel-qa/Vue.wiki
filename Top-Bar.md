@@ -1,5 +1,24 @@
 # Top Bar
 
+* 使用 el-row 
+
+justify : 水平對清
+
+```
+<template>
+  <el-row justify="end" class="top-bar">
+    <el-button type="primary" size="small" @click="goToSendMsg">
+      推送訊息
+    </el-button>
+  </el-row>
+</template>
+
+<style scoped>
+.top-bar {
+  margin-bottom: 10px;
+}
+</style>
+```
 
 ```
 <template>
