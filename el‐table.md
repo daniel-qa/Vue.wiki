@@ -67,6 +67,10 @@ el-table-column 通过 prop 绑定数据字段，并指定 label 作为表头标
 </script>
 ```
 
+
+<template #default="{ row }"> 這部分的內容會對應到每行資料。
+
+
 ***
 
 ## key 和 row-key
