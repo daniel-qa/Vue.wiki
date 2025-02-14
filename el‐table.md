@@ -25,6 +25,8 @@ const tableData = ref([
 </script>
 ```
 
+el 中，預設單位是 px
+
 * 说明：
 
 :data="tableData" 绑定数据列表。
