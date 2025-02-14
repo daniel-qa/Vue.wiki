@@ -110,3 +110,23 @@ row-key：在需要處理表格資料行選中、排序、篩選等狀態時使�
 </el-table>
 ```
 在這個例子中，row-key="id" 告訴 el-table 每一行資料的唯一標識符是 id，這樣在表格的操作中（例如，選中行、排序或過濾）可以使用這個 id 來精確識別行。
+
+## 表格寬度
+
+**如果你想要某些欄位自動撐滿，可以使用 :style="{ flexGrow: 1 }" 搭配 min-width，這樣 主題 和 內容 會撐滿可用空間，而 接收名單 和 時間 會維持固定寬度：**
+
+```
+<el-table :data="tableData" border style="width: 100%">
+    <el-table-column prop="subject" label="主題" min-width="150" :style="{ flexGrow: 1 }" />
+    <el-table-column prop="content" label="內容" min-width="200" :style="{ flexGrow: 1 }" />
+    <el-table-column prop="recipients" label="接收名單" width="200" />
+    <el-table-column prop="date" label="時間" width="150" />
+    <el-table-column label="操作" width="120">
+        <template #default="{ row }">
+            <el-button type="primary" size="small" @click="handleView(row)">
+                查看
+            </el-button>
+        </template>
+    </el-table-column>
+</el-table>
+```
