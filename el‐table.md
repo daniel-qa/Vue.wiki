@@ -147,5 +147,12 @@ min-width="150" :style="{ flexGrow: 1 }"
 <el-table :header-cell-style="{background:'#eef1f6',color:'#606266'}">
 ...
 </el-table>
+```
 
+* 深色主題
+
+```
+<el-table :header-cell-style="{background:'#004d8c',color:'#FFFFFF'}">
+...
+</el-table>
 ```
