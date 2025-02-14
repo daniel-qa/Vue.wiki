@@ -7,6 +7,16 @@
   <el-button type="primary">按鈕</el-button>
 </el-row>
 ```
+* 常用 justify 參數
+
+| `justify` 值        | 對應的 `justify-content` | 效果                    |
+|------------------|----------------------|----------------------|
+| `"start"`（預設） | `flex-start`         | 靠左對齊（預設）    |
+| `"center"`       | `center`             | 置中對齊             |
+| `"end"`          | `flex-end`           | 靠右對齊             |
+| `"space-between"` | `space-between`      | 左右貼齊，元素間距均分 |
+| `"space-around"`  | `space-around`       | 元素間距均分，兩側保留空間 |
+| `"space-evenly"`  | `space-evenly`       | 元素間距完全均分     |
 
 
 ## 使用 div 讓內容靠右對齊
