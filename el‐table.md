@@ -94,8 +94,9 @@ row-key：在需要處理表格資料行選中、排序、篩選等狀態時使�
     <el-table-column prop="name" label="姓名" width="180" />
     <el-table-column prop="age" label="年龄" width="100" />
 </el-table>
-
 ```
+在這個例子中，:key="row.id" 幫助 Vue 根據每行資料的 id 屬性來高效渲染每一行資料。
+
 ### row-key
 
 ```
