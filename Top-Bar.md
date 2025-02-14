@@ -20,6 +20,8 @@
 }
 </style>
 ```
+flex 是 CSS 的屬性，用來控制 div 內部元素的排列方式。
+
 
 ## 常見 justify-content 的值
 
