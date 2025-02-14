@@ -20,3 +20,14 @@
 }
 </style>
 ```
+
+## 常見 justify-content 的值
+
+| 屬性值          | 效果                   |
+|---------------|----------------------|
+| `flex-start`  | 靠左對齊（預設值）    |
+| `center`      | 置中對齊             |
+| `flex-end`    | 靠右對齊             |
+| `space-between` | 左右貼邊，元素間距均分 |
+| `space-around`  | 元素間距均分，左右保留空間 |
+| `space-evenly`  | 元素間距完全均分     |
