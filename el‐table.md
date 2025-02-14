@@ -138,3 +138,14 @@ min-width="150" :style="{ flexGrow: 1 }"
     </el-table-column>
 </el-table>
 ```
+
+## 設定標題的背景色
+
+[header](https://so.csdn.net/so/search?q=header&spm=1001.2101.3001.7020)-cell-style是表头单元格的 style 的回调方法
+
+```
+<el-table :header-cell-style="{background:'#eef1f6',color:'#606266'}">
+...
+</el-table>
+
+```
