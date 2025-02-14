@@ -104,3 +104,4 @@ row-key：在需要處理表格資料行選中、排序、篩選等狀態時使�
     <el-table-column prop="age" label="年龄" width="100" />
 </el-table>
 ```
+在這個例子中，row-key="id" 告訴 el-table 每一行資料的唯一標識符是 id，這樣在表格的操作中（例如，選中行、排序或過濾）可以使用這個 id 來精確識別行。
