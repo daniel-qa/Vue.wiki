@@ -120,6 +120,10 @@ row-key：在需要處理表格資料行選中、排序、篩選等狀態時使�
 這樣 主題 和 內容 會平均分配剩餘空間，其他欄位則保持固定大小。
 
 ```
+min-width="150" :style="{ flexGrow: 1 }
+```
+
+```
 <el-table :data="tableData" border style="width: 100%">
     <el-table-column prop="subject" label="主題" min-width="150" :style="{ flexGrow: 1 }" />
     <el-table-column prop="content" label="內容" min-width="200" :style="{ flexGrow: 1 }" />
