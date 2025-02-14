@@ -86,3 +86,21 @@ row-key：直接影響表格行的操作，如選中、排序、更新等，並�
 :key：在 el-table 外部，或需要直接管理表格行的渲染邏輯時使用。
 
 row-key：在需要處理表格資料行選中、排序、篩選等狀態時使用。
+
+### :key 範例
+
+```
+<el-table :data="tableData" border :key="row.id">
+    <el-table-column prop="name" label="姓名" width="180" />
+    <el-table-column prop="age" label="年龄" width="100" />
+</el-table>
+
+```
+### row-key
+
+```
+<el-table :data="tableData" border row-key="id">
+    <el-table-column prop="name" label="姓名" width="180" />
+    <el-table-column prop="age" label="年龄" width="100" />
+</el-table>
+```
