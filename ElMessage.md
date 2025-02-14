@@ -8,6 +8,13 @@
     };
 ```
 
+```
+ElMessage.success("操作成功") – 綠色，表示成功。
+ElMessage.warning("請注意") – 橙色，表示警告。
+ElMessage.error("發生錯誤") – 紅色，表示錯誤。
+ElMessage.info("這是資訊消息") – 默認藍色，表示一般訊息。
+```
+
 * **ElMessage 主要用于简单的提示消息，如成功、错误、警告等，通常是短暂的、不需要用户交互的通知。**
 
 * **ElMessage 會自动关闭的，除非设置为手动关闭。**
