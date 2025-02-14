@@ -2,6 +2,12 @@
 
 [#](https://element-plus.org/en-US/component/message)
 
+```
+    const goToSendMsg = () => {
+        ElMessage.info("回到推送訊息");
+    };
+```
+
 * **ElMessage 主要用于简单的提示消息，如成功、错误、警告等，通常是短暂的、不需要用户交互的通知。**
 
 * **ElMessage 會自动关闭的，除非设置为手动关闭。**
