@@ -4,6 +4,8 @@
 
 * 只引用需要的資料，有些函式，要改寫在子組件
 
+* 需要的數據: **subItems**
+
 * **SchoolPicker.vue**
 ```
 <template>
