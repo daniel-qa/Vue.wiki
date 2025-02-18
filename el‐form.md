@@ -88,6 +88,11 @@ const rules = reactive({
 
 * **el-input 的 type : 可以 text、textarea、password**
 
+* **prop="title" 讓該表單項目與 rules 中 title 的驗證規則相對應，並且與 noticeForm.title 進行雙向數據綁定。**
+
+  **當用戶提交表單時，表單會根據 prop 和 rules 來進行該欄位的驗證。**
+
+
 ***
 
 el-form,el-input,el-form-item三个组件。el-form是必要的,对布局有影响，el-form-item是做为关联表单元素的文字，el-input便是我们的输入框了。布局已经预设，用这三个便可以是最基本的表单。
