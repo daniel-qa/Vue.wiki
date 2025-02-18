@@ -33,6 +33,23 @@ ruleFormRef.value.validate(valid => {
 })
 ```
 
+* **:model="noticeForm"**
+
+**:model 代表表單數據模型，noticeForm 是一個 reactive 變數，存儲表單的數據。**
+
+當用戶在表單內輸入內容時，noticeForm 會即時更新，例如：
+
+```
+const noticeForm = reactive({
+  srvAdr: '',
+  title: '',
+  body: '',
+  targets: '',
+  sender: '',
+})
+```
+這樣，當用戶在 <el-input v-model="noticeForm.title" /> 中輸入時，noticeForm.title 會自動更新。
+
 ***
 
 
