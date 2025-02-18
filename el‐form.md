@@ -64,8 +64,17 @@ const rules = reactive({
 ```
 這樣，如果標題欄位 (title) 沒輸入內容，會顯示「請輸入標題」的錯誤提示。
 
-***
+* **總結**
 
+管理表單數據（透過 :model="noticeForm"）
+
+提供驗證規則（透過 :rules="rules"）
+
+支援表單方法（如 validate()，透過 ref="ruleFormRef"）
+
+
+
+***
 
 el-form,el-input,el-form-item三个组件。el-form是必要的,对布局有影响，el-form-item是做为关联表单元素的文字，el-input便是我们的输入框了。布局已经预设，用这三个便可以是最基本的表单。
 
