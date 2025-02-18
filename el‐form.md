@@ -50,6 +50,20 @@ const noticeForm = reactive({
 ```
 這樣，當用戶在 <el-input v-model="noticeForm.title" /> 中輸入時，noticeForm.title 會自動更新。
 
+* **:rules="rules"**
+
+rules 是表單的驗證規則，會應用在對應的 <el-form-item prop="xxx"> 上。
+
+例如：
+
+```
+const rules = reactive({
+  title: [{ required: true, message: '請輸入標題', trigger: 'blur' }],
+  body: [{ required: true, message: '請輸入通知內容', trigger: 'blur' }]
+})
+```
+這樣，如果標題欄位 (title) 沒輸入內容，會顯示「請輸入標題」的錯誤提示。
+
 ***
 
 
