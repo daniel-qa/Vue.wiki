@@ -5,7 +5,7 @@
 **< el-form> 主要是 Element Plus 的表單組件，用來管理表單數據、校驗規則及樣式。**
 
 
-* 範例
+## 範例
 ```
 <el-form ref="ruleFormRef" :model="noticeForm" :rules="rules" label-width="120px">
 ```
