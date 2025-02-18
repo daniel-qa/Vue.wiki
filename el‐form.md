@@ -2,7 +2,7 @@
 
 [#](https://element-plus.org/en-US/component/form.html)
 
-
+**< el-form> 主要是 Element Plus 的表單組件，用來管理表單數據、校驗規則及樣式。**
 
 
 ***
