@@ -86,6 +86,8 @@ const rules = reactive({
 </el-form-item>
 ```
 
+* **el-input 的 type : 可以 text、textarea、password**
+
 ***
 
 el-form,el-input,el-form-item三个组件。el-form是必要的,对布局有影响，el-form-item是做为关联表单元素的文字，el-input便是我们的输入框了。布局已经预设，用这三个便可以是最基本的表单。
