@@ -10,6 +10,29 @@
 <el-form ref="ruleFormRef" :model="noticeForm" :rules="rules" label-width="120px">
 ```
 
+
+* **ref="ruleFormRef"**
+
+ref 綁定了一個 Vue 參考 (ref 變數)，用來存儲 <el-form> 這個 DOM 元素。
+
+在 setup 中，這通常會這樣聲明：
+
+```
+const ruleFormRef = ref()
+```
+
+這樣我們可以在 ruleFormRef.value 上調用表單的方法，如：
+
+```
+ruleFormRef.value.validate(valid => {
+  if (valid) {
+    console.log("表單驗證通過")
+  } else {
+    console.log("表單驗證失敗")
+  }
+})
+```
+
 ***
 
 
