@@ -52,7 +52,7 @@ const noticeForm = reactive({
 
 * **:rules="rules"**
 
-rules 是表單的驗證規則，會應用在對應的 <el-form-item prop="xxx"> 上。
+**rules 是表單的驗證規則，會應用在對應的 < el-form-item prop="xxx"> 上。**
 
 例如：
 
