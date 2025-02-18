@@ -5,7 +5,7 @@
 **< el-form> 主要是 Element Plus 的表單組件，用來管理表單數據、校驗規則及樣式。**
 
 
-## 範例
+## 範例 1
 ```
 <el-form ref="ruleFormRef" :model="noticeForm" :rules="rules" label-width="120px">
 ```
@@ -72,7 +72,19 @@ const rules = reactive({
 
 支援表單方法（如 validate()，透過 ref="ruleFormRef"）
 
+## 範例 2
 
+```
+<!-- 標題-->
+<el-form-item label="標題" prop="title">
+    <el-input style="width: 500px;" v-model="noticeForm.title" placeholder="請輸入標題" />
+</el-form-item>
+
+<!-- 內容-->
+<el-form-item label="內容" prop="body">
+    <el-input style="width: 500px;" :rows="6" type="textarea" v-model="noticeForm.body" placeholder="請輸入通知內容" />
+</el-form-item>
+```
 
 ***
 
