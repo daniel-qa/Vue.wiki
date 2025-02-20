@@ -47,3 +47,27 @@ const postData = async () => {
 };
 </script>
 ```
+
+## 3. 完全同步阻塞 (理論上的同步)
+
+JavaScript 是單執行緒的，無法真正阻塞式同步，但可以**使用 async/await 模擬順序執行。**
+
+```
+<template>
+  <el-button @click="handleTasks">按順序執行多個請求</el-button>
+</template>
+
+<script setup>
+import axios from 'axios';
+
+const handleTasks = async () => {
+  console.log('開始請求 1');
+  const res1 = await axios.post('/api/task1', { task: '第一個請求' });
+  console.log('請求 1 完成：', res1.data);
+
+  console.log('開始請求 2');
+  const res2 = await axios.post('/api/task2', { task: '第二個請求' });
+  console.log('請求 2 完成：', res2.data);
+};
+</script>
+```
