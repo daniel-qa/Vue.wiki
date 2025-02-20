@@ -79,3 +79,24 @@ const handleTasks = async () => {
 * **箭頭函式 (const search = async () => {})：常用於組件內的事件處理、短小邏輯。**
 
 * **傳統函式 (async function search() {})：適用於大型模組函式、需要更明確函式定義的情境。**
+
+### 1 .箭頭函式範例
+
+```
+<template>
+  <el-button @click="search">發送 API 請求</el-button>
+</template>
+
+<script setup>
+import axios from 'axios';
+
+const search = async () => {
+  try {
+    const response = await axios.get('https://api.example.com/data');
+    console.log('回應：', response.data);
+  } catch (error) {
+    console.error('錯誤：', error);
+  }
+};
+</script>
+```
