@@ -1,5 +1,7 @@
 # AI 應用
 
+[jina.ai](https://jina.ai/api-dashboard)
+
 ## 智能搜尋功能範例
 
 透過 Jina AI 的 API，在 Vue 3 網站中實現即時搜尋建議。
