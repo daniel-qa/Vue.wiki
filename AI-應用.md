@@ -2,6 +2,10 @@
 
 * [jina.ai](https://jina.ai/api-dashboard)
 
+```
+幾家創新公司在網頁爬蟲領域取得了進展。Gina AI提供嵌入模型，允許用戶在不需要API密鑰的情況下訪問其工具。他們的一個突出特點是Reader API，該API使得用戶只需在URL前加上'aen g.com'即可從任何網站檢索乾淨數據。此外，開源項目Scrape Graph AI提供了一個全面的框架，用於使用Python模塊協調網頁爬蟲任務。
+```
+
 ## 智能搜尋功能範例
 
 透過 Jina AI 的 API，在 Vue 3 網站中實現即時搜尋建議。
