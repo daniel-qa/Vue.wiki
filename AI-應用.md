@@ -1,6 +1,6 @@
 # AI 應用
 
-[jina.ai](https://jina.ai/api-dashboard)
+* [jina.ai](https://jina.ai/api-dashboard)
 
 ## 智能搜尋功能範例
 
