@@ -71,3 +71,11 @@ const handleTasks = async () => {
 };
 </script>
 ```
+
+***
+
+## 箭頭函式 VS 用傳統函式
+
+* **箭頭函式 (const search = async () => {})：常用於組件內的事件處理、短小邏輯。**
+
+* **傳統函式 (async function search() {})：適用於大型模組函式、需要更明確函式定義的情境。**
