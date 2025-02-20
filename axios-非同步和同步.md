@@ -100,3 +100,26 @@ const search = async () => {
 };
 </script>
 ```
+
+### 2 .傳統函式 (適用於大型模組函式或更清晰的函式定義)
+
+**在處理較為複雜的邏輯或需要在多個地方重複使用的函式時，傳統函式更為直觀。以下是一個模擬的範例：**
+
+```
+<template>
+  <el-button @click="search">發送 API 請求</el-button>
+</template>
+
+<script setup>
+import axios from 'axios';
+
+async function search() {
+  try {
+    const response = await axios.get('https://api.example.com/data');
+    console.log('回應：', response.data);
+  } catch (error) {
+    console.error('錯誤：', error);
+  }
+}
+</script>
+```
