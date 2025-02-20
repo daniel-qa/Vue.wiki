@@ -27,3 +27,5 @@
 * [頁面控制](https://github.com/daniel-qa/Vue/wiki/%E9%A0%81%E9%9D%A2%E6%8E%A7%E5%88%B6)
 
 * [api調用](https://github.com/daniel-qa/Vue/wiki/api%E8%AA%BF%E7%94%A8)
+
+* [AI 應用](https://github.com/daniel-qa/Vue/wiki/AI-%E6%87%89%E7%94%A8)
