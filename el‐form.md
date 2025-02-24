@@ -19,8 +19,18 @@
 </el-form>
 ```
 
+* **prop="username" 和 prop="password"**：
 
+這樣設置的 prop 值會使得對應的 form.username 和 form.password 欄位參與表單的驗證與數據收集。
 
+在 rules 中可以設置相應的驗證規則，像是要求 username 為必填。
+
+```
+const rules = {
+  username: [{ required: true, message: '用戶名是必填的', trigger: 'blur' }],
+  password: [{ required: true, message: '密碼是必填的', trigger: 'blur' }],
+};
+```
 
 ***
 
