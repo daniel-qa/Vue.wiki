@@ -29,7 +29,7 @@
 const rules = {
   username: [{ required: true, message: '用戶名是必填的', trigger: 'blur' }],
   password: [{ required: true, message: '密碼是必填的', trigger: 'blur' }],
-  data: [{ validator: checkData, trigger: "blur" }],
+  data: [{ validator: checkData, trigger: "blur" }],    // 自定義驗證
 };
 ```
 
@@ -39,6 +39,23 @@ const rules = {
 * **在 Vue 的 v-model 中綁定的數據模型可以與 el-form-item 配合，prop 屬性會讓該字段參與到表單的數據收集和驗證中。**
 
 **如果不加 prop，則表單的項目不會參與驗證或數據收集，但仍然可以顯示和操作。**
+
+* **自定義驗證範例**
+
+```
+// 从父组件注入的接收名单和更新方法
+const column3Items = inject("column3Items", ref([])); // 接收名單
+
+// 自定义验证方法
+function checkTargets(rule, value, callback) {
+    
+    if (!column3Items.value || column3Items.value.length === 0) {
+        callback(new Error('接收名單不能為空！')); // 验证失败，返回错误
+    } else {
+        callback(); // 验证通过
+    }
+}
+```
 
 ***
 
