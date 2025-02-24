@@ -2,6 +2,28 @@
 
 [#](https://element-plus.org/en-US/component/form.html)
 
+
+## prop 屬性的作用
+
+```
+<el-form :model="form" :rules="rules" ref="formRef">
+  <el-form-item label="用戶名" prop="username">
+    <el-input v-model="form.username" />
+  </el-form-item>
+  <el-form-item label="密碼" prop="password">
+    <el-input type="password" v-model="form.password" />
+  </el-form-item>
+  <el-form-item>
+    <el-button type="primary" @click="submitForm">提交</el-button>
+  </el-form-item>
+</el-form>
+```
+
+
+
+
+***
+
 **< el-form> 主要是 Element Plus 的表單組件，用來管理表單數據、校驗規則及樣式。**
 
 
