@@ -29,6 +29,7 @@
 const rules = {
   username: [{ required: true, message: '用戶名是必填的', trigger: 'blur' }],  
   targets: [{ required: true, validator: checkTargets, trigger: "blur" }], // 自定義驗證
+  data: [{ validator: checkData, trigger: "blur" }],
 };
 ```
 
