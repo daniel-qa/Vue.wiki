@@ -45,3 +45,44 @@ const radio1 = ref("Value 1");
 radio 不應該有太多的選擇。太多選項，則改用 Select 組件。
 
 
+***
+
+# el-radio-button
+
+```
+<template>
+    <div style="text-align:left;padding-left:20px;">
+        <el-radio-group v-model="radio1" size="large">
+            <el-radio-button label="模版一" value="New York" />
+            <el-radio-button label="模版二" value="Washington" />
+        </el-radio-group>
+    </div>
+
+    <div v-if="radio1=='模版一'">
+        模版一
+    </div>
+
+    <div v-if="radio1=='模版二'">
+        模版二
+    </div>
+   
+</template>
+
+<script setup>
+
+    import { ref } from 'vue'
+
+    const radio1 = ref('模版一')
+    
+</script>
+
+<style scoped>
+
+    /deep/ .el-radio-button--large .el-radio-button__inner {
+        padding: 10px 20px;
+        font-size: 14px;
+        width: 200px;
+    }
+
+</style>
+```
