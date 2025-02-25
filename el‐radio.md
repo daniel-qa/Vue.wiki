@@ -23,4 +23,25 @@ const radio1 = ref("Value 1");
 </script>
 ```
 
-radio 不應該有太多的選擇。否則，請改用 Select 組件。
+## el-radio 樣式調整
+
+```
+<style scoped>
+::v-deep(.el-radio__label) {
+  font-size: 20px;
+  font-weight: bold;  
+}
+</style>
+```
+
+* ::v-deep 只會影響 當前組件 內的樣式，即使存在 scoped 屬性，也能滲透到組件內部的元素。
+
+* 當前組件：指的是該 .vue 文件本身，包含其中的模板、邏輯和樣式。
+
+
+
+***
+
+radio 不應該有太多的選擇。太多選項，則改用 Select 組件。
+
+
