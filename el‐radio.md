@@ -74,11 +74,11 @@ const radio1 = ref("Value 1");
 
 <style scoped>
 
+    /* 自定義 el-radio-button 大小*/
     /deep/ .el-radio-button--large .el-radio-button__inner {
         padding: 10px 20px;
         font-size: 14px;
         width: 200px;
     }
-
 </style>
 ```
