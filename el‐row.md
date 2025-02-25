@@ -1,6 +1,6 @@
 # el-row
 
-* 建議直接套用 el-row 的屬性，不需要手動調整
+* **建議直接套用 el-row 的屬性，不需要手動調整**
 
 ```
 <el-row justify="center" align="middle" style="height: 10%; padding-top: 10%;">
