@@ -26,6 +26,55 @@
 ```
 
 
+* **間距 gutter**
+
+**在 Element Plus 中，:gutter="20" 用於設定 <el-row> 元素內部欄位（<el-col>）之間的間距，單位是 像素 (px)。**
+
+🎨 作用說明
+
+gutter 會在 欄位左右 添加等寬的間距。
+
+這個間距其實是透過對每個欄位 (el-col) 施加 padding 來達成的。
+
+🛠️ 範例
+
+```
+<el-row :gutter="20">
+  <el-col :span="12">
+    <div style="background-color: #f0f0f0; padding: 10px;">左側欄</div>
+  </el-col>
+  <el-col :span="12">
+    <div style="background-color: #d0d0d0; padding: 10px;">右側欄</div>
+  </el-col>
+</el-row>
+```
+⚙️ 生成的 CSS
+
+等同於以下 CSS：
+
+```
+.el-row {
+  margin-left: -10px;
+  margin-right: -10px;
+}
+
+.el-col {
+  padding-left: 10px;
+  padding-right: 10px;
+}
+```
+
+🚀 重點整理
+
+**20 代表左右各 10px 的 padding。**
+
+負 margin 抵消外部間距，保證對齊父元素邊緣。
+
+**間距只影響水平方向，不影響垂直方向。**
+
+
+
+
 ***
 
 ## 水平居中，並縮小佔比
