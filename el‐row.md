@@ -8,7 +8,7 @@
 </el-row>
 ```
 
-* 靠上，水平置中
+* **靠上，水平置中**
 ```
 <el-row align="top" justify="center">
   <!-- 放置元件 -->
