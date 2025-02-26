@@ -8,6 +8,13 @@
 </el-row>
 ```
 
+* 靠上，水平置中
+```
+<el-row align="top" justify="center">
+  <!-- 放置元件 -->
+</el-row>
+```
+
 * **justify="center"：水平居中，等效於 justify-content: center。**
 
 
