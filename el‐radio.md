@@ -82,3 +82,34 @@ const radio1 = ref("Value 1");
     }
 </style>
 ```
+
+***
+
+##  :deep 是 Vue3 新寫法
+
+* **:deep() 就是 Vue 3 里取代 /deep/（或 >>>）的新写法。**
+
+```
+/* Vue 2 的写法 */
+.parent /deep/ .child {
+  color: red;
+}
+
+.parent >>> .child {
+  color: red;
+}
+```
+```
+/* Vue 3 的写法 */
+.parent :deep(.child) {
+  color: red;
+}
+```
+
+* **Vue 2 的 /deep/ 和 >>> 只是 vue-loader 里的一种临时 hack，帮助 scoped 样式穿透子组件。**
+
+ **Vue 3 弃用了这种 hack，改成了标准化的 :deep()，让代码更清晰、维护更方便。**
+
+**现在你只需要用 :deep()，就能兼容 Vue 3 **
+
+* **所以，Vue 3 的 :deep() 不是 hack，而是一个官方认可的解决方案 **
