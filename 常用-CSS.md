@@ -1,5 +1,21 @@
 # 常用 CSS
 
+## 靠上
+
+display: flex; flex-direction: column; align-items: flex-start;
+
+**讓內容垂直排列，並靠左對齊。**
+
+
+```
+<div style="display: flex; flex-direction: column; align-items">
+  Top Sample
+</div>
+```
+使用 display: flex; flex-direction: column; align-items: flex-start;
+
+
+
 ## [Top Bar](https://github.com/daniel-qa/Vue/wiki/Top-Bar)
 
 ## [斷行-word-break](https://github.com/daniel-qa/Vue/wiki/%E6%96%B7%E8%A1%8C%E2%80%90word%E2%80%90break)
