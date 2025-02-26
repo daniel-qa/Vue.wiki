@@ -9,7 +9,7 @@ display: flex; flex-direction: column; align-items: flex-start;
 
 ```
 <div style="display: flex; flex-direction: column; align-items: flex-start">
-  Top Sample
+  Sample
 </div>
 ```
 使用 display: flex; flex-direction: column; align-items: flex-start;
