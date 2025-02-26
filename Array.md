@@ -1,5 +1,14 @@
 # Array
 
+## Array 賦值
+
+```
+noticeForm.data.img = FakeData.value.image ? [FakeData.value.image] : [];
+```
+以確保 noticeForm.data.img 一定是陣列，即使 FakeData.value.image 是 null 或 undefined，也能避免錯誤。
+
+
+
 ## some()
 
 ### 检查字符串数组中是否存在特定字符串
