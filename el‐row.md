@@ -17,14 +17,21 @@
 
 * **justify="center"：水平居中，等效於 justify-content: center。**
 
+| justify 的參數             | 作用                                      |
+|--------------|-----------------------------------------|
+| start        | 子元素左对齐（默认值）                   |
+| end          | 子元素右对齐                             |
+| center       | 子元素水平居中对齐                       |
 
 * **align="middle"：垂直居中，等效於 align-items: center。**
 
-| 值      | 作用                 |
+| align 的參數      | 作用                 |
 |---------|----------------------|
 | top     | 讓子元素頂部對齊     |
 | middle  | 讓子元素垂直置中對齊 |
 | bottom  | 讓子元素底部對齊     |
+
+
 
 
 **不需要手動設置 display: flex，因為 el-row 已經是基於 flex 的布局。**
