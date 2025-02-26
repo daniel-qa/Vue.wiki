@@ -1,5 +1,14 @@
 # Object
 
+* 基本格式
+```
+const data = {
+  sub: "a",
+  title: "MyTitle",
+  body: "Hello World",
+};
+```
+
 ## Mapping 的方法
 
 ```
