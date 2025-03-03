@@ -6,8 +6,11 @@
 其實 Vue 的 inject() 只會拷貝引用 (Reference)，不會做值的拷貝。
 
 ```
+
  inject + 值類型 = 淺拷貝
-👉 inject + 參考類型 = 共享引用
+
+ inject + 參考類型 = 共享引用
+
 ```
 
 
