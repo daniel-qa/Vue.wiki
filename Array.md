@@ -1,5 +1,13 @@
 # Array
 
+* 字串陣列(只有一個字串)
+```
+const FakeData = [
+  "https://example.com/fake-image1.png",
+];
+```
+
+
 ## Array 賦值
 
 ```
