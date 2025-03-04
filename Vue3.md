@@ -1,5 +1,35 @@
 # Vue3
 
+## 資料傳遞
+
+### provide 與 inject
+
+* 父組件：provide
+
+父組件透過 provide() 提供資料給子組件使用。
+
+```
+<script setup>
+import { ref, provide } from "vue";
+
+const message = ref("Hello Vue 3!");
+provide("message", message); // 提供資料
+</script>
+```
+
+* 子組件：inject
+
+子組件透過 inject() 來取用父組件提供的資料。
+
+```
+<script setup>
+import { inject } from "vue";
+
+const message = inject("message");
+
+console.log(message.value); // "Hello Vue 3!"
+```
+
 ## 生命週期鉤子 Lifecycle Hook
 
 | **階段**         | **鉤子名稱**          | **描述**                                             |
