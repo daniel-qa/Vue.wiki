@@ -4,6 +4,8 @@
 
 ## [Vue3 數據](https://github.com/daniel-qa/Vue/wiki/Vue3-%E6%95%B8%E6%93%9A)
 
+## [json字串序列化](https://github.com/daniel-qa/Vue/wiki/json%E5%AD%97%E4%B8%B2%E5%BA%8F%E5%88%97%E5%8C%96)
+
 ## [Map](https://github.com/daniel-qa/Vue/wiki/JS_Map)
 
 ## [Array](https://github.com/daniel-qa/Vue/wiki/Array) 
