@@ -1,5 +1,9 @@
 # json字串序列化
 
+**JSON.stringify() 將物件轉換為 JSON 字串，便於存儲或傳遞資料。**
+
+**JSON.parse() 將 JSON 字串轉回物件，以便操作和使用。**
+
 ## 1. JSON 序列化 (JSON.stringify)
 
 將 JavaScript 物件轉換為 JSON 字串。
