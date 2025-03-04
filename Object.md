@@ -1,5 +1,33 @@
 # Object
 
+
+* 範例: 不為空值，再加入資料
+
+```
+//data 空值判斷
+
+const { img, action } = noticeForm.data;
+let result = {};
+if (img?.[0] !== "") {
+    result.img = img;
+}
+
+// 按鍵判斷
+if (action?.[0]?.url !== "") {
+    result.action = action;
+}
+
+// 都為空字串，則設空字串
+if (img?.[0] === "" && action?.[0]?.url === "") {
+    requestData.value.data = "";
+} else {
+    requestData.value.data = JSON.stringify(result); // 序列化成 JSON 字串
+}
+```
+
+
+***
+
 * 基本格式
 ```
 const data = {
