@@ -37,3 +37,13 @@ reject()：表示異步操作失敗並返回錯誤。
 **成功狀態（Fulfilled）**：當 resolve() 被調用時，Promise 變為成功狀態。
 
 **失敗狀態（Rejected）**：當 reject() 被調用時，Promise 變為失敗狀態。
+
+
+## 3. .then() 的作用
+
+Promise 提供了 .then() 方法來處理異步操作的結果。then() 方法接受兩個參數：
+
+成功回調：Promise 成功時執行的函式。
+
+失敗回調：Promise 失敗時執行的函式。
+
