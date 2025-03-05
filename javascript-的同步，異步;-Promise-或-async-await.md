@@ -26,3 +26,14 @@ const promise = new Promise((resolve, reject) => {
   }
 });
 ```
+
+resolve()：表示異步操作成功並返回結果。
+reject()：表示異步操作失敗並返回錯誤。
+
+### 2. Promise 的狀態變化
+
+**初始化狀態（Pending）**：當 Promise 創建時，它是 "待定" 的，尚未解決。
+
+**成功狀態（Fulfilled）**：當 resolve() 被調用時，Promise 變為成功狀態。
+
+**失敗狀態（Rejected）**：當 reject() 被調用時，Promise 變為失敗狀態。
