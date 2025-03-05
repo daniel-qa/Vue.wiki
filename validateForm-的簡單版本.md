@@ -1,4 +1,4 @@
-# validateForm 的簡單直覺版本
+# validateForm 的簡單版本
 
 ```
 // 表單驗證函式 (if true next, false return)
