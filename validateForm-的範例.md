@@ -72,3 +72,13 @@ async function handleSubmit() {
 }
 </script>
 ```
+### 流程
+
+當用戶點擊「提交」按鈕時，handleSubmit 函式被觸發。
+
+handleSubmit 會等待 validateForm 完成驗證，根據結果顯示成功或錯誤的消息。
+
+### 最後效果：
+如果表單中有未填寫的欄位，會提示用戶填寫，並且表單不會提交。
+如果所有欄位都符合要求，則顯示「表單提交成功！」的提示。
+這是最簡單的範例，展示了如何將表單驗證與 Promise 及 async/await 結合，處理表單的提交邏輯。
