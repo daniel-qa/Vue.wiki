@@ -21,6 +21,32 @@ promise
   );
 ```
 
+* **連鎖 Promise：.then() 可以鏈式調用**
+
+.then() 方法會返回一個新的 Promise，因此可以進行鏈式調用。這樣你可以連續處理多個異步操作。
+
+```
+const promise = new Promise((resolve, reject) => {
+  resolve(10);  // 初始的值
+});
+
+promise
+  .then((result) => {
+    console.log(result); // 輸出 10
+    return result * 2;  // 返回新的值 20
+  })
+  .then((result) => {
+    console.log(result); // 輸出 20
+    return result + 5;  // 返回新的值 25
+  })
+  .then((result) => {
+    console.log(result); // 輸出 25
+  });
+```
+**第一個 .then() 處理結果，並返回 result * 2，第二個 .then() 接收並處理這個返回值。**
+
+
+
 
 ***
 
