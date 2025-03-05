@@ -2,6 +2,28 @@
 
 ## Promise 
 
+* **使用 then() 處理成功和錯誤**
+
+```
+const promise = new Promise((resolve, reject) => {
+  const success = true; // 假設這是成功的操作
+  if (success) {
+    resolve("操作成功");
+  } else {
+    reject("操作失敗");
+  }
+});
+
+promise
+  .then(
+    (result) => { console.log("成功：" + result); },  // 當 Promise 成功時，執行這裡的程式碼
+    (error) => { console.log("失敗：" + error); }    // 當 Promise 失敗時，執行這裡的程式碼
+  );
+```
+
+
+***
+
 **Promise 和 .then() 是 JavaScript 中用來處理異步操作的常見方式**。
 
 **Promise 是一個表示異步操作最終完成（或失敗）並返回結果的對象。.then() 是 Promise 的一個方法，用來處理成功結果或錯誤。**
