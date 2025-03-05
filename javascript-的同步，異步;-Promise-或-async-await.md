@@ -2,6 +2,36 @@
 
 ## Promise 
 
+* **簡單範例：使用 Promise 和 .then() 處理異步操作**
+
+這裡是一個完整的範例，展示如何使用 Promise 和 .then() 來處理一個異步操作：
+
+```
+function asyncOperation() {
+  return new Promise((resolve, reject) => {
+    let success = true;  // 假設操作成功
+    setTimeout(() => {
+      if (success) {
+        resolve("操作成功!");
+      } else {
+        reject("操作失敗!");
+      }
+    }, 2000);  // 模擬異步操作
+  });
+}
+
+asyncOperation()
+  .then((result) => {
+    console.log(result);  // 如果操作成功，會顯示 "操作成功!"
+  })
+  .catch((error) => {
+    console.log(error);   // 如果操作失敗，會顯示 "操作失敗!"
+  });
+```
+
+
+***
+
 * **使用 then() 處理成功和錯誤**
 
 ```
