@@ -6,7 +6,7 @@
 
 formEl.validate 是 Vue 3 + Element Plus 中用來觸發表單驗證的函式，並且會根據傳入的 rules 驗證規則進行檢查。它會檢查所有表單項目的值是否符合規定的驗證條件，並返回驗證結果。
 
-* **validateForm 的範例**
+* [**validateForm 的範例**](https://github.com/daniel-qa/Vue/wiki/validateForm-%E7%9A%84%E7%AF%84%E4%BE%8B)
 
 * [**validateForm 的簡單直覺版本**](https://github.com/daniel-qa/Vue/wiki/validateForm-%E7%9A%84%E7%B0%A1%E5%96%AE%E7%89%88%E6%9C%AC)
 
