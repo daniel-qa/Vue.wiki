@@ -2,6 +2,10 @@
 
 展示如何使用 validateForm 來進行表單驗證並處理驗證結果。
 
+**handleSubmit() 的結果成功，再接續要進行的操作(一般用函式外掛)**
+
+**ps. handleSubmit() 的內容，直接 COPY 使用**
+
 
 ```
 <template>
