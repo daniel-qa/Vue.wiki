@@ -10,8 +10,8 @@
 
 Promise 代表一個異步操作的最終完成（或失敗）及其結果。它會處於以下三個狀態之一：
 
-1 Pending（待定）：初始狀態，表示 Promise 尚未完成。
+1 **Pending（待定）**：初始狀態，表示 Promise 尚未完成。
 
-2 Resolved / Fulfilled（已解決）：表示操作成功完成，並有結果返回。
+2 **Resolved / Fulfilled（已解決）**：表示操作成功完成，並有結果返回。
 
-3 Rejected（已拒絕）：表示操作失敗，並有錯誤返回。
+3 **Rejected（已拒絕）**：表示操作失敗，並有錯誤返回。
