@@ -47,3 +47,13 @@ Promise 提供了 .then() 方法來處理異步操作的結果。then() 方法�
 
 失敗回調：Promise 失敗時執行的函式。
 
+```
+promise
+  .then((result) => {
+    console.log(result); // 成功時執行這裡的程式碼
+  })
+  .catch((error) => {
+    console.log(error); // 失敗時執行這裡的程式碼
+  });
+```
+
