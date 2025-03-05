@@ -43,11 +43,11 @@ promise
     console.log(result); // 輸出 25
   });
 ```
-**第一個 .then() 處理結果，並返回 result * 2，第二個 .then() 接收並處理這個返回值。**
+  第一個 .then() 處理結果，並返回 result * 2，第二個 .then() 接收並處理這個返回值。
 
 * **錯誤處理：.catch()**
 
-**Promise 也可以用 .catch() 來捕獲錯誤並處理。.catch() 用來捕捉鏈式 .then() 中的錯誤。**
+  Promise 也可以用 .catch() 來捕獲錯誤並處理。.catch() 用來捕捉鏈式 .then() 中的錯誤。
 
 ```
 const promise = new Promise((resolve, reject) => {
