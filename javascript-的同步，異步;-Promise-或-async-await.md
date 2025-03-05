@@ -36,6 +36,53 @@ asyncOperation()
 
 ***
 
+## Promise 順序
+
+```
+console.log("開始");
+
+new Promise((resolve, reject) => {
+  console.log("執行中...");
+  
+  // 模擬成功
+  resolve("成功結果");
+  
+  // 如果要模擬失敗就改成這行:
+  // reject("錯誤發生");
+})
+.then(result => {
+  console.log("成功:", result);
+})
+.catch(error => {
+  console.log("失敗:", error);
+});
+
+console.log("結束");
+```
+
+## 輸出順序：
+
+```
+開始            // (1) 最先執行
+執行中...       // (2) Promise 直接執行
+結束            // (3) 同步代碼繼續執行
+成功: 成功結果   // (4) .then() 等 Promise 完成後才執行
+```
+
+🎯 記住
+
+Promise 是 非同步，但它建立時會立刻執行內容。
+
+.then() 會等 resolve() 完成後執行。
+
+.catch() 只會在 reject() 時執行。
+
+如果沒有錯誤，.catch() 根本不會跑到。
+
+
+
+***
+
 * **使用 then() 處理成功和錯誤**
 
 ```
