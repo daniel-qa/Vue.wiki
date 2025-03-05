@@ -1,0 +1,1 @@
+# javascript 的同步，異步;romise 或 async/await
