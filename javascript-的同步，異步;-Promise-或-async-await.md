@@ -15,3 +15,14 @@ Promise 代表一個異步操作的最終完成（或失敗）及其結果。它
 2 **Resolved / Fulfilled（已解決）**：表示操作成功完成，並有結果返回。
 
 3 **Rejected（已拒絕）**：表示操作失敗，並有錯誤返回。
+
+```
+const promise = new Promise((resolve, reject) => {
+  const success = true; // 這是操作的結果，假設為成功
+  if (success) {
+    resolve('成功了！');  // 表示成功並返回結果
+  } else {
+    reject('失敗了！');  // 表示失敗並返回錯誤
+  }
+});
+```
