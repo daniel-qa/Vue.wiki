@@ -2,6 +2,13 @@
 
 [#](https://element-plus.org/en-US/component/form.html)
 
+## formEl.validate
+
+formEl.validate 是 Vue 3 + Element Plus 中用來觸發表單驗證的函式，並且會根據傳入的 rules 驗證規則進行檢查。它會檢查所有表單項目的值是否符合規定的驗證條件，並返回驗證結果。
+
+```
+
+```
 
 ## prop 屬性的作用
 
