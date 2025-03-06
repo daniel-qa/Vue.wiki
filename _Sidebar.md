@@ -29,3 +29,5 @@
 * [api調用](https://github.com/daniel-qa/Vue/wiki/api%E8%AA%BF%E7%94%A8)
 
 * [AI 應用](https://github.com/daniel-qa/Vue/wiki/AI-%E6%87%89%E7%94%A8)
+
+* [除錯](https://github.com/daniel-qa/Vue/wiki/%E9%99%A4%E9%8C%AF)
