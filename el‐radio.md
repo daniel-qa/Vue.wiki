@@ -49,33 +49,33 @@ const radio1 = ref("Value 1");
 <template>
     <div style="text-align:left;padding-left:20px;">
         <el-radio-group v-model="radio1" size="large">
-            <el-radio-button label="模版一" value="New York" />
-            <el-radio-button label="模版二" value="Washington" />
+            <el-radio-button label="template1">
+                模版一
+            </el-radio-button>
+            <el-radio-button label="template2">
+                模版二
+            </el-radio-button>
         </el-radio-group>
     </div>
-
-    <div v-if="radio1=='模版一'">
+    {{radio1}}
+    <div v-if="radio1 === 'template1'">
         模版一
     </div>
 
-    <div v-if="radio1=='模版二'">
+    <div v-if="radio1 === 'template2'">
         模版二
     </div>
-   
 </template>
 
 <script setup>
-
     import { ref } from 'vue'
 
-    const radio1 = ref('模版一')
-    
+    const radio1 = ref('template1')
 </script>
 
 <style scoped>
-
-    /* 自定義 el-radio-button 大小*/
-    /deep/ .el-radio-button--large .el-radio-button__inner {
+    /* 自定義 el-radio-button 大小 */
+    ::v-deep(.el-radio-button--large .el-radio-button__inner) {
         padding: 10px 20px;
         font-size: 14px;
         width: 200px;
