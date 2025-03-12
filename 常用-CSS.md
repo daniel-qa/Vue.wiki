@@ -365,6 +365,13 @@ margin: 0 auto;
 <div style="width: 50vh; margin: 0 auto;">
 ```
 
+| 屬性                     | 作用                                | 適用對象                          | 影響方向               |
+|-------------------------|--------------------------------|--------------------------------|------------------|
+| `justify-content: center;` | 讓子元素在容器內**主軸方向**置中   | 只有 `display: flex;` 的父元素 | **主軸（水平方向或垂直方向）** |
+| `text-align: center;`    | 讓文字或行內元素在區塊內**水平置中** | 任何 `block` 元素（如 `<div>`） | **水平方向**           |
+
+
+
 ***
 
 **flexbox — 使用 display: flex 和 justify-content: center**
