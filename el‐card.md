@@ -4,6 +4,8 @@
 
 **el-card 是 Element Plus 框架中的一個基礎組件，它提供了一個簡潔美觀的容器，可以用來包裹內容，並支持多種樣式和功能。**
 
+## 調整 el-
+
 ## Body Style
 
 ```
@@ -90,7 +92,7 @@
 
 * el-card 的 header 區域有一個默認的 CSS 類名 **.el-card__header**，可以通過自定義樣式進行覆蓋：
 ```
-    .header-container {
+    .el-card__header {
         height: 162px; /* 固定 header 的高度 */        
     }
 ```
