@@ -370,6 +370,9 @@ margin: 0 auto;
 | `justify-content: center;` | 讓子元素在容器內**主軸方向**置中   | 只有 `display: flex;` 的父元素 | **主軸（水平方向或垂直方向）** |
 | `text-align: center;`    | 讓文字或行內元素在區塊內**水平置中** | 任何 `block` 元素（如 `<div>`） | **水平方向**           |
 
+* flex-direction: column; /* 讓內容垂直排列 */
+
+* flex-direction: row;  /* 讓內容水平排列 */
 
 
 ***
