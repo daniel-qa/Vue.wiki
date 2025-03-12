@@ -16,6 +16,19 @@
 
 **如果你在 Vue 3 中使用 scoped 樣式，並且希望穿透樣式以覆蓋子組件的內部樣式，應該使用 ::v-deep。這樣寫才會生效**
 
+* 細部調整
+
+```
+.el-card ::v-deep .el-card__header {
+  height: 100vh;
+  display: flex;
+  flex-direction: column; /* 讓內容垂直排列 */
+  align-items: center;  /* 讓內容在交叉軸（垂直方向）置中 */
+  justify-content: center; /* 讓內容在主軸（水平方向）置中 */
+  text-align: center; /* 讓內部文字水平置中 */
+}
+```
+
 
 ## Body Style
 
