@@ -17,6 +17,12 @@
 50vh = 500px
 ```
 
+**p.s 查看瀏覽器視窗大小** 
+
+```
+console.log(window.innerWidth, window.innerHeight);
+```
+
 * 特點：
 
 當視窗大小變化時（例如縮小或放大瀏覽器），vh 的值會自動調整。
