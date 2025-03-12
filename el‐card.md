@@ -6,6 +6,8 @@
 
 ## 調整 Header
 
+使用 **el-card__header**，並加上 **::v-deep** 進行穿透子組件樣式渲染。
+
 ```
 .el-card ::v-deep .el-card__header {
   height: 162px; /* 固定 header 的高度 */
