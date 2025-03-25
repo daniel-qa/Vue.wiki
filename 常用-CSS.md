@@ -374,8 +374,15 @@ margin: 0 auto;
 
 * flex-direction: row;  /* 讓內容水平排列 */
 
-
 ***
+
+## 文字靠右
+
+```
+<div style="display: flex; justify-content: flex-end;">
+    123
+</div>
+```
 
 **flexbox — 使用 display: flex 和 justify-content: center**
 
