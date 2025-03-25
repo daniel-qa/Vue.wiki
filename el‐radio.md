@@ -2,6 +2,28 @@
 
 [#](https://element-plus.org/en-US/component/radio.html)
 
+
+```
+<template>
+  <el-radio-group v-model="radioValue" style="padding: 20px;">
+    <el-radio label="批量">批量</el-radio>
+    <el-radio label="挑選">挑選</el-radio>
+  </el-radio-group>
+
+  <p>选中的值: {{ radioValue }}</p>
+</template>
+
+<script setup>
+import { ref } from 'vue';
+
+const radioValue = ref('批量');
+</script>
+
+<style>
+/* 你可以根据需要调整样式 */
+</style>
+```
+
 推荐写法（兼容 Vue 3 和未来版本）
 为了确保代码的可维护性并避免未来的版本问题，**建议统一使用 value 属性：**
 
