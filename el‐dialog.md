@@ -46,6 +46,8 @@
 </script>
 ```
 
+## el-dialog 彈出位置
+
 * **el-dialog 默认是居中弹出的，但可以通过不同方式调整它的弹出位置**
 
 1️⃣ 调整 top 让对话框更靠上
@@ -57,6 +59,8 @@
   <p>这里是弹窗内容</p>
 </el-dialog>
 ```
+
+## 關閉 Button
 
 * **什么时候需要 @closed="clearform"**
 
