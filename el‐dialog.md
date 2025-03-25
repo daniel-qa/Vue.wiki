@@ -46,7 +46,18 @@
 </script>
 ```
 
+* **el-dialog 默认是居中弹出的，但可以通过不同方式调整它的弹出位置**
 
-* 什么时候需要 @closed="clearform"：
+1️⃣ 调整 top 让对话框更靠上
+
+默认情况下，el-dialog 是垂直居中的。如果你希望它靠上，可以使用 top 属性：
+
+```
+<el-dialog v-model="dialogVisible" title="弹窗" top="10vh">
+  <p>这里是弹窗内容</p>
+</el-dialog>
+```
+
+* **什么时候需要 @closed="clearform"**
 
 需要清理表单数据：如果你希望每次关闭弹出框时清空表单数据或重置状态，应该加上这个监听器。
