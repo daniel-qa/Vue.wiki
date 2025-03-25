@@ -2,7 +2,17 @@
 
 [#](https://element-plus.org/en-US/component/radio.html)
 
+* **ex**
+```
+<div style="display: flex; flex-direction: column; align-items: flex-start;background-color:white;padding-top:20px;">
+    <el-radio-group v-model="radioValue" style="padding-left: 20px;">
+        <el-radio label="批量">批量</el-radio>
+        <el-radio label="挑選">挑選</el-radio>
+    </el-radio-group>
+</div>
 
+```
+* **ex 2**
 ```
 <template>
   <el-radio-group v-model="radioValue" style="padding: 20px;">
