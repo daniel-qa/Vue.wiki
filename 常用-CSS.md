@@ -1,5 +1,14 @@
 # 常用 CSS
 
+## 按鍵靠右
+
+```
+  <!-- 發送履歷-->
+  <div style="position: relative; font-size: 10px; line-height: 1.2;">
+      <el-button  type="primary" @click="mytest" style="position: absolute; right: 20px; top: -45px;">發送履歷</el-button>
+  </div>
+```
+
 ## 靠上
 
 display: flex; flex-direction: column; align-items: flex-start;
