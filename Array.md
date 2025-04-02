@@ -1,5 +1,17 @@
 # Array
 
+*  ForEach 每筆紀錄
+
+```
+// 使用 forEach 遍历每条记录并打印
+  storedNoticeHistory.forEach((record, index) => {
+    console.log(`记录编号: ${index + 1}`);
+    console.log(`内容: ${record.content}`);
+    console.log(`时间: ${record.timestamp}`);
+  });
+```
+
+
 * 字串陣列(只有一個字串)
 ```
 const FakeData = [
