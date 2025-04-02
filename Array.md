@@ -1,5 +1,19 @@
 # Array
 
+* 複製陣列
+
+```
+const person = { name: 'Alice', age: 30 };
+const copy = { ...person };
+
+console.log(copy);  // { name: 'Alice', age: 30 }
+```
+
+开运算符（...）是 JavaScript 的语法，属于 ES6（ECMAScript 2015）标准的一部分。它用于展开（或复制）对象或数组的元素或属性。
+
+
+
+
 *  ForEach 每筆紀錄
 
 ```
