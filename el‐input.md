@@ -14,3 +14,35 @@ import { ref } from 'vue'
 const input = ref('')
 </script>
 ```
+
+##  字串 Map
+
+轉換對應的中文字串
+
+```
+<script setup>
+import { reactive } from 'vue'
+
+const typeMap = {
+  mail: '郵件',
+  notify: '端外',
+  sms: '簡訊'
+}
+
+const form = reactive({
+  msgType: 'notify'  // 或從後端拿到的值
+})
+</script>
+
+<template>
+  <el-form-item label="發送類型">
+    <el-input
+      :model-value="typeMap[form.msgType] || form.msgType"
+      disabled
+      style="width: 50%;"
+    />
+  </el-form-item>
+</template>
+
+```
+
