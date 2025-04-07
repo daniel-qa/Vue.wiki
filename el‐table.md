@@ -2,7 +2,35 @@
 
 [#](https://element.eleme.io/#/zh-CN/component/table#table-column-attributes)
 
+### 顯示西元年月日時間
 
+解法：使用 formatter 來格式化時間
+
+你可以在 <el-table-column> 裡加上 :formatter：
+
+```
+<el-table-column
+  label="發送時間"
+  prop="deliveryTime"
+  :formatter="formatDeliveryTime"
+/>
+```
+然後在 <script setup> 裡加上這段：
+
+```
+function formatDeliveryTime(row) {
+  if (!row.deliveryTime) return '-'
+
+  const date = new Date(row.deliveryTime * 1000) // Linux timestamp 是秒，要轉成毫秒
+  const yyyy = date.getFullYear()
+  const mm = String(date.getMonth() + 1).padStart(2, '0')
+  const dd = String(date.getDate()).padStart(2, '0')
+  const hh = String(date.getHours()).padStart(2, '0')
+  const mi = String(date.getMinutes()).padStart(2, '0')
+
+  return `${yyyy}/${mm}/${dd} ${hh}:${mi}`
+}
+```
 ## 範例1: 最單純簡單的表格
 
 ```
