@@ -1,5 +1,7 @@
 # 元件加Tag
 
+![](https://github.com/daniel-qa/Vue/blob/main/PIC/%E5%85%83%E4%BB%B6%E5%8A%A0%20Tag.png?raw=true)
+
 ```
 <template>
     <el-form>
