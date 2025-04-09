@@ -2,6 +2,21 @@
 
 [#](https://element.eleme.io/#/zh-CN/component/table#table-column-attributes)
 
+
+### 欄位自定
+
+可篩選每筆資料中，比較複雜的資料
+
+```
+<el-table-column label="搜尋內容">
+  <template #default="{ row }">
+    <span>
+      {{ row.searchContent.map(s => s.name).join('、') }}
+    </span>
+  </template>
+</el-table-column>
+```
+
 ### 顯示西元年月日時間
 
 解法：使用 formatter 來格式化時間
