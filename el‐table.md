@@ -3,7 +3,7 @@
 [#](https://element.eleme.io/#/zh-CN/component/table#table-column-attributes)
 
 
-### 欄位自定
+### 欄位自定內容資料
 
 可篩選每筆資料中，比較複雜的資料
 
