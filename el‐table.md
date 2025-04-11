@@ -3,6 +3,41 @@
 [#](https://element.eleme.io/#/zh-CN/component/table#table-column-attributes)
 
 
+### 欄位多行截切
+
+* CSS 多行裁切
+
+```
+ <el-table-column label="內容" :width="300">
+     <template #default="{ row }">
+         <div class="limited-height"
+              v-html="row.content"></div>
+     </template>
+ </el-table-column>
+ ```
+ 
+ ``` 
+  .limited-height {
+     max-height: 3.2em; /* 控制最多顯示 2 行左右 */
+     overflow: hidden;
+     position: relative;
+     line-height: 1.6;
+     display: -webkit-box;
+     -webkit-line-clamp: 2; /* 顯示幾行就寫幾 */
+     -webkit-box-orient: vertical;
+     word-break: break-word;
+ }
+ ```
+ 
+ 
+這段 CSS 是專門為「多行裁切」設計的，它會：
+
+保留 <br> 效果（因為 v-html 生效）
+
+自動裁切多餘的內容
+
+自帶「...」結尾（由於裁切後不可見）
+
 ### 欄位自定內容資料
 
 可篩選每筆資料中，比較複雜的資料
