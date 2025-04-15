@@ -15,3 +15,18 @@
 	</div>
 </el-form-item>
 ```
+
+
+```
+    const form = ref({
+        msgType: '', // 發送類型
+        selType: '', // 挑選方式
+        theme: '', // 主題
+        content:'',
+        subject: '',
+        content: '',
+        searchContent: [],
+        sendTime: '',
+        deliveryTime: ''
+    });
+```
