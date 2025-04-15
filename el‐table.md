@@ -2,6 +2,34 @@
 
 [#](https://element.eleme.io/#/zh-CN/component/table#table-column-attributes)
 
+### 欄位對應名稱轉換
+
+
+* 轉換表
+```
+// 發送類型對應的中文名稱
+const msgTypeMap = {
+    notify: '端外',
+    sms: '簡訊',
+    mail: 'mail',       
+}
+```
+
+```
+
+* 部分套用代碼
+...
+return {
+	subject: item.subject,
+	theme: item.theme,
+	content: item.content,
+	selType: selTypeMap[item.selType],
+	msgType: msgTypeMap[item.msgType],
+	sendTime: new Date(item.sendTime).toLocaleString(), // for display
+	sendTimestamp: new Date(item.sendTime).getTime(),    // for sorting
+	searchContent, 
+};
+```
 
 ### 欄位多行截切
 
