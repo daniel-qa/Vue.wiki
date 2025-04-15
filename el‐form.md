@@ -2,6 +2,8 @@
 
 [#](https://element-plus.org/en-US/component/form.html)
 
+## [el-form-item 填入自定內容](https://github.com/daniel-qa/Vue/wiki/el%E2%80%90form%E2%80%90item-%E5%A1%AB%E5%85%A5%E8%87%AA%E5%AE%9A%E5%85%A7%E5%AE%B9)
+
 ## formEl.validate
 
 formEl.validate 是 Vue 3 + Element Plus 中用來觸發表單驗證的函式，並且會根據傳入的 rules 驗證規則進行檢查。它會檢查所有表單項目的值是否符合規定的驗證條件，並返回驗證結果。
