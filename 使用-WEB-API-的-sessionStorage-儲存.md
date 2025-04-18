@@ -6,6 +6,15 @@ sessionStorage 或 localStorage 之前，你需要將它**轉換為字串**，�
 
 你可以使用 **JSON.stringify()** 將這個物件轉換成字串儲存，再使用 **JSON.parse()** 讀取並轉換回物件。這樣不會丟失結構。
 
+
+```
+// 將 noticeForm 轉換為 JSON 字串並儲存在 sessionStorage 中
+sessionStorage.setItem('noticeForm', JSON.stringify(noticeForm))
+
+// 讀取資料並轉回物件
+const storedNoticeForm = JSON.parse(sessionStorage.getItem('noticeForm'))
+```
+
 ***
 
 ## 基本範例
