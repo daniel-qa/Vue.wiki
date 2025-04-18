@@ -16,6 +16,29 @@ sessionStorage.setItem('noticeForm', JSON.stringify(noticeForm))
 const storedNoticeForm = JSON.parse(sessionStorage.getItem('noticeForm'))
 ```
 
+
+* **使用 Object.assign() 更新 reactive**
+
+ Object.assign() 是「更新物件內容」；
+
+🔁 直接給值（像 noticeForm = xxx）是「整個物件換掉」！
+
+🧪 假設情境：
+
+```
+const noticeForm = reactive({
+  title: 'Hello',
+  body: 'World'
+});
+```
+
+✅ 使用 Object.assign() 的效果：
+
+```
+const saved = { title: 'Hi', body: 'Everyone' };
+Object.assign(noticeForm, saved);
+```
+
 ***
 
 ## 基本範例
