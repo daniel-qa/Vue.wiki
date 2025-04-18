@@ -1,6 +1,6 @@
 # 使用 WEB API 的 sessionStorage 儲存
 
-* sessionStorage 範例
+## sessionStorage 範例
 
 
 如果儲存的資料是一個**包含複雜結構的 reactive 物件**，在存到**sessionStorage 或 localStorage 之前**，你需要將它**轉換為字串**，因為這**兩個 API 只能存儲字串資料**。
