@@ -7,3 +7,5 @@ https://bolt.new/
 ## 網站部署
 
  Netlify 
+
+https://app.netlify.com/teams/daniel-qa/sites
