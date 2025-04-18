@@ -1,7 +1,48 @@
 # 使用 WEB API 的 sessionStorage 儲存
 
-```
+* sessionStorage 範例
 
+```
+<template>
+  <div>
+    <el-input
+      v-model="userName"
+      placeholder="輸入你的名字"
+    />
+    <el-button @click="saveName">儲存</el-button>
+    <el-button @click="showName">顯示</el-button>
+    <el-button @click="clearName">清除</el-button>
+
+    <p>{{ message }}</p>
+  </div>
+</template>
+
+<script setup>
+import { ref } from 'vue'
+
+const userName = ref('') // 用來綁定輸入框的名稱
+const message = ref('')  // 顯示結果的訊息
+
+// 儲存名稱到 sessionStorage
+function saveName() {
+  sessionStorage.setItem('userName', userName.value)
+  message.value = '✅ 名字已儲存！'
+}
+
+// 顯示名稱
+function showName() {
+  const savedName = sessionStorage.getItem('userName')
+  message.value = savedName
+    ? `👋 你好，${savedName}`
+    : '⚠️ 沒有儲存的名字'
+}
+
+// 清除名稱
+function clearName() {
+  sessionStorage.removeItem('userName')
+  message.value = '🧹 名字已清除'
+}
+</script>
 ```
 
 
