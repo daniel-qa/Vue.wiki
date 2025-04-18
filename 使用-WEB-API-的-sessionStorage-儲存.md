@@ -68,6 +68,8 @@ function clearName() {
 </script>
 ```
 
+* [**reactive的賦值方式(Object.assign)**](https://github.com/daniel-qa/Vue/wiki/reactive%E7%9A%84%E8%B3%A6%E5%80%BC%E6%96%B9%E5%BC%8F)
+
 
 ## 生命週期
 
