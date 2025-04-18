@@ -35,3 +35,5 @@
 * [AI 應用](https://github.com/daniel-qa/Vue/wiki/AI-%E6%87%89%E7%94%A8)
 
 * [除錯](https://github.com/daniel-qa/Vue/wiki/%E9%99%A4%E9%8C%AF)
+
+* [快速 AI 網站開發部署](https://github.com/daniel-qa/Vue/wiki/%E5%BF%AB%E9%80%9F-AI-%E7%B6%B2%E7%AB%99%E9%96%8B%E7%99%BC%E9%83%A8%E7%BD%B2)
