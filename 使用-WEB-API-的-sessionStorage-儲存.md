@@ -3,6 +3,11 @@
 * sessionStorage 範例
 
 ```
+.setItem
+.getItem
+.removeItem
+```
+```
 <template>
   <div>
     <el-input
