@@ -1,0 +1,1 @@
+# 使用 WEB API 的 sessionStorage 儲存
