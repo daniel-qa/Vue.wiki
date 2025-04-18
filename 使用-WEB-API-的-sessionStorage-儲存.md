@@ -2,6 +2,14 @@
 
 * sessionStorage 範例
 
+sessionStorage 或 localStorage 之前，你需要將它**轉換為字串**，因為這**兩個 API 只能存儲字串資料**。
+
+你可以使用 **JSON.stringify()** 將這個物件轉換成字串儲存，再使用 **JSON.parse()** 讀取並轉換回物件。這樣不會丟失結構。
+
+***
+
+## 基本範例
+
 ```
 .setItem
 .getItem
