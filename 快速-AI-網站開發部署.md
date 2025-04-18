@@ -4,6 +4,11 @@
 
 https://bolt.new/
 
+* prompt
+```
+Create a new Vue 3 app
+```
+
 ## 網站部署
 
  Netlify 
