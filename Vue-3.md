@@ -7,8 +7,7 @@
 ```
 ```
 {{ `(${subItem.countryName})` }}
-{{ `(${subItem.cityName})` }}
-                        
+{{ `(${subItem.cityName})` }}                       
 ```
 
 ## v-for 
