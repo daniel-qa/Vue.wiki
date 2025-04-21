@@ -10,6 +10,8 @@
 {{ `(${subItem.cityName})` }}                       
 ```
 
+> ${my_var}, 外面由字串符號` `包起來 
+
 ## v-for 
 
 [#](https://www.w3schools.com/vue/vue_v-for.php)
