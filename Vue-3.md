@@ -1,5 +1,16 @@
 # Vue 3
 
+## 前端變數，加上符號()
+
+```
+(臺灣) (臺北市) 
+```
+```
+{{ `(${subItem.countryName})` }}
+{{ `(${subItem.cityName})` }}
+                        
+```
+
 ## v-for 
 
 [#](https://www.w3schools.com/vue/vue_v-for.php)
