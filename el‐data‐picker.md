@@ -1,5 +1,45 @@
 # el-data-picker
 
+* 時間選到分
+```
+<template>
+    <div>
+        <el-date-picker v-model="selectedDate"
+                        type="datetime"
+                        placeholder="選擇日期與時間"
+                        format="YYYY-MM-DD HH:mm"
+                        value-format="YYYY-MM-DD HH:mm"
+                        :editable="false"
+                        @change="updateMessage" />
+        <p>您選擇的時間是：{{ selectedDate }}</p>
+        <p>儲存的消息是：{{ newMsgSend }}</p>
+    </div>
+</template>
+
+<script setup>
+    import { ref } from 'vue'
+
+    // 定義變數
+    const selectedDate = ref(null)     // 綁定選擇的時間
+    const newMsgSend = ref('')         // 儲存格式化時間字串（可改成 timestamp）
+
+    // 更新消息的方法
+    const updateMessage = (date) => {
+        newMsgSend.value = date // 傳入的是格式化後的時間字串
+    }
+</script>
+```
+
+| 名稱              | 說明                                                         |
+|-------------------|--------------------------------------------------------------|
+| `type="datetime"` | 啟用日期與時間選擇（精確到分鐘）                             |
+| `format`          | UI 顯示格式（使用者在輸入框中看到的時間格式）               |
+| `value-format`    | 綁定資料的格式（例如 `'x'` 表示 timestamp，毫秒級）          |
+| `:editable="false"` | 禁止手動輸入，只能用點選方式選時間，避免格式輸入錯誤         |
+
+
+***
+
 日期选择器需要一个日期值（null 或日期字符串/对象），而 0 是一个数字，与日期类型不匹配。
 
 所以将 new_msg_send 初始化为 ref(0)，要直接绑定到 el-date-picker ，需要做轉換為時間截記
