@@ -1,7 +1,7 @@
 # js 時間
 
 ```
- //debugger;
+
  // 設定發送時間  (檢查是否是未來的時間)        
  if (noticeForm.send !== 0) { // 如果不是立即發送
      const now = dayjs(); // 取得當前時間
