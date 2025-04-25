@@ -1,5 +1,7 @@
 # el-data-picker
 
+[#](https://element-plus.org/en-US/component/dialog)
+
 * 時間選到分
 ```
 <template>
