@@ -1,5 +1,7 @@
 # el-dialog
 
+[#](https://element-plus.org/en-US/component/dialog)
+
 * 在視窗中間彈跳一個對話框
 
 ```
