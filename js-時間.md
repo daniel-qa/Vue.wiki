@@ -6,6 +6,8 @@ dayjs 是一個輕量級的 JavaScript 日期時間處理庫，它在語法上�
 
 * EX1:
 ```
+import dayjs from 'dayjs'
+
 const now = dayjs(); // 取得當前時間
 const sendTime = dayjs(noticeForm.send); // 將發送時間轉為 dayjs 格式
 
