@@ -1,5 +1,7 @@
 # myLinkedSelect
 
+多層聯級選單
+
 ## 子組件
 
 * [myLinkedSelect.vue](https://github.com/daniel-qa/Vue/blob/main/CustomComponent/myLinkedSelect/myLinkedSelect.vue)
