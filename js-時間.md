@@ -1,8 +1,20 @@
 # js 時間
 
-* **ayjs**
+## **ayjs**
 
- ayjs 是一個輕量級的 JavaScript 日期時間處理庫，它在語法上與 Moment.js 非常相似，但體積更小。
+ayjs 是一個輕量級的 JavaScript 日期時間處理庫，它在語法上與 Moment.js 非常相似，但體積更小。
+
+* EX1:
+```
+const now = dayjs(); // 取得當前時間
+const sendTime = dayjs(noticeForm.send); // 將發送時間轉為 dayjs 格式
+
+if (sendTime.isBefore(now)) {
+    ElMessage.error('預約發送時間必須是未來的時間！');
+    return; // 停止執行，避免發送
+}
+```
+* Ex2:
 
 ```
  // 設定發送時間  (檢查是否是未來的時間)        
@@ -21,7 +33,7 @@
 ```
 
 
-## 解析
+### 解析
 
 之所以能夠使用 **.isBefore()** 這個方法來比較 sendTime 是否早於 now，正是因為 sendTime 和 now 都被轉換成了 dayjs 物件。
 
@@ -29,7 +41,7 @@ JavaScript 原生的 Date 物件雖然可以用比較運算符（<、>、<=、>=
 
 dayjs 庫提供了豐富的 API 來方便進行日期和時間的操作與比較。isBefore() 就是其中一個非常有用的方法，它使得時間的比較邏輯更加清晰易懂。
 
-## **總結來說：**
+### **總結來說：**
 
 **dayjs() 函式會創建一個 dayjs 物件，代表當前的日期和時間（會受到你之前設定的時區影響）。**
 
