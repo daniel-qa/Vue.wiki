@@ -1,8 +1,8 @@
 # js 時間
 
-## **ayjs**
+## **dayjs**
 
-ayjs 是一個輕量級的 JavaScript 日期時間處理庫，它在語法上與 Moment.js 非常相似，但體積更小。
+dayjs 是一個輕量級的 JavaScript 日期時間處理庫，它在語法上與 Moment.js 非常相似，但體積更小。
 
 * EX1:
 ```
