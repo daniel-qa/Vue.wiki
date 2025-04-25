@@ -35,7 +35,7 @@ if (sendTime.isBefore(now)) {
 
 ### 解析
 
-之所以能夠使用 **.isBefore()** 這個方法來比較 sendTime 是否早於 now，正是因為 sendTime 和 now 都被轉換成了 dayjs 物件。
+之所以能夠使用 **.isBefore()** 這個方法來比較 sendTime 是否早於 now，**正是因為 sendTime 和 now 都被轉換成了 dayjs 物件。**
 
 JavaScript 原生的 Date 物件雖然可以用比較運算符（<、>、<=、>=）進行比較，但它本身並沒有像 dayjs 那樣提供 .isBefore(), .isAfter(), .isSame() 等更語義化的時間比較方法。
 
