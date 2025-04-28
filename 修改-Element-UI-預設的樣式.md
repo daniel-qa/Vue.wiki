@@ -1,9 +1,10 @@
 # 修改 Element UI 樣式
 
-* **::v-deep**
+## **::v-deep**
  
- 可以"穿透" Element UI 組件的元件隔離層，直接修改裡面子組件的樣式。
+ * 可以"穿透" Element UI 組件的元件隔離層，直接修改裡面子組件的樣式。
  
+ * 指定特定的 class，可以避免全部 Element UI 的樣式修改
 
 * 方法1 : 在el-dialog外嵌套一层div
 
