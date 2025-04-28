@@ -2,6 +2,11 @@
 
 * **可以把這個流程想像成多層蛋糕，最外層往裡面一層一層調，最後鎖定內容區**
 
+```
+// 設定 Dialog，要計算的公式
+bodyHeight = dialogHeight – headerHeight – footerHeight
+```
+
 * **< el-dialog > 會渲染出一個 .el-dialog 容器，裡面有 .el-dialog__header、.el-dialog__body、.el-dialog__footer 三個部分。**
 
 我們想改變「**內容區高度**」就要下在 **.el-dialog__body** 上，所以在 scoped 樣式裡寫：
