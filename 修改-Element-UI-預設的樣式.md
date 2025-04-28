@@ -6,6 +6,8 @@
  
  * **指定特定的 class，可以避免全部 Element UI 的樣式修改。**
 
+* [常見的 el-dialog 客製化技巧](https://github.com/daniel-qa/Vue/wiki/%E5%B8%B8%E8%A6%8B%E7%9A%84-el%E2%80%90dialog-%E5%AE%A2%E8%A3%BD%E5%8C%96%E6%8A%80%E5%B7%A7)
+
 * 方法1 : 在el-dialog外嵌套一层div
 
 ```
