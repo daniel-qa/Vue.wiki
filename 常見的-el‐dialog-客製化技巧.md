@@ -1,7 +1,7 @@
 # 常見的 el-dialog 客製化技巧
 
 
-* 調整 el-dialog 的高度
+## 調整 el-dialog 的高度
 
 p.s 要用全域的設定，官網文件有寫
 
