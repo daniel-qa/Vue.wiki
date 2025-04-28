@@ -1,1 +1,30 @@
 # 常見的 el-dialog 客製化技巧
+
+
+* 1 . 使用 custom-class 或 class 進行樣式覆蓋
+在 Element Plus 中，為了避免全局樣式污染，建議為特定的 Dialog 添加自定義類名，然後針對該類名進行樣式調整。例如：
+
+
+```
+<el-dialog
+  v-model="dialogVisible"
+  class="custom-dialog"
+  append-to-body
+>
+  <!-- Dialog 內容 -->
+</el-dialog>
+```
+
+```
+.custom-dialog .el-dialog__header {
+  padding: 0;
+  background-color: #f5f5f5;
+}
+.custom-dialog .el-dialog__body {
+  padding: 20px;
+}
+.custom-dialog .el-dialog__footer {
+  padding: 10px 20px;
+}
+```
+這樣的做法可以確保樣式只作用於特定的 Dialog，避免影響其他組件。
