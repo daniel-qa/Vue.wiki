@@ -14,6 +14,14 @@
 +------------------------+
 ```
 
+.el-dialog 是整個 Dialog 的容器
+
+.el-dialog__header 是標題區
+
+.el-dialog__body 是內文區（你剛說的中間）
+
+.el-dialog__footer 是底部按鈕區
+
 
 ***
 
