@@ -1,4 +1,4 @@
-# 修改 Element UI 預設的樣式
+# 修改 Element UI 樣式
 
 * **按 F12 查看原始碼**
 
