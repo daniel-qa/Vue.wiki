@@ -4,11 +4,30 @@
  
  可以"穿透" Element UI 組件的元件隔離層，直接修改裡面子組件的樣式。
  
+
+* 方法1 : 在el-dialog外嵌套一层div
+
 ```
-::v-deep .el-dialog
+<div class="my-dialog">
+    <el-dialog v-model="dialogVisibles"  v-if="dialogVisibles">
+    </el-dialog>
+</div>
+
+<style scoped lang=less>
+:deep(.my-dialog){
+  background-color: transparent;
+}
+```
 
 
 ```
+// 使用深度是选择器也生效了
+:deep(.el-dialog){
+  background-color: transparent;
+}
+<style >
+```
+
 
 ***
 
