@@ -7,6 +7,22 @@
 bodyHeight = dialogHeight – headerHeight – footerHeight
 ```
 
+* 實際的 CSS 設定
+
+```
+.multi-dialog::v-deep(.el-dialog__body) {
+  height: calc(
+    var(--dialog-height, 600px)
+    - var(--header-height, 50px)
+    - var(--footer-height, 46px)
+  );
+  overflow: visible; /* 或 auto/hidden，看需求 */
+}
+```
+
+
+***
+
 * **< el-dialog > 會渲染出一個 .el-dialog 容器，裡面有 .el-dialog__header、.el-dialog__body、.el-dialog__footer 三個部分。**
 
 我們想改變「**內容區高度**」就要下在 **.el-dialog__body** 上，所以在 scoped 樣式裡寫：
