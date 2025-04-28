@@ -71,7 +71,29 @@ Teleport 是 Vue 3 提供的一种内建机制，让 DOM 节点脱离原位、�
 ```
 但同時，也會造成父組的樣式渲染問題，和可能不會在銀幕正中央的位置(因為有更上層的父組件樣式可能影響)
 
+### 範例2 
 
+css 設定參考
+
+```
+<style>
+    /* 全域生效，非 scoped */
+    .dialogModifyTimeStyle {
+        border-radius: 12px;
+        background-color: #f9f9f9;
+        /* 固定高度 */
+        height: 300px;
+    }
+        /* 限制內容區高度並滾動 */
+        .dialogModifyTimeStyle .el-dialog__body {
+            height: 100px;
+        }
+        /* 限制內容區高度並滾動 */
+        .dialogModifyTimeStyle .el-dialog__header {
+            height: 40px;
+        }
+</style>
+```
 
 
 
