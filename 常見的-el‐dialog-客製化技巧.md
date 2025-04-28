@@ -1,5 +1,29 @@
 # 常見的 el-dialog 客製化技巧
 
+* **<el-dialog > 會渲染出一個 .el-dialog 容器，裡面有 .el-dialog__header、.el-dialog__body、.el-dialog__footer 三個部分。**
+
+我們想改變「**內容區高度**」就要下在 **.el-dialog__body** 上，所以在 scoped 樣式裡寫：
+
+```
+.my-dialog::v-deep(.el-dialog__body) {
+  height: calc(600px - 96px);
+  overflow: visible;
+}
+```
+* **.dialog-content 是放在 template 裡 .el-dialog__body 裡面的子容器**，你可以用它來做 padding、flex、grid 之類的排版設定，
+
+**但它本身並不影響 .el-dialog__body 的高度**（除非你對它額外寫了 CSS）。
+
+所以：
+
+**調整高度 → 寫在 ::v-deep(.el-dialog__body)**
+
+**做內距/排版 → 寫在你自訂的 .dialog-content**
+
+
+
+***
+
 
 ## el-dialog 的組件結構
 
