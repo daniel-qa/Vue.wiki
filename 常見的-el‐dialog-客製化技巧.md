@@ -1,5 +1,68 @@
 # 常見的 el-dialog 客製化技巧
 
+
+* 調整 el-dialog 的高度
+
+p.s 要用全域的設定，官網文件有寫
+
+* 最主要是設定 my-custom-dialog  的 Class (因為是全域，要指定避免渲染)，
+
+和直接設定最外層的 el-dialog 的高度(因有套用 class, 直接在 .my-custom-dialog 設定高度
+
+和透過 .my-custom-dialog .el-dialog__body 的方式，指定 body 的高度
+
+* 其他部分，就再看怎麼調，(太細部先不考慮，後面再調整)
+  
+
+```
+<template>
+
+    <!-- 召喚按鈕 -->
+    <el-button type="primary" @click="openDialog">
+      開啟對話框
+    </el-button>
+
+    <div>
+        
+        <el-dialog class="my-custom-dialog"
+                   v-model="dialogVisible"
+                   width="30%">
+            <!-- 內容 -->
+            我是內容
+</el-dialog>
+    </div>
+</template>
+
+<script setup>
+    import { ref } from 'vue'
+
+    const dialogVisible = ref(true)
+
+    function openDialog() {
+        dialogVisible.value = true
+    }
+</script>
+
+<style>
+    /* 全域生效，非 scoped */
+    .my-custom-dialog {
+        border-radius: 12px;
+        background-color: #f9f9f9;
+        /* 固定高度 */
+        height: 300px;        
+        
+    }
+        /* 限制內容區高度並滾動 */
+        .my-custom-dialog .el-dialog__body {
+            height: 250px;
+        }
+</style>
+```
+
+
+
+***
+
 * **可以把這個流程想像成多層蛋糕，最外層往裡面一層一層調，最後鎖定內容區**
 
 ```
