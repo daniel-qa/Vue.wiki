@@ -3,13 +3,13 @@
 
 ## 調整 el-dialog 的高度
 
-p.s 要用全域的設定，官網文件有寫
+p.s 要用**全域的設定**，官網文件有寫
 
-* 最主要是設定 my-custom-dialog  的 Class (因為是全域，要指定避免渲染)，
+* 最主要是設定 **my-custom-dialog**  的 Class (因為是全域，要指定避免渲染)，
 
-和直接設定最外層的 el-dialog 的高度(因有套用 class, 直接在 .my-custom-dialog 設定高度
+和直接設定最外層的 **el-dialog** 的高度(因有套用 class, 直接在 .my-custom-dialog 設定高度
 
-和透過 .my-custom-dialog .el-dialog__body 的方式，指定 body 的高度
+和透過 **.my-custom-dialog .el-dialog__body** 的方式，指定 body 的高度
 
 * 其他部分，就再看怎麼調，(太細部先不考慮，後面再調整)
   
