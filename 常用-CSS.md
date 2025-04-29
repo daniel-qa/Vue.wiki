@@ -13,7 +13,9 @@
 
 ## 靠上
 
+```
 display: flex; flex-direction: column; align-items: flex-start;
+```
 
 **讓內容垂直排列，並靠左對齊。**
 
