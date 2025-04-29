@@ -13,6 +13,8 @@
 
 ## 靠上
 
+直接加在 DOM 的 style 裡
+
 ```
 display: flex; flex-direction: column; align-items: flex-start;
 ```
