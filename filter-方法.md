@@ -15,4 +15,4 @@ filteredNoticeHistory.value = noticeHistory.value.filter((item) => {
 });
 ```
 
-* 主要關鍵是，只要返回 true，該筆資料就保留; 配合 item.content.includes()，可以設定篩選條件
+* 主要關鍵是，只要**返回 true，該筆資料就會保留**; 配合 **item.content.includes()，可以設定篩選條件。**
