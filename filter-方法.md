@@ -1,1 +1,16 @@
 # filter 方法
+
+以下範例展示了如何使用 `.filter` 方法來過濾通知歷史記錄。根據用戶輸入的關鍵字、目標和方法進行篩選。
+
+## 範例說明
+
+```
+// 過濾邏輯
+filteredNoticeHistory.value = noticeHistory.value.filter((item) => {
+    const matchesKeyword = !selectForm.value.keyword || item.content.includes(selectForm.value.keyword);
+    const matchesTarget = !selectForm.value.target.length || selectForm.value.target.includes(item.target);
+    const matchesMethod = !selectForm.value.method.length || selectForm.value.method.includes(item.selType);
+
+    return matchesKeyword && matchesTarget && matchesMethod;
+});
+```
