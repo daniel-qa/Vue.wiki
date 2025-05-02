@@ -14,3 +14,5 @@ filteredNoticeHistory.value = noticeHistory.value.filter((item) => {
     return matchesKeyword && matchesTarget && matchesMethod;
 });
 ```
+
+* 主要關鍵是，只要返回 true，該筆資料就保留; 配合 item.content.includes()，可以設定篩選條件
