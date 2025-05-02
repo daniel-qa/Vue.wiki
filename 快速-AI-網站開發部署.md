@@ -18,7 +18,7 @@ https://app.netlify.com/teams/daniel-qa/sites
 
 ## 編輯網站
 
-*選項 B：拉出專案管理（最推薦）
+* 選項 B：拉出專案管理（最推薦）
 
 你可以這樣做：
 
