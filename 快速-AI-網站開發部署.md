@@ -18,6 +18,15 @@ https://app.netlify.com/teams/daniel-qa/sites
 
 ## 編輯網站
 
+*選項 B：拉出專案管理（最推薦）
+
+你可以這樣做：
+
+從 Bolt 或 Netlify 拉出一份完整原始碼（如果你有的話）
+
+放到 GitHub
+
+讓 Netlify 連 GitHub，每次你只要 push 更改，網站就會自動更新！
 
 
 ***
