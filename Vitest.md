@@ -16,7 +16,7 @@
 
 ## 2. 簡單範例
 
-```js
+```
 // Counter.test.js
 import { mount } from '@vue/test-utils'
 import { describe, it, expect } from 'vitest'
@@ -34,4 +34,29 @@ describe('Counter.vue', () => {
     expect(wrapper.text()).toContain('Count is: 1')
   })
 })
+```
+
+* **mount(Counter)** : 就像在「測試環境中真的打開一個網頁，掛上一個 Vue 元件」，然後你可以對它做任何互動、驗證、模擬用戶行為。
+
+* describe 的功能
+
+describe 是用來將相關測試分組的工具
+它的語法結構是：
+
+```
+describe('測試名稱', () => {
+  // 一組測試邏輯，這裡面可以有多個測試（it）
+})
+```
+
+* **describe 不是「連續操作」，而是「測試區塊」**
+
+雖然 describe 包含了多個 it 測試，但是它本身並不是一個操作，它只是一個容器，用來組織和分隔測試。
+
+**每個 it 都是獨立執行的，並且會依照測試用例的描述來執行。**
+
+describe 定義測試區塊的範圍和上下文。
+
+it 是具體的測試用例，裡面寫具體的測試邏輯。
+
 
