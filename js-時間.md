@@ -2,6 +2,18 @@
 
 ## **dayjs**
 
+* 將 時間字串，轉換為 UNIX Time (se)
+
+```
+// 先取得發送時間，並轉換為 Unix 時間戳（毫秒）
+const dateString = '2026/1/1 上午11:11:00';
+const sendTime = dayjs(dateString, 'YYYY/M/D A h:mm:ss').valueOf(); // 轉換為毫秒
+console.log(sendTime);
+```
+
+
+***
+
 dayjs 是一個輕量級的 JavaScript 日期時間處理庫，它在語法上與 Moment.js 非常相似，但體積更小。
 
 * EX1:
