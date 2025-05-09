@@ -28,11 +28,20 @@ NaN（不是一個數）
 
 v-if  可以處理 fasly 的情況
 
-**v-if  判斷 showID_Tag 不存在的情況，視為 flasy**
+**v-if  判斷 notShowID_Tag 不存在的情況，視為 flasy**
+
+
 
 ```
-<template v-if="item.showID_Tag !== true">
-  {{ item.scCnt }} 校
-  {{ item.tchCnt }} 人
+<template v-if="!item.notShowID_Tag">
+  {{ item.scCnt }} 校 {{ item.tchCnt }} 人
 </template>
 ```
+
+> 為什麼這樣寫超剛好？
+
+notShowID_Tag 預設是 undefined（falsy），所以會顯示。
+
+**只有加了 notShowID_Tag: true 的那一項，才會被隱藏。**
+
+**其他項目不用改，不會受影響**
