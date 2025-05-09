@@ -28,7 +28,7 @@ NaN（不是一個數）
 
 v-if  可以處理 fasly 的情況
 
-**v-if**  判斷 showID_Tag 不存在的情況，視為 flasy
+**v-if  判斷 showID_Tag 不存在的情況，視為 flasy**
 
 ```
 <template v-if="item.showID_Tag !== true">
