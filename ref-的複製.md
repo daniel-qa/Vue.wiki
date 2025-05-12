@@ -23,3 +23,39 @@ form.value = { ...message };
 
 console.log(form.value);
 ```
+
+## 淺拷貝
+
+```
+const form = ref({
+  msgType: '',
+  selType: '',
+  theme: '',
+  subject: '',
+  content: '',
+  searchContent: [],
+  sendTime: '',
+  deliveryTime: null
+});
+
+const message = {
+  msgType: 'mail',
+  selType: 'batch',
+  theme: 'Important Update',
+  subject: 'Subject',
+  content: 'Message Content',
+  searchContent: ['keyword1', 'keyword2'],
+  sendTime: '2025-05-12T10:00:00',
+  deliveryTime: 1683888000,
+  extraField: 'I should not be here!' // 👈 不應該被加進 form
+};
+
+// ✅ 只更新 form 裡已有的欄位
+Object.keys(form.value).forEach(key => {
+  if (message.hasOwnProperty(key)) {
+    form.value[key] = message[key];
+  }
+});
+
+console.log(form.value);
+```
