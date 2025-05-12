@@ -2,6 +2,8 @@
 
 先宣告，再複製(加入)值
 
+> form.value = { ...message };
+
 ```
 // 原始物件
 const message = {
