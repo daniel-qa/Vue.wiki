@@ -26,7 +26,7 @@ console.log(form.value);
 
 ## 淺拷貝
 
-不會改變記憶體，只會修改記憶體內的值
+不會改變記憶體，只會修改記憶體內的內容
 
 ```
 import { ref } from 'vue';
