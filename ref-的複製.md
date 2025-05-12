@@ -26,6 +26,8 @@ console.log(form.value);
 
 ## 淺拷貝
 
+不會改變記憶體，只會修改記憶體內的值
+
 ```
 import { ref } from 'vue';
 
@@ -51,7 +53,7 @@ const message = {
   deliveryTime: 1683888000
 };
 
-// ✅ 直接將 message 的屬性寫入 form.value
+// 直接將 message 的屬性寫入 form.value
 Object.assign(form.value, message);
 
 console.log(form.value);
