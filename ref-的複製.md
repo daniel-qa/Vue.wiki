@@ -50,7 +50,7 @@ const message = {
   extraField: 'I should not be here!' // 👈 不應該被加進 form
 };
 
-// ✅ 只更新 form 裡已有的欄位
+// 只更新 form 裡已有的欄位
 Object.keys(form.value).forEach(key => {
   if (message.hasOwnProperty(key)) {
     form.value[key] = message[key];
