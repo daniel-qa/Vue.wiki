@@ -30,6 +30,8 @@ console.log(form.value);
 
 不會改變記憶體，只會修改記憶體內的內容
 
+> Object.assign(form.value, message);
+
 ```
 import { ref } from 'vue';
 
