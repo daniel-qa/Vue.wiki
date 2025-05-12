@@ -27,6 +27,8 @@ console.log(form.value);
 ## 淺拷貝
 
 ```
+import { ref } from 'vue';
+
 const form = ref({
   msgType: '',
   selType: '',
@@ -46,16 +48,11 @@ const message = {
   content: 'Message Content',
   searchContent: ['keyword1', 'keyword2'],
   sendTime: '2025-05-12T10:00:00',
-  deliveryTime: 1683888000,
-  extraField: 'I should not be here!' // 👈 不應該被加進 form
+  deliveryTime: 1683888000
 };
 
-// 只更新 form 裡已有的欄位
-Object.keys(form.value).forEach(key => {
-  if (message.hasOwnProperty(key)) {
-    form.value[key] = message[key];
-  }
-});
+// ✅ 直接將 message 的屬性寫入 form.value
+Object.assign(form.value, message);
 
 console.log(form.value);
 ```
