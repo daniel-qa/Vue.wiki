@@ -22,3 +22,4 @@ const form = ref({});
 form.value = { ...message };
 
 console.log(form.value);
+```
