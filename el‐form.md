@@ -2,6 +2,8 @@
 
 [#](https://element-plus.org/en-US/component/form.html)
 
+## [使用 el-form + el-row + el-col 來做左右兩欄表單排版](https://github.com/daniel-qa/Vue/wiki/%E4%BD%BF%E7%94%A8-el%E2%80%90form---el%E2%80%90row---el%E2%80%90col-%E4%BE%86%E5%81%9A%E5%B7%A6%E5%8F%B3%E5%85%A9%E6%AC%84%E8%A1%A8%E5%96%AE%E6%8E%92%E7%89%88)
+
 ## [el-form-item 填入自定內容](https://github.com/daniel-qa/Vue/wiki/el%E2%80%90form%E2%80%90item-%E5%A1%AB%E5%85%A5%E8%87%AA%E5%AE%9A%E5%85%A7%E5%AE%B9)
 
 ## formEl.validate
