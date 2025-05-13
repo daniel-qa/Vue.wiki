@@ -65,3 +65,9 @@ const submitForm = () => {
 }
 </script>
 ```
+
+* 使用 <el-row> + <el-col :span="12"> 可以將表單分為左右兩欄（共 24 格）。
+
+* 按鈕區塊使用 style="text-align: right; width: 100%;" 可以靠右對齊整欄。
+
+* 表單資料用 reactive 建立最簡單。(不用加 .value,一樣有響應式)
