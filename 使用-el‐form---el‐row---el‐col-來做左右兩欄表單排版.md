@@ -1,5 +1,6 @@
 # 使用 el-form + el-row + el-col 來做左右兩欄表單排版
 
+* 範例
 
 ```
 <template>
@@ -65,6 +66,7 @@ const submitForm = () => {
 }
 </script>
 ```
+* **說明**
 
 * 使用 <el-row> + <el-col :span="12"> 可以將表單分為左右兩欄（共 24 格）。
 
