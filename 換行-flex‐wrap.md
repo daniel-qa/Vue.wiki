@@ -17,3 +17,26 @@ flex-wrap: nowrap | wrap | wrap-reverse;
 **wrap-reverse**	項目會自動換行，從下到上排
 
 
+## 範例
+```
+<div class="container">
+  <div>項目1</div>
+  <div>項目2</div>
+  <div>項目3</div>
+  <div>項目4</div>
+</div>
+```
+```
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  width: 200px;
+}
+.container div {
+  width: 100px;
+  height: 50px;
+  background-color: lightblue;
+  margin: 5px;
+}
+```
+
