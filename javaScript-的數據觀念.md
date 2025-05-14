@@ -10,6 +10,7 @@
 
 * 參數預設值
 
+新增 searchMode  內容
 ```
 const fetchMsgHistory = async (requestData = {}) => {
   console.log(requestData); // 就算你什麼都沒傳進來，也會是 {}
