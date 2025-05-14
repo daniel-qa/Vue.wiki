@@ -7,3 +7,11 @@
 
 也就是說 —— **參數的驗證、預設值、資料類型通通要你自己負責。**
 
+
+* 參數預設值
+
+```
+const fetchMsgHistory = async (requestData = {}) => {
+  console.log(requestData); // 就算你什麼都沒傳進來，也會是 {}
+};
+```
