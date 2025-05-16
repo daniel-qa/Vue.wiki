@@ -2,6 +2,8 @@
 
 [#](https://element-plus.org/en-US/component/card)
 
+## [el-card 減少佔用高度](https://github.com/daniel-qa/Vue/wiki/el%E2%80%90card-%E6%B8%9B%E5%B0%91%E4%BD%94%E7%94%A8%E9%AB%98%E5%BA%A6)
+
 **el-card 是 Element Plus 框架中的一個基礎組件，它提供了一個簡潔美觀的容器，可以用來包裹內容，並支持多種樣式和功能。**
 
 ## 調整 Header
