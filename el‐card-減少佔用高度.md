@@ -1,6 +1,10 @@
 # el-card 減少佔用高度
 
 
+```
+<el-card :body-style="{ padding: '8px 12px' }" shadow="never" style="margin: 0;">
+```
+
 * 1 . 使用 body-style 精簡內部 padding
 
 Element Plus 的 <el-card> 支援 body-style 屬性，可用來調整內部內容的 padding：
