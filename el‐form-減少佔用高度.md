@@ -13,8 +13,7 @@
 ```
 <el-form-item style="margin-bottom: 8px;">
 ```
-
-*　2 . el-form 本身不要有多餘 margin / padding
+* 2 . el-form 本身不要有多餘 margin / padding
 
 ```
 <el-form style="margin: 0; padding: 0;">
