@@ -33,3 +33,17 @@ items.value = data.map((unit) => ({
 
 **也就是你原本每筆 school 資料，加上新的欄位 receiveType: 4。**
 
+
+* **{ ...school, receiveType: 4 }**
+
+這段是「**展開運算子**」（spread operator）：
+
+**...school：** 表示把 school 這個物件裡面所有的 key-value 都複製過來。
+
+然後我們在後面加上 receiveType: 4，就是給這個新物件「加上一個固定欄位」。
+
+📌 **注意順序也很重要！**
+
+如果 school 裡面原本就有 receiveType，這個 4 會覆蓋它。
+
+**如果把 receiveType: 4 放在前面，然後再展開 ...school，那就會被原本的值蓋掉。**
