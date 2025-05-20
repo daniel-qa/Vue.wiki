@@ -2,6 +2,9 @@
 
 [#](https://element-plus.org/en-US/component/dialog)
 
+* [最小的 el-dialog](https://github.com/daniel-qa/Vue/wiki/%E6%9C%80%E5%B0%8F%E7%9A%84-el%E2%80%90dialog)
+
+
 * 在視窗中間彈跳一個對話框
 
 ```
