@@ -1,5 +1,43 @@
 # 最小的 el-dialog
 
+利用 el-row，將所有元素併列成一行
+
+利用 el-col 的 span ，進行欄寬控制
+
+再把 dialog 中的 header,body，高度都調到最小( 保留1px ,因設0會有樣式錯誤的潛在問題)
+
+完成~!
+
+```
+<!--修改時間-彈框-->
+<el-dialog v-model="dialogModifyTimeVisible" class="dialogModifyTimeStyle">
+
+    <el-row justify="center" align="middle" style="height:50px; width:550px;">
+
+            <el-col :span="6">
+                修改預約發送時間
+            </el-col>
+
+            <el-col :span="11">
+                <el-date-picker v-model="selectedDate"
+                                type="datetime"
+                                placeholder="選擇日期與時間"
+                                format="YYYY-MM-DD HH:mm"
+                                value-format="x"
+                                :editable="false"
+                                @change="updateMessage" />
+            </el-col>
+
+            <el-col :span="7">
+                <el-button @click="dialogModifyTimeVisible = false">取消</el-button>
+                <el-button type="primary" @click="saveSendTime(selectedDate)">确定</el-button>
+            </el-col>
+
+        </el-row>
+
+</el-dialog>
+```
+
 ```
 <style>
     /* 全域生效，非 scoped */
