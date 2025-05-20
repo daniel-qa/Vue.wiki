@@ -6,8 +6,6 @@
 
 再把 dialog 中的 header,body，高度都調到最小( 保留1px ,因設0會有樣式錯誤的潛在問題)
 
-完成~!
-
 ```
 <!--修改時間-彈框-->
 <el-dialog v-model="dialogModifyTimeVisible" class="dialogModifyTimeStyle">
@@ -62,3 +60,13 @@
         }
 </style>
 ```
+
+P.S
+
+因每個 el-plus 元件，是預設資料佔用空間大小去設計，所以太小的資料，會有留太多空白的問題
+
+所以儘量用符合設計概念上，相對應的 el-plus 元件，去做設計開發，才比較不會有問題
+
+像 el-row, el-row，就是設計用來作小範圍的資料顯示控制，所以適合拿來操作
+
+附帶一提，el-plus 的元件，內容都支援放入更細部控制的 el-plus 元件，以利 UI 介面開發。
