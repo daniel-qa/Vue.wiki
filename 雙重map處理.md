@@ -27,5 +27,9 @@ items.value = data.map((unit) => ({
 
 如果 unit.lists 為空或 undefined，還是會安全回傳空陣列。
 
+**.map((school) => ({ ... }))**
 
+這是在處理每一個學校的物件，把它轉換成一個「新物件」。
+
+**也就是你原本每筆 school 資料，加上新的欄位 receiveType: 4。**
 
