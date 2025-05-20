@@ -46,4 +46,4 @@ items.value = data.map((unit) => ({
 
 如果 school 裡面原本就有 receiveType，這個 4 會覆蓋它。
 
-**如果把 receiveType: 4 放在前面，然後再展開 ...school，那就會被原本的值蓋掉。**
+**如果把 receiveType: 4 放在前面，然後再展開 ...school，那就會被原本的值蓋掉。**(等於白寫了)
