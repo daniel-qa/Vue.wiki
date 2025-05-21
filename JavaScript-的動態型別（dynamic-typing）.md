@@ -15,4 +15,4 @@ let tmid: string[] = []; // TypeScript
 ```
 let tmid = [];
 ```
-JS 會在「**執行時**」根據值來判斷它是什麼型別（這就叫 dynamic typing）
+JS 會在「**執行時**」根據值來判斷它是什麼型別（這就叫 **dynamic typing**）
