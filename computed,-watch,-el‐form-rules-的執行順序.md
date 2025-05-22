@@ -11,13 +11,13 @@ computed > watch > el-form rules
 
 * 🧠 深入解析（更懂原理，寫碼不卡關）
 
-1. computed 是同步計算屬性
+## 1. computed 是同步計算屬性
 
 它會根據其依賴值即時計算、更新，優先於 watch 和 rules。
 
 在欄位變動時，會「馬上」重新計算（但只有被使用時才會觸發執行，這是 lazy 的特性）。
 
-2. watch 是監控變數的變化
+## 2. watch 是監控變數的變化
 
 在底層響應式系統偵測到變化後非同步執行 callback。
 
@@ -25,7 +25,7 @@ computed > watch > el-form rules
 
 它會排在微任務隊列中，所以會在 DOM 更新之後才執行。
 
-3. el-form 的 rules 是手動或被動觸發的驗證規則
+## 3. el-form 的 rules 是手動或被動觸發的驗證規則
 
 只有在：
 
