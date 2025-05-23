@@ -1,6 +1,6 @@
 # Vue 模板語法（Template Syntax）
 
-是針對前端的語法
+**是針對前端的語法**
 
 ## v-for
 
