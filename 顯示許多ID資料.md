@@ -1,5 +1,7 @@
 # 顯示許多ID資料
 
+![](https://github.com/daniel-qa/Vue/blob/main/PIC/ID_Tag%20%E9%A1%AF%E7%A4%BA.png?raw=true)
+
 **用 el-scrollbar 包住一堆 < el-tag>，以捲動方式展示 300 個教師 ID，整齊又不佔版面。**
 
 ```
