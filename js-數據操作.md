@@ -32,6 +32,8 @@
 
 ## [簡單字串處理](https://github.com/daniel-qa/Vue/wiki/%E7%B0%A1%E5%96%AE%E5%AD%97%E4%B8%B2%E8%99%95%E7%90%86)
 
+* [正則運算式](https://github.com/daniel-qa/Vue/wiki/%E6%AD%A3%E5%89%87%E9%81%8B%E7%AE%97%E5%BC%8F)
+
 ***
 
 ## Ref 變數類型
