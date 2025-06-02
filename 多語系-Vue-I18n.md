@@ -33,5 +33,5 @@ const { t } = useI18n()
 在 Script 中使用，使用方式與 template 中使用方式一樣
 
 ```
- t('systemConfig.pushmsg.pushMsg')
+t('systemConfig.pushmsg.pushMsg')
 ```
