@@ -14,7 +14,7 @@ console.log(sendTime);
 * 將 UNIX Time 轉換為 YYYY-MM-DD HH:mm 
 
 ```
-sendTime: dayjs(item.sendTime).format('YYYY-MM-DD HH:mm'),
+sendTime: dayjs(item.sendTime).format('YYYY/MM/DD HH:mm'),
 ```
 
 
