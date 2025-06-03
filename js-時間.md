@@ -11,6 +11,12 @@ const sendTime = dayjs(dateString, 'YYYY/M/D A h:mm:ss').valueOf(); // 轉換為
 console.log(sendTime);
 ```
 
+* 將 UNIX Time 轉換為 YYYY-MM-DD HH:mm 
+
+```
+sendTime: dayjs(item.sendTime).format('YYYY-MM-DD HH:mm'),
+```
+
 
 ***
 
