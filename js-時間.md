@@ -17,6 +17,11 @@ console.log(sendTime);
 sendTime: dayjs(item.sendTime).format('YYYY/MM/DD HH:mm'),
 ```
 
+**hh → 是 12 小時制（需要搭配 A / a 使用）**
+
+**HH → 是 24 小時制**
+
+
 
 ***
 
