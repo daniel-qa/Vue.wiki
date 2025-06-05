@@ -1,5 +1,7 @@
 # 非同步api範例
 
+Promise.all 等到所有Promise 都完成了，才開始執行下一步。
+
 ```
 const fillRecipientList = async () => {
   const promises = [];
