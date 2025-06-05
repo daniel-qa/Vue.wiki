@@ -1,5 +1,8 @@
 # api調用
 
+
+## [非同步api範例](https://github.com/daniel-qa/Vue/wiki/%E9%9D%9E%E5%90%8C%E6%AD%A5api%E7%AF%84%E4%BE%8B)
+
 ## [axios 非同步和同步](https://github.com/daniel-qa/Vue/wiki/axios-%E9%9D%9E%E5%90%8C%E6%AD%A5%E5%92%8C%E5%90%8C%E6%AD%A5)
 
 ## 使用 getCurrentInstance 調用  API
