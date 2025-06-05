@@ -3,7 +3,7 @@
 * **查詢/移除全域套件**
 
 ```
-npm list -g --depth=0
+npm list -g --depth=0   
 npm uninstall -g @babel/types
 ```
 
@@ -13,3 +13,5 @@ npm uninstall -g @babel/types
 npm list  --depth=0
 npm uninstall @babel/types
 ```
+
+只列出最上層，以 @babel/types 套件為例
