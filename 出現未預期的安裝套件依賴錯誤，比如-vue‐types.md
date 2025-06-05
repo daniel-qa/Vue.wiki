@@ -1,5 +1,12 @@
 # 出現未預期的安裝套件依賴錯誤，比如 vue-types
 
+> 確定不需要，則直接移移
+
+```
+npm uninstall vue-types
+```
+
+
 * **先查詢 vue-types 套件的安裝態狀態**
 
 ```
