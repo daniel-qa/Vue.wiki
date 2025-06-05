@@ -23,4 +23,4 @@ npm uninstall @babel/types
 ```
 import { isTSMethodSignature } from "c:/users/qahab/appdata/local/microsoft/typescript/5.2/node_modules/@babel/types/lib/index";
 ```
-這種本地路，很容易造成問題
+這種本地路徑，很容易造成問題
