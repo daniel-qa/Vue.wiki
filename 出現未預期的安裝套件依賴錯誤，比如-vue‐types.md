@@ -26,7 +26,7 @@ npm install vue-types
 **vue-types 現在應該還在 package.json 裡的 dependencies 或 devDependencies 中。**
 
 
-*如何「乾乾淨淨」地移除？
+## 如何「乾乾淨淨」地移除？
 
 如果你確認你不需要 vue-types，可以這樣做：
 
