@@ -34,7 +34,7 @@ npm list @vue/cli-service
 npm install -D @vue/cli-service
 ```
 
-**!!** **Vue CLI 項目裡的 vue-cli-service 是透過 node_modules/.bin/vue-cli-service 執行的，千萬別靠全域！**
+**Vue CLI 項目裡的 vue-cli-service 是透過 node_modules/.bin/vue-cli-service 執行的，千萬別靠全域！**
 
 ## 3. 重建乾淨環境（推薦）
 
@@ -84,7 +84,7 @@ nvm use
 | `@vue/cli`           | 全域 CLI 工具    | 會污染 `PATH`，可能導致版本不一致與衝突        |
 | `@vue/cli-service`   | CLI 執行核心     | 不應全域安裝，應隨專案本地版本安裝與執行       |
 
-你真正需要的是「在你的專案目錄內」安裝：
+**你真正需要的是「在你的專案目錄內」安裝：**
 
 ```
 npm install -D @vue/cli-service
