@@ -8,11 +8,11 @@ clientapp@0.1.0 D:\Code3\TEAMModelOS\TEAMModelBI\ClientApp
 `-- vue-types@5.1.3			
 ```
 
-只有單獨出現，代表是直接進行安裝
+只有單獨出現，代表:
 
 ==> **vue-types@5.1.3 是你專案的「直接依賴」。**
 
-也就是說，它是明確被安裝進 node_modules，而且不是其他套件拉進來的。
+也就是說，**它是明確被安裝進 node_modules，而且不是其他套件拉進來的**。
 
 ✅ 快速判斷你可能的情境
 你曾經執行過這行：
