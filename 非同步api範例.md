@@ -1,0 +1,38 @@
+# 非同步api範例
+
+```
+const fillRecipientList = async () => {
+  const promises = [];
+
+  form.value.searchContent.forEach(item => {
+    if (item.mode === "area") {
+      // 非同步取得學區資料
+      const p = getAreaStats(item.id).then(stats => {
+        column3Items.value.push({
+          id: item.id,
+          name: item.name,
+          scCnt: stats?.scCnt ?? 0,
+          tchCnt: stats?.tchCnt ?? 0,
+          receiveType: 1,
+          showID_Tag: false
+        });
+      });
+      promises.push(p);
+    } else if (item.mode === "school") {
+      // 直接同步推入學校資料
+      column3Items.value.push({
+        id: item.id,
+        name: item.name,
+        scCnt: 1,
+        tchCnt: item.tchCnt ?? 0,
+        receiveType: 2,
+        showID_Tag: false
+      });
+    }
+  });
+
+  await Promise.all(promises);
+  // 所有非同步任務完成後，這裡可以做後續處理
+  console.log("所有資料填入完成！");
+};
+```
