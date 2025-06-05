@@ -32,7 +32,7 @@ export default {
 ```
 我可以幫你轉成這兩種：
 
-* vue-types 寫法（JavaScript）
+* **vue-types 寫法（JavaScript）**
 
 ```
 import VueTypes from 'vue-types'
@@ -46,7 +46,7 @@ export default {
 }
 ```
 
-* TypeScript + <script setup> 寫法
+* **TypeScript + <script setup> 寫法**
 
 ```
 <script setup lang="ts">
