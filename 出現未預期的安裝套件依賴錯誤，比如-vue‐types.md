@@ -2,7 +2,7 @@
 
 * 查看 Babel  的 config 
 
-
+babel.config.js
 
 * Babel 說明
 
