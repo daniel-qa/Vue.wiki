@@ -21,6 +21,7 @@ C:\Users\你的帳號\AppData\Roaming\npm
 
 ```
 npm list -g @vue/cli
+npm list -g @vue/cli-service
 ```
 
 ```
