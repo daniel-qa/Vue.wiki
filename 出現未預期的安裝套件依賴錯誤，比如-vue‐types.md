@@ -7,7 +7,7 @@
 npm list typescript
 	
 # 看有沒有全域安裝
-pm list -g typescript	
+npm list -g typescript	
 ```
 
 ***
