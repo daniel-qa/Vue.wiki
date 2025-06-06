@@ -77,3 +77,6 @@ async function loadData() {
   }
 }
 ```
+
+***
+**await 是**「看起來同步」地呼叫一個非同步函式。
