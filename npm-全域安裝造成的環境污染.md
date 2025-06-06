@@ -32,6 +32,7 @@ npm uninstall -g @vue/cli-service
 
 ### 2. 確認你的專案本地有裝 @vue/cli-service
 
+* 查看本地安裝
 ```
 npm list @vue/cli-service
 ```
