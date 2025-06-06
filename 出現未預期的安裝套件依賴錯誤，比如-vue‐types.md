@@ -16,6 +16,27 @@ Babel 本身是一個「轉譯器」，但它需要一大堆 plugin，比如：
 
 如果你某個 Babel plugin 不見了、版本不對，或 npm 安裝有殘缺，就會出現那種奇怪路徑的錯誤。
 
+## 解法：重裝 Babel 相關套件
+
+你可以在專案根目錄下執行以下命令來「乾淨重裝 Babel」：
+
+```
+rm -rf node_modules package-lock.json # 或 mac/linux 下：rm -rf node_modules && rm package-lock.json
+npm install
+npm install -D @babel/core @babel/preset-env babel-loader
+```
+如果你的專案用的是 Vue，順便補一下常見相依：
+
+```
+npm install -D @babel/plugin-transform-runtime @babel/runtime
+```
+或者也可以用以下指令查查到底有沒有裝到 Babel 相關依賴：
+
+```
+npm list @babel/core
+npm list @babel/types
+```
+
 
 ***
 
