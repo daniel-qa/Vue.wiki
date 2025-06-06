@@ -55,3 +55,14 @@ npm install
 npm list --depth=0
 ```
 **如果你看得到你該有的套件都在，那就不用再 npm install。**
+
+## 4 測試一下開發＆打包
+
+跑開發伺服器：
+
+```
+npm run serve
+```
+如果看到「Compiled successfully」或「App running at: …」就沒問題。
+
+若出錯，通常會提示缺少哪個套件或版本錯誤，依照錯誤再手動補。
