@@ -4,7 +4,8 @@
 
 ```
 # 看本地專案是否有安裝
-npm list typescript	
+npm list typescript
+	
 # 看有沒有全域安裝
 pm list -g typescript	
 ```
