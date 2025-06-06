@@ -139,4 +139,4 @@ npm install -D @vue/cli-service
 
 * **@vue/cli-service** :  是 Vue CLI（@vue/cli）所提供的**核心服務套件**。簡單來說，**它就是 Vue CLI 幫你 打包、開發、測試、建構專案的引擎**。
  
-==> 就是 vue-cli 的引擎
+==> 就是 vue-cli 的引擎。
