@@ -26,3 +26,7 @@ rm package-lock.json
 ```
 npm list @vue/cli-service
 ```
+沒有，則補裝，（一定要加 -D，讓它放到 **devDependencies**）：
+```
+npm install -D @vue/cli-service
+```
