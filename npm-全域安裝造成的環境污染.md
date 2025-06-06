@@ -150,7 +150,7 @@ npm install -D @vue/cli-service
 | `@vue/cli-service` | 專案內（local）   | ❌ 沒有全域     | ✅ 每個專案 1 份     | 專案建好後的開發核心，引擎負責 serve、build、lint 等等             |
 
 
-* **@vue/cli** : 則像是 shell
+* **@vue/cli** : 像是 shell
  
 * **@vue/cli-service** :  是 Vue CLI（@vue/cli）所提供的**核心服務套件**。簡單來說，**它就是 Vue CLI 幫你 打包、開發、測試、建構專案的引擎**。
 
