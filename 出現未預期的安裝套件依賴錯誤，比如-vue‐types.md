@@ -10,6 +10,12 @@ npm list typescript
 npm list -g typescript	
 ```
 
+2 . 只安裝本地 typescript
+
+```
+npm install -D typescript
+```
+
 ***
 
 > 確定不需要，則直接移移
