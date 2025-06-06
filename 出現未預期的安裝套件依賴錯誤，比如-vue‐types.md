@@ -1,8 +1,12 @@
 # 出現未預期的安裝套件依賴錯誤，比如 vue-types
 
-* 查看 Babel 
+* 查看 Babel  的 config 
 
-Babel 本身是一個「轉譯器」，但它需要一大堆 plugin，比如：
+
+
+* Babel 說明
+
+  Babel 本身是一個「轉譯器」，但它需要一大堆 plugin，比如：
 
 ```
 @babel/core
