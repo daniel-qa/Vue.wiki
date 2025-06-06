@@ -24,6 +24,8 @@ vue-cli-service build
 分為 -D, 安裝到 devDependencies  (開發環境)
 沒有 D，安裝到 dependencies  (正式環境)
 
+P.S 沒有人在安裝全域的，注意!
+
 | 指令                            | 說明                             | 結果                                    |
 | ------------------------------ | -------------------------------- | --------------------------------------- |
 | `npm install -D @vue/cli-service` | ✅ `-D` 是 `--save-dev` 的縮寫       | 安裝到 `devDependencies`（只在開發環境使用） |
