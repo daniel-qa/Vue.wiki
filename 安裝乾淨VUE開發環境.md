@@ -40,3 +40,18 @@ npm install -D @vue/cli-service
 **把所有在 package.json 裡列出來的依賴 一次裝好**
 
 ✅ 好處是：一次搞定，加完就可以跑 npm run serve 或 build。
+
+## 3 重新拉乾淨的依賴
+
+刪完上述兩個東西後，直接執行：
+
+```
+npm install
+```
+這一步會重新產生新的 node_modules 和 package-lock.json，確保所有套件都是從官方註冊表 freshly install，沒有殘留。
+
+
+```
+npm list --depth=0
+```
+**如果你看得到你該有的套件都在，那就不用再 npm install。**
