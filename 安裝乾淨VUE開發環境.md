@@ -35,8 +35,8 @@ npm install -D @vue/cli-service
 
 幫你加一條 @vue/cli-service 到 package.json 的 devDependencies
 
-自動建立新的 node_modules/ 和 package-lock.json
+**自動建立新的 node_modules/ 和 package-lock.json**
 
-把所有在 package.json 裡列出來的依賴 一次裝好
+**把所有在 package.json 裡列出來的依賴 一次裝好**
 
 ✅ 好處是：一次搞定，加完就可以跑 npm run serve 或 build。
