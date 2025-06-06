@@ -82,7 +82,7 @@ async function loadData() {
 **await 是**「看起來同步」地呼叫一個非同步函式。
 
 
-* **await 只能在 async 函式中使用。**
+* await 只能在 async 函式中使用。
 
 *  若無法將函式改為 async，應使用 .then() 處理 Promise 結果。
 
