@@ -66,3 +66,9 @@ npm run serve
 如果看到「Compiled successfully」或「App running at: …」就沒問題。
 
 若出錯，通常會提示缺少哪個套件或版本錯誤，依照錯誤再手動補。
+
+* **執行 npm run lint 可以幫你找出是哪一行或哪一個檔案有問題：**
+```
+/Users/yourname/project/src/view/participation/index.vue
+  10:5  error  Unexpected token  ...
+```
