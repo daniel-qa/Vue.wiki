@@ -17,6 +17,12 @@ C:\Users\你的帳號\AppData\Roaming\npm
 
 ### 1. 砍掉全域的 vue-cli 或 vue-cli-service
 
+* 先查看目前的全域變數設定
+
+```
+npm list -g @vue/cli
+```
+
 ```
 npm uninstall -g @vue/cli
 npm uninstall -g @vue/cli-service
