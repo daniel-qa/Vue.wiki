@@ -133,3 +133,8 @@ npm install -D @vue/cli-service
 | `axios`    | `npm install axios`    | 前端發 API 用            |
 | `lodash`   | `npm install lodash`   | 工具函式，執行時需使用   |
 
+***
+
+## 說明
+
+* **@vue/cli-service** :  是 Vue CLI（@vue/cli）所提供的**核心服務套件**。簡單來說，**它就是 Vue CLI 幫你 打包、開發、測試、建構專案的引擎**。
