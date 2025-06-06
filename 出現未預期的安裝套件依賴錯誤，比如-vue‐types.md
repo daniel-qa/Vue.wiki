@@ -9,6 +9,16 @@ npm list typescript
 # 看有沒有全域安裝
 npm list -g typescript	
 ```
+# 移除
+
+```
+# 移除全域
+npm uninstall -g typescript
+
+# 移除本地
+npm uninstall typescript
+```
+
 
 2 . 只安裝本地 typescript
 
