@@ -38,3 +38,19 @@ const fillRecipientList = async () => {
   console.log("所有資料填入完成！");
 };
 ```
+
+***
+
+## 說明
+
+
+## .then 與 await
+
+```
+// 傳統寫法
+getData().then(res => console.log(res));
+
+// async 寫法
+const res = await getData();
+console.log(res);
+```
