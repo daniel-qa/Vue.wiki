@@ -19,6 +19,15 @@ vue-cli-service build
 
 @vue/cli 則是提供 vue create、vue ui 等 建立專案 和圖形化介面用的工具，對已經建立好的專案沒有影響。
 
+## 安裝 vue/cli-servic  
+
+分為 -D, 安裝到 devDependencies  (開發環境)
+沒有 D，安裝到 dependencies  (正式環境)
+
+| 指令                            | 說明                             | 結果                                    |
+| ------------------------------ | -------------------------------- | --------------------------------------- |
+| `npm install -D @vue/cli-service` | ✅ `-D` 是 `--save-dev` 的縮寫       | 安裝到 `devDependencies`（只在開發環境使用） |
+| `npm install @vue/cli-service`     | ❌ 沒有 `-D`，會安裝到 `dependencies` | 安裝到正式環境的 `dependencies`              |
 
 
 
