@@ -58,7 +58,7 @@ npm list --depth=0
 
 ## 4 測試一下開發＆打包
 
-跑開發伺服器：
+### 1 跑開發伺服器：
 
 ```
 npm run serve
@@ -72,3 +72,10 @@ npm run serve
 /Users/yourname/project/src/view/participation/index.vue
   10:5  error  Unexpected token  ...
 ```
+
+### 2 跑打包指令：
+```
+npm run build
+``
+確認能順利打包進 dist/，看到「Build complete」就表示環境乾淨、可以正常編譯。
+
