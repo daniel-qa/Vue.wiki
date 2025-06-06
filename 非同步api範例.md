@@ -54,3 +54,26 @@ getData().then(res => console.log(res));
 const res = await getData();
 console.log(res);
 ```
+
+## 範例對照
+
+* **使用 .then()**
+```
+fetch("url")
+  .then(res => res.json())
+  .then(data => console.log("資料是：", data))
+  .catch(err => console.error("錯誤：", err));
+```
+* **使用 await（可讀性更高）**
+
+```
+async function loadData() {
+  try {
+    const res = await fetch("url");
+    const data = await res.json();
+    console.log("資料是：", data);
+  } catch (err) {
+    console.error("錯誤：", err);
+  }
+}
+```
