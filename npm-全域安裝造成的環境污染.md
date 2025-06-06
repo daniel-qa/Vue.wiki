@@ -1,5 +1,28 @@
 # npm 全域安裝造成的環境污染
 
+## STEP 1 先釐清專案狀況
+
+* 如果你是用 npm run build 來編譯 Vue 專案，那麼答案就更清楚了：
+
+✅ 你 需要 @vue/cli-service，而 不一定需要 @vue/cli。
+
+因為
+npm run build 背後實際執行的是：
+
+```
+vue-cli-service build
+```
+
+這個指令就是來自 @vue/cli-service，而它應**該是安裝在你的專案 devDependencies 裡**。
+
+@vue/cli-service 提供整個 Vue CLI 專案的核心功能：開發伺服器（serve）、打包編譯（build）、設定 webpack、babel 等整合設定。
+
+@vue/cli 則是提供 vue create、vue ui 等 建立專案 和圖形化介面用的工具，對已經建立好的專案沒有影響。
+
+
+
+
+***
 你抓到了超關鍵的線索！
 ```
 C:\Users\你的帳號\AppData\Roaming\npm
