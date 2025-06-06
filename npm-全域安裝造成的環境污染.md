@@ -22,6 +22,7 @@ vue-cli-service build
 ## 安裝 vue/cli-servic  
 
 分為 -D, 安裝到 devDependencies  (開發環境)
+
 沒有 D，安裝到 dependencies  (正式環境)
 
 P.S 沒有人在安裝全域的，注意!
