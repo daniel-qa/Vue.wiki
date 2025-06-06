@@ -1,5 +1,24 @@
 # 出現未預期的安裝套件依賴錯誤，比如 vue-types
 
+Babel 本身是一個「轉譯器」，但它需要一大堆 plugin，比如：
+
+```
+@babel/core
+
+@babel/preset-env
+
+@babel/types
+
+@babel/plugin-transform-runtime
+```
+
+等等
+
+如果你某個 Babel plugin 不見了、版本不對，或 npm 安裝有殘缺，就會出現那種奇怪路徑的錯誤。
+
+
+***
+
 1 . 檢查安裝狀況 (全域/專案)
 
 ```
