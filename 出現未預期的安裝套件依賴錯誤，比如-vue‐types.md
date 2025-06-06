@@ -4,6 +4,8 @@
 
 babel.config.js
 
+babel.config.js 會放在你專案的 根目錄，也就是跟 package.json 同一層的地方
+
 * Babel 說明
 
   Babel 本身是一個「轉譯器」，但它需要一大堆 plugin，比如：
