@@ -138,3 +138,13 @@ async function loadData() {
 | 需要逐步執行、控制順序       | `for...of + await`         | ✅ 慢但安全，適合流程控制              |
 | 要全部並行再一起等          | `map + Promise.all`        | ⚡ 快，適合查詢大量資料（無順序需求）    |
 | 千萬不要這樣寫              | `forEach + async/await`    | ❌ 不會等、不保順序、容易踩坑          |
+
+***
+
+## for-of基本語法（for-of statement）
+
+```
+for (const item of iterable) {
+  // 執行區塊
+}
+```
