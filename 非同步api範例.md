@@ -3,6 +3,39 @@
 
 ## 使用 for of  (流程控制)
 
+```
+const fillRecipientList = async () => {
+  column3Items.value = []; // 清空舊資料（如需）
+
+  for (const item of form.value.searchContent) {
+    if (item.mode === "area") {
+      // 等待非同步取得學區資料
+      const stats = await getAreaStats(item.id);
+      column3Items.value.push({
+        id: item.id,
+        name: item.name,
+        scCnt: stats?.scCnt ?? 0,
+        tchCnt: stats?.tchCnt ?? 0,
+        receiveType: 1,
+        showID_Tag: false
+      });
+    } else if (item.mode === "school") {
+      // 同步直接推入
+      column3Items.value.push({
+        id: item.id,
+        name: item.name,
+        scCnt: 1,
+        tchCnt: item.tchCnt ?? 0,
+        receiveType: 2,
+        showID_Tag: false
+      });
+    }
+  }
+
+  console.log("所有資料填入完成！");
+};
+```
+
 
 ***
 
