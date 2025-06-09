@@ -6,7 +6,7 @@
 
 ***
 
-## 使用 Promise.all
+## 使用 Promise.all  (大資料量)
 
 Promise.all 等到所有 Promise 都完成了，才開始執行下一步。
 
