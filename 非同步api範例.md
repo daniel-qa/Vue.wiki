@@ -141,7 +141,7 @@ async function loadData() {
 
 ***
 
-## for-of基本語法（for-of statement）
+## for-of 基本語法（for-of statement）
 
 ```
 for (const item of iterable) {
