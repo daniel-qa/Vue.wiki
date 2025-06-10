@@ -9,7 +9,7 @@
 
 **如果 item 是 null 或 undefined，整個 item?.type 會直接變成 undefined，不會噴錯。**
 
-接著 undefined === 2 是 false，所以會走到 : '学校' 這邊顯示。
+接著 **undefined === 2 是 false**，所以會走到 : '学校' 這邊顯示。
 
 簡單說，就是 不會因為 item 或 item.type 不存在導致錯誤，而且能正常顯示預設值「学校」。
 
