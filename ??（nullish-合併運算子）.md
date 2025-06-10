@@ -1,5 +1,19 @@
 # ??（nullish 合併運算子）
 
+是為了防空值設計的(不會報錯)
+
+```
+{{ item?.type === 2 ? 'ID' : '学校' }}
+```
+裡面用到了 **optional chaining (?.)**，意義就是：
+
+**如果 item 是 null 或 undefined，整個 item?.type 會直接變成 undefined，不會噴錯。**
+
+接著 undefined === 2 是 false，所以會走到 : '学校' 這邊顯示。
+
+簡單說，就是 不會因為 item 或 item.type 不存在導致錯誤，而且能正常顯示預設值「学校」。
+
+***
 
 **stats?.scCnt ?? 0**   ==> 這個可以防 undefined 報錯，加上預設值
 
