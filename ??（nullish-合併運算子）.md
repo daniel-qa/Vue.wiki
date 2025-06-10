@@ -1,6 +1,6 @@
 # ??（nullish 合併運算子）
 
-**?.（optional chaining）**避免因為 null 或 undefined 存取屬性時，造成程式崩潰的超棒語法。
+?.（optional chaining）避免因為 null 或 undefined 存取屬性時，造成程式崩潰的超棒語法。
 
 ?. 就是 JavaScript 的安全繩索，讓你放心攀爬物件屬性樹，不怕摔跤！
 
