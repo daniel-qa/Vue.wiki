@@ -1,5 +1,23 @@
 # el-form
 
+## 清除 Form
+
+* **resetFields**
+
+**resetFields 是 el-form 的內建方法，可安全用於重置表單。**
+
+**resetFields 只會重設 v-model 綁定的欄位**
+
+```
+const resetForm = (formEl) => {
+    if (!formEl) return;
+    formEl.resetFields();
+    // 這裡可加上自訂欄位重設
+};
+```
+
+
+
 [#](https://element-plus.org/en-US/component/form.html)
 
 ## [el-form 減少佔用高度](https://github.com/daniel-qa/Vue/wiki/el%E2%80%90form-%E6%B8%9B%E5%B0%91%E4%BD%94%E7%94%A8%E9%AB%98%E5%BA%A6)
