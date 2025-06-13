@@ -1,5 +1,21 @@
 # el-pagination
 
+* 初始化流程
+
+ 頁面進來就一次取得所有資料
+
+ 設定到 allData
+
+ 呼叫 updatePagedData() 顯示第 1 頁
+
+* 心法總結（適用前端分頁）
+
+資料不變，只改切的位置 → 效能好、操作快
+
+元件綁定要乾淨：el-table 綁 pagedData，el-pagination 綁 currentPage & pageSize
+
+當然也可做搜尋或篩選後再分頁，動態分頁照樣 work 🎯
+
 ```
 <template>
   <div>
