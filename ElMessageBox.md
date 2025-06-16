@@ -2,6 +2,9 @@
 
 * **基本語法**
 
+
+ElMessageBox 會阻斷式對話框（需使用者操作）
+
 ```
 ElMessageBox.confirm(message, title?, options?)
   .then(() => {
