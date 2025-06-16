@@ -2,6 +2,20 @@
 
 [#](https://element-plus.org/en-US/component/message)
 
+* 基本語法
+
+```
+ElMessageBox.confirm(message, title?, options?)
+  .then(() => {
+    // 使用者按下「確認」後會執行這段
+  })
+  .catch(() => {
+    // 使用者按下「取消」或關閉視窗時會執行這段
+  });
+
+```
+
+
 ```
     const goToSendMsg = () => {
         ElMessage.info("回到推送訊息");
