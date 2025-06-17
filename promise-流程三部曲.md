@@ -6,7 +6,9 @@ Promise 流程三部曲（以你這次的確認 Dialog 為例）
 
 ```
 const waitForLangConfirm = () => {
+
   return new Promise((resolve, reject) => {
+
     // 顯示 Dialog
     sendLangDialogVisible.value = true;
 
