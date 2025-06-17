@@ -50,7 +50,13 @@ ElMessageBox.confirm(message, title?, options?)
 }
 </style>
 ```
+P.S SCSS 是 Sass 的一種語法格式，全名是：
 
+👉 Sassy CSS（時髦的 CSS）
+
+它是 CSS 的超集語言，你可以把它想像成：
+
+💬「幫 CSS 加上變數、巢狀結構、函式、運算、迴圈的版本！」
 
 ***
 ## 範例
