@@ -20,6 +20,18 @@ ElMessageBox.confirm(message, title?, options?)
 
 > Vue 專案裡只要 .vue 的 <style> 加上 lang="scss"，就可以直接寫 SCSS，不需要單獨安裝 
 
+
+```
+       this.$confirm("当前集货位订单司机未装车是否释放？", "释放集货位", {
+        confirmButtonText: "释放",
+        cancelButtonText: "取消",
+        type: "warning",
+        customClass:'set_custom_class',
+        closeOnClickModal: false
+      }).then(()=>{
+ 
+      })
+```
 ```
 <style lang="scss">
 .set_custom_class {
