@@ -14,7 +14,31 @@ ElMessageBox.confirm(message, title?, options?)
     // 使用者按下「取消」或關閉視窗時會執行這段
   });
 ```
+## 對調按鍵位置
 
+
+
+```
+<style lang="scss">
+.set_custom_class {
+  .el-message-box__btns {
+    /* 第一颗按钮（也就是取消或你定义的第一个按钮） */
+    .el-button:nth-child(1) {
+      float: right;
+    }
+    /* 第二颗按钮（也就是确认按钮） */
+    .el-button:nth-child(2) {
+      margin-right: 10px;
+      background-color: #2d8cf0;
+      border-color: #2d8cf0;
+    }
+  }
+}
+</style>
+```
+
+
+***
 ## 範例
 
 ```
