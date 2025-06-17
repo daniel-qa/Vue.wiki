@@ -36,6 +36,7 @@ ElMessageBox.confirm(
   .catch(() => {
     // 使用者按下「取消」或關閉視窗
     console.log('取消發送');
+    return;  // 一般會中斷程序
   });
 ```
 
