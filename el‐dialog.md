@@ -2,9 +2,17 @@
 
 [#](https://element-plus.org/en-US/component/dialog)
 
+
+
 * [確認鍵在左的彈框](https://github.com/daniel-qa/Vue/wiki/%E7%A2%BA%E8%AA%8D%E9%8D%B5%E5%9C%A8%E5%B7%A6%E7%9A%84%E5%BD%88%E6%A1%86)
 
 * [最小的 el-dialog](https://github.com/daniel-qa/Vue/wiki/%E6%9C%80%E5%B0%8F%E7%9A%84-el%E2%80%90dialog)
+
+
+* [promise 流程三部曲](https://github.com/daniel-qa/Vue/wiki/promise-%E6%B5%81%E7%A8%8B%E4%B8%89%E9%83%A8%E6%9B%B2)
+
+> 有多個彈的話，需處理時序問題(一般用 promise)
+
 
 
 * 在視窗中間彈跳一個對話框
