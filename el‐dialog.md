@@ -11,7 +11,7 @@
 
 * [promise 流程三部曲](https://github.com/daniel-qa/Vue/wiki/promise-%E6%B5%81%E7%A8%8B%E4%B8%89%E9%83%A8%E6%9B%B2)
 
-> 有多個彈的話，需處理時序問題(一般用 promise)
+> 有多個彈窗的話，需處理時序問題(一般用 promise)
 
 
 
