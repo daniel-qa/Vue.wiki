@@ -16,7 +16,9 @@ ElMessageBox.confirm(message, title?, options?)
 ```
 ## 對調按鍵位置
 
+使用 SCSS
 
+> Vue 專案裡只要 .vue 的 <style> 加上 lang="scss"，就可以直接寫 SCSS，不需要單獨安裝 
 
 ```
 <style lang="scss">
