@@ -26,7 +26,7 @@ const waitForLangConfirm = () => {
 ```
 ## 2. 使用 await 停在 Dialog 等待結果 
 
-**實際執行的地方**
+**呼叫 Dialog 的地方**
 
 ```
 try {
@@ -40,6 +40,8 @@ try {
 }
 ```
 ## 3. 在 Dialog 裡觸發使用者選擇（呼叫 handlers）
+
+**Dialog 裡面的函式**
 
 ```
 <el-button type="primary" @click="langDialogHandlers.onConfirm()">我已確認</el-button>
