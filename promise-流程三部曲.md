@@ -24,7 +24,9 @@ const waitForLangConfirm = () => {
   });
 };
 ```
-## 2. 使用 await 停在 Dialog 等待結果
+## 2. 使用 await 停在 Dialog 等待結果 
+
+**實際執行的地方**
 
 ```
 try {
