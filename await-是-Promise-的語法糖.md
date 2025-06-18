@@ -45,6 +45,28 @@ await doSomethingAsync().then(result => {
 
 
 * promise 的一般用法
+```
+function askUser() {
+  return new Promise((resolve, reject) => {
+    // 模擬使用者按了「取消」
+    reject("使用者取消了操作");
+  });
+}
+
+async function run() {
+  try {
+    await askUser();  // 👈 這裡會被 reject 中斷
+    console.log("使用者確認了");
+  } catch (err) {
+    console.log("進入 catch：", err); // ✅ 被 reject 觸發
+  }
+}
+
+run();
+
+```
+
+* 物件包含函式的用法
 
 ```
 langDialogHandlers.value = {
@@ -58,3 +80,9 @@ langDialogHandlers.value = {
     }
 };
 ```
+
+它的型態就是一個「物件包含函式」的結構，用來：
+
+把 Dialog 的按鈕點擊事件跟外部的 resolve() / reject() 綁起來。
+
+讓 Dialog 裡面的 <el-button @click="langDialogHandlers.onConfirm()" /> 可以控制 Promise 的完成或中止。
