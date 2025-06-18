@@ -1,0 +1,1 @@
+# await 是 Promise 的語法糖
