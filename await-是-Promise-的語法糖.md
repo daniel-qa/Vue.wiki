@@ -42,3 +42,20 @@ await doSomethingAsync().then(result => {
 | 結構清晰、易讀的非同步邏輯     | `async/await`     | ✅ 最推薦，現代開發主流寫法     |
 | 快速撰寫簡單的鏈式非同步處理   | `.then()`         | 可接受，屬於較舊的 JS 風格     |
 | 等待某個 Promise 完成後再執行動作 | `await`            | ✅ 最直覺的等待方式，搭配 async 使用 |
+
+
+* promise 的一般用法
+
+```
+langDialogHandlers.value = {
+    onConfirm: () => {
+        resolve(); // ✅ 成功
+        sendLangDialogVisible.value = false;
+    },
+    onCancel: () => {
+        reject();  // ✅ 中止（會進 catch）
+        sendLangDialogVisible.value = false;
+    }
+};
+
+```
