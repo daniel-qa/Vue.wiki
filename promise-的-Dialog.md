@@ -76,6 +76,8 @@ dialogResolve = resolve
 dialogReject = reject
 ```
 
+* 流程
+
 1 . waitForConfirm() → 顯示 dialog → 停在 Promise 中
 
 2 . 使用者點「確認」→ 執行 dialogResolve()
