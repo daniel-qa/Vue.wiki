@@ -1,5 +1,7 @@
 # await 是 Promise 的語法糖
 
+結論: 簡單情境，用 await 就好。
+
 你可以只選一種用：await 或 Promise.then()，但不能混用不當。
 
  解釋一下：
@@ -86,3 +88,12 @@ langDialogHandlers.value = {
 **把 Dialog 的按鈕點擊事件跟外部的 resolve() / reject() 綁起來。**
 
 **讓 Dialog 裡面的 < el-button @click="langDialogHandlers.onConfirm()" /> 可以控制 Promise 的完成或中止。**
+
+***
+## 什麼情況才考慮用 .then()？
+
+**你不在 async function 裡（不能用 await）**
+
+**想快速鏈式處理（例如 fetch().then(...).catch(...)）**
+
+或是為了兼容舊寫法
