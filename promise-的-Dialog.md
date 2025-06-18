@@ -66,3 +66,22 @@
     }
 </script>
 ```
+
+* 說明
+
+這裡做了一個綁定，建立了一個通道，在點擊 Dialog 後，可以返回 Promise
+
+```
+dialogResolve = resolve
+dialogReject = reject
+```
+
+1 . waitForConfirm() → 顯示 dialog → 停在 Promise 中
+
+2 . 使用者點「確認」→ 執行 dialogResolve()
+
+3 . → Promise 解決 → await waitForConfirm() 繼續執行
+
+4 . → 你就可以安全地做「真正的發送訊息」了 ✅
+
+
