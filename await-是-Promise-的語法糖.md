@@ -29,7 +29,8 @@ function sendMessage() {
 可以混用，但要小心這些狀況：
 ❌ 不建議這樣寫（混得亂會讓程式難讀）
 
-```await doSomethingAsync().then(result => {
+```
+await doSomethingAsync().then(result => {
     console.log(result); // ⚠️ 這樣多此一舉
 });
 ```
