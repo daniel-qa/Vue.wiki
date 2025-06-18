@@ -1,1 +1,18 @@
 # await 是 Promise 的語法糖
+
+你可以只選一種用：await 或 Promise.then()，但不能混用不當。
+
+ 解釋一下：
+
+##  1. await 是 Promise 的語法糖
+
+其實它們**本質上是一樣的東西，只是語法不同、可讀性不同：**
+
+* 使用 await（建議在 async 函式內使用）
+
+```
+async function sendMessage() {
+    const result = await doSomethingAsync();
+    console.log(result);
+}
+```
