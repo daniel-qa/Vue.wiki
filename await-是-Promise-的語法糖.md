@@ -8,7 +8,7 @@
 
 其實它們**本質上是一樣的東西，只是語法不同、可讀性不同：**
 
-* 使用 await（建議在 async 函式內使用）
+* 使用 **await**（建議在 **async** 函式內使用）
 
 ```
 async function sendMessage() {
