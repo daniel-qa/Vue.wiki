@@ -83,6 +83,6 @@ langDialogHandlers.value = {
 
 它的型態就是一個「物件包含函式」的結構，用來：
 
-把 Dialog 的按鈕點擊事件跟外部的 resolve() / reject() 綁起來。
+**把 Dialog 的按鈕點擊事件跟外部的 resolve() / reject() 綁起來。**
 
-讓 Dialog 裡面的 <el-button @click="langDialogHandlers.onConfirm()" /> 可以控制 Promise 的完成或中止。
+**讓 Dialog 裡面的 < el-button @click="langDialogHandlers.onConfirm()" /> 可以控制 Promise 的完成或中止。**
