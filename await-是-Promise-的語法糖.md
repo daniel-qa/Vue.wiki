@@ -16,7 +16,7 @@ async function sendMessage() {
     console.log(result);
 }
 ```
-* 使用 .then()（回調方式）
+* **使用 .then()（回調方式）**
 
 ```
 function sendMessage() {
