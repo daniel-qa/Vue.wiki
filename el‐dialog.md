@@ -3,6 +3,7 @@
 [#](https://element-plus.org/en-US/component/dialog)
 
 
+* [promise 的 Dialog](https://github.com/daniel-qa/Vue/wiki/promise-%E7%9A%84-Dialog)
 
 * [確認鍵在左的彈框](https://github.com/daniel-qa/Vue/wiki/%E7%A2%BA%E8%AA%8D%E9%8D%B5%E5%9C%A8%E5%B7%A6%E7%9A%84%E5%BD%88%E6%A1%86)
 
