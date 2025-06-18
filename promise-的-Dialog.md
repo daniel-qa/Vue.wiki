@@ -76,6 +76,14 @@ dialogResolve = resolve
 dialogReject = reject
 ```
 
+**dialogReject('使用者取消') 裡面填的這段訊息：**
+
+'使用者取消'
+
+**會被當成 Promise 被拒絕時的錯誤訊息，傳遞到 .catch() 或 try/catch 裡的 catch(err) 裡的 err 變數。**
+
+
+
 * 流程
 
 1 . waitForConfirm() → 顯示 dialog → 停在 Promise 中
