@@ -3,9 +3,13 @@
 
 * 支援換行符號 \n ，和自動換行
 
+> 原本
+
 ```
  <el-table-column label="寄送者" prop="createNameId" :min-width="60" />
 ```
+> 改寫支援換行字元 \n 
+
 ```
  <el-table-column label="寄送者">
      <template #default="{ row }">
