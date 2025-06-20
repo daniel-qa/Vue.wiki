@@ -2,6 +2,8 @@
 
 [#](https://element.eleme.io/#/zh-CN/component/table#table-column-attributes)
 
+* [支援換行符號 \n ，和自動換行](https://github.com/daniel-qa/Vue/wiki/%E6%94%AF%E6%8F%B4%E6%8F%9B%E8%A1%8C%E7%AC%A6%E8%99%9F-%5Cn-%EF%BC%8C%E5%92%8C%E8%87%AA%E5%8B%95%E6%8F%9B%E8%A1%8C)
+
 ### 欄位對應名稱轉換
 
 
