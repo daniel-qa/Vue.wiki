@@ -15,7 +15,7 @@
 ```
 
 ```
-    .multiline-text {
-        white-space: pre-line; /* 多行文字自動換行 + 支援 \n 手動換行 */
-    }
+.multiline-text {
+    white-space: pre-line; /* 多行文字自動換行 + 支援 \n 手動換行 */
+}
 ```	
