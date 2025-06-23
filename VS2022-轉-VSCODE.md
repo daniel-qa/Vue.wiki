@@ -41,4 +41,6 @@ ex:
 
 dotnet run 有問題的話，
 
-一樣先執行 npm run build 檢查
+一樣先執行 **npm run build** 檢查
+
+或執行 **npm run serve**
