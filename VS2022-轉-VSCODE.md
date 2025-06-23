@@ -23,3 +23,16 @@ dotnet run
 執行 **dotnet run** 命令時，預設會使用 **launchSettings.json 中的 Project 配置**，這通常是**專案的主要啟動配置**。
 
 在這個文件中，您可以看到多個配置（如 IIS Express、TEAMModelBI 和 WSL），但 **dotnet run 會針對 Project 配置進行執行。**
+
+ex:
+
+```
+"TEAMModelBI": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:5001;http://localhost:5000"
+    },
+```
