@@ -1,5 +1,25 @@
 # VS2022 轉 VSCODE
 
+scripts 裡面的這幾行代表你專案在執行開發、建置與檢查語法時所使用的指令：
+
+- serve：使用 vue-cli-service serve，這是 Vue CLI 的啟動方式，會啟動本地開發伺服器（通常在 localhost:8080）。
+
+- build：用來建置專案，這裡特別加上了 NODE_OPTIONS=--openssl-legacy-provider，通常是為了解決 Node.js 與某些依賴庫在加密模組方面的相容性問題。
+
+- lint：進行程式碼風格與錯誤檢查，依賴 ESLint 設定。
+
+這些腳本就是你在終端機裡輸入 npm run serve 時，背後實際執行的命令。它們清楚地指出你這個專案是 使用 Vue CLI 的建構流程，不是 Vite。
+
+```
+"scripts": {
+        "serve": "vue-cli-service serve",
+        "build": "set NODE_OPTIONS=--openssl-legacy-provider && vue-cli-service build",
+        "lint": "vue-cli-service lint"
+    },
+```
+
+***
+
 1 . 先確認有安 .NET SDK
 
 ```
