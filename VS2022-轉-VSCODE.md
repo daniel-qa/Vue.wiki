@@ -9,7 +9,7 @@ dotnet --verison
 
 2 . 在專案資料夾 ( 有 .csproj ) 執行
 
-``
+```
 dotnet build
 ```
 
