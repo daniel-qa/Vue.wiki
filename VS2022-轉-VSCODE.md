@@ -6,6 +6,7 @@
 dotnet --verison
 9.0.300
 ```
+p.s .NET SDK，裡面就有安裝 ASP.NET CORE
 
 2 . 在專案資料夾 ( 有 .csproj ) 執行
 
