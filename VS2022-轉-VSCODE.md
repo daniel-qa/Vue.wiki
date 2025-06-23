@@ -36,3 +36,9 @@ ex:
       "applicationUrl": "https://localhost:5001;http://localhost:5000"
     },
 ```
+
+***
+
+dotnet run 有問題的話，
+
+一樣先執行 npm run build 檢查
