@@ -4,6 +4,16 @@
 
 **要正確處理非同步流程，呼叫 async 函式時應加上 await，並確保呼叫端本身也是 async function。這樣可保證後續程式碼在資料取得後才執行，避免時間差問題。**
 
+* **Promise** 
+
+**Promise 並不是另一套機制，而是 JavaScript 處理非同步操作的基礎物件。**
+
+**async/await 是基於 Promise 的語法糖，讓非同步程式碼更易讀。兩者本質上屬於同一個非同步處理機制**
+
+```
+Promise 物件用於包裝非同步結果，可用 .then/.catch 處理。
+```
+
 ## [非同步api範例](https://github.com/daniel-qa/Vue/wiki/%E9%9D%9E%E5%90%8C%E6%AD%A5api%E7%AF%84%E4%BE%8B)
 
 ## [axios 非同步和同步](https://github.com/daniel-qa/Vue/wiki/axios-%E9%9D%9E%E5%90%8C%E6%AD%A5%E5%92%8C%E5%90%8C%E6%AD%A5)
