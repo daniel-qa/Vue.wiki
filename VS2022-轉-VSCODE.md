@@ -23,7 +23,7 @@
 ```
 
 
-這段設定會讓你在 VS Code 的「Run and Debug」介面中看到一個叫做 “npm: serve” 的選項，點擊後就能啟動 **vue-cli-service serve**，
+這段設定會讓你在 VS Code 的「**Run and Debug**」介面中看到一個叫做 **“npm: serve”** 的選項，點擊後就能啟動 **vue-cli-service serve**，
 
 **相當於在終端機輸入 npm run serve。**
 
