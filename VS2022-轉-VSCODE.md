@@ -1,5 +1,36 @@
 # VS2022 轉 VSCODE
 
+* **建立 .vscode/launch.json**
+
+- 在專案根目錄建立 **.vscode** 資料夾
+- 新增 **.vscode/launch.json** 檔案，加入設定如下：
+
+```
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "pwa-node",
+      "request": "launch",
+      "name": "npm: serve",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "serve"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ]
+}
+```
+
+
+這段設定會讓你在 VS Code 的「Run and Debug」介面中看到一個叫做 “npm: serve” 的選項，點擊後就能啟動 vue-cli-service serve，
+
+**相當於在終端機輸入 npm run serve。**
+
+如果你要進行更進階的除錯（例如附加到 Vue 元件的前端程式碼），可能還需要加上 Chrome Debugger 的支援，我可以幫你設定 VS Code 配合 Chrome 來做前端除錯喔
+
+***
+
 scripts 裡面的這幾行代表你專案在執行開發、建置與檢查語法時所使用的指令：
 
 - serve：使用 vue-cli-service serve，這是 Vue CLI 的啟動方式，會啟動本地開發伺服器（通常在 localhost:8080）。
