@@ -28,8 +28,9 @@
     }
   ]
 }
+```
 
-* **launchSettings.json（Visual Studio 或 dotnet CLI）**
+* **launchSettings.json**（Visual Studio 或 dotnet CLI）**
 
 ```
 {
