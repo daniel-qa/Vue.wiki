@@ -22,6 +22,9 @@
 }
 ```
 
+**執行 npm run serve 時，NPM 會去找 scripts 裡對應的 "serve"**，然後執行右邊那串指令：**vue-cli-service serve**。這就是為什麼它們的效果是一樣的。
+
+
 
 這段設定會讓你在 VS Code 的「**Run and Debug**」介面中看到一個叫做 **“npm: serve”** 的選項，點擊後就能啟動 **vue-cli-service serve**，
 
