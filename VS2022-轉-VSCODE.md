@@ -2,6 +2,7 @@
 
 - VSCode 打開的資料夾要正確：VS Code 開啟的要是包含 **package.json 和 .vscode 的資料夾。**
 
+* [設定 task.json](https://github.com/daniel-qa/Vue/wiki/%E8%A8%AD%E5%AE%9A-task.json)
 
 ***
 
