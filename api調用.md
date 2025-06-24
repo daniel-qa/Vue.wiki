@@ -1,5 +1,8 @@
 # api調用
 
+* **時間差問題**
+
+**要正確處理非同步流程，呼叫 async 函式時應加上 await，並確保呼叫端本身也是 async function。這樣可保證後續程式碼在資料取得後才執行，避免時間差問題。**
 
 ## [非同步api範例](https://github.com/daniel-qa/Vue/wiki/%E9%9D%9E%E5%90%8C%E6%AD%A5api%E7%AF%84%E4%BE%8B)
 
