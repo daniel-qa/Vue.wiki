@@ -2,7 +2,7 @@
 
 * **建立 .vscode/launch.json**
 
-- 在專案根目錄建立 **.vscode** 資料夾
+- 在專案根目錄建立 **.vscode** 資料夾。(包含 package.json 或 .csproj 的那一層)
 - 新增 **.vscode/launch.json** 檔案，加入設定如下：
 
 ```
