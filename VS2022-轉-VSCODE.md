@@ -2,6 +2,8 @@
 
 * **建立 .vscode/launch.json**
 
+這段設定會讓你在 VS Code 裡點選「開始除錯（F5）」時，自動執行 npm run serve
+
 - 在專案根目錄建立 **.vscode** 資料夾。(包含 package.json 或 .csproj 的那一層)
 - 新增 **.vscode/launch.json** 檔案，加入設定如下：
 
