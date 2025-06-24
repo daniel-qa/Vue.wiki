@@ -1,5 +1,10 @@
 # VS2022 轉 VSCODE
 
+- VSCode 打開的資料夾要正確：VS Code 開啟的要是包含 **package.json 和 .vscode 的資料夾。**
+
+
+***
+
 * **建立 .vscode/launch.json**
 
 這段設定會讓你在 VS Code 裡點選「開始除錯（F5）」時，自動執行 npm run serve
