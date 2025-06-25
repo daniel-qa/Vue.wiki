@@ -1,12 +1,18 @@
 # VS2022 轉 VSCODE
 
 
- ## 跑後端 
+## 執行後端 
 
 ```
-dotnet run --project TEAMModelBI.csproj
+dotnet run <YourProject>.csproj
 ```
+## 執行前端
 
+進入 ClientApp 資料夾後執行
+
+```
+ npm run serve
+```
 
 ***
 
