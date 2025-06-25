@@ -21,6 +21,7 @@ dotnet run <YourProject>.csproj
 * [設定 task.json](https://github.com/daniel-qa/Vue/wiki/%E8%A8%AD%E5%AE%9A-task.json)
 
 ***
+> Properties\launchSettings.json
 
 * **建立 .vscode/launch.json**
 
