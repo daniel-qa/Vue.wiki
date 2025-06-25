@@ -14,6 +14,14 @@ dotnet run <YourProject>.csproj
  npm run serve
 ```
 
+* **執行順序**會影響開發體驗，尤其是在開發模式下：
+
+**建議順序**：
+
+先啟動前端（Vue 開發伺服器，npm run serve），等 http://localhost:8080 可以正常開啟。
+
+再啟動後端（.NET Core API）。
+
 ***
 
 - VSCode 打開的資料夾要正確：VS Code 開啟的要是包含 **package.json 和 .vscode 的資料夾。**
