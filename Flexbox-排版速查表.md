@@ -4,6 +4,17 @@
 
 ### 二欄切版（左 30%，右 70%）
 
+* 最上層元件，有固定寬度下，設定下層 DOM百分比
+
+```
+<template>
+  <div style="display: flex; width: 750px;">
+    <div style="flex: 0 0 30%; background-color: #f0f0f0;">左邊</div>
+    <div style="flex: 0 0 70%; background-color: #d0d0d0;">右邊</div>
+  </div>
+</template>
+```
+
 ```vue
 <template>
   <div style="display: flex; width: 100%;">
