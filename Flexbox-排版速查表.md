@@ -1,36 +1,5 @@
 # Flexbox 排版速查表
 
-##  基本概念：
-
-| 名稱 | 說明 |
-|---|---|
-| Flexbox | 一種 CSS 排版模式，用來控制「橫向 / 垂直」排列、對齊、間距分配 |
-| 用在 Vue 裡？ | 用在 `<template>` 的 HTML 標籤上，例如 `<div style="display: flex;">` |
-
----
-
-##  父容器屬性（控制整個 flex 排列方向與行為）
-
-| CSS 屬性 | 功能 | 常用值 | 範例 |
-|---|---|---|---|
-| `display` | 啟動 Flexbox 模式 | `flex` | `display: flex;` |
-| `flex-direction` | 主軸方向 (排列方向) | `row`, `column` | 橫排：`row`，直排：`column` |
-| `justify-content` | 主軸對齊 (橫向對齊) | `flex-start`, `center`, `space-between`, `space-around` | 左靠：`flex-start`，置中：`center` |
-| `align-items` | 交叉軸對齊 (垂直對齊) | `stretch`, `center`, `flex-start`, `flex-end` | 垂直置中：`center` |
-| `flex-wrap` | 是否換行 | `nowrap`, `wrap` | 超出是否自動換行 |
-
----
-
-## ✅ 子元素屬性（控制單個 item 的行為）
-
-| CSS 屬性 | 功能 | 常用值 | 範例 |
-|---|---|---|---|
-| `flex` | 設定彈性大小、比例、基礎寬 | `1`, `0 0 auto`, `1 1 70%` | 撐滿：`flex: 1;`，固定：`flex: 0 0 150px;` |
-| `align-self` | 單獨控制某一 item 的垂直對齊 | `center`, `flex-start`, `flex-end` | 單一 item 垂直置中：`align-self: center;` |
-| `order` | 排序順序 | 整數 | 小的先排，大的後排 |
-
----
-
 ## ✅ 常用實戰範例：
 
 ### 🎯 二欄切版（左 30%，右 70%）
@@ -69,6 +38,37 @@
   </div>
 </template>
 ```
+
+##  基本概念：
+
+| 名稱 | 說明 |
+|---|---|
+| Flexbox | 一種 CSS 排版模式，用來控制「橫向 / 垂直」排列、對齊、間距分配 |
+| 用在 Vue 裡？ | 用在 `<template>` 的 HTML 標籤上，例如 `<div style="display: flex;">` |
+
+---
+
+##  父容器屬性（控制整個 flex 排列方向與行為）
+
+| CSS 屬性 | 功能 | 常用值 | 範例 |
+|---|---|---|---|
+| `display` | 啟動 Flexbox 模式 | `flex` | `display: flex;` |
+| `flex-direction` | 主軸方向 (排列方向) | `row`, `column` | 橫排：`row`，直排：`column` |
+| `justify-content` | 主軸對齊 (橫向對齊) | `flex-start`, `center`, `space-between`, `space-around` | 左靠：`flex-start`，置中：`center` |
+| `align-items` | 交叉軸對齊 (垂直對齊) | `stretch`, `center`, `flex-start`, `flex-end` | 垂直置中：`center` |
+| `flex-wrap` | 是否換行 | `nowrap`, `wrap` | 超出是否自動換行 |
+
+---
+
+## ✅ 子元素屬性（控制單個 item 的行為）
+
+| CSS 屬性 | 功能 | 常用值 | 範例 |
+|---|---|---|---|
+| `flex` | 設定彈性大小、比例、基礎寬 | `1`, `0 0 auto`, `1 1 70%` | 撐滿：`flex: 1;`，固定：`flex: 0 0 150px;` |
+| `align-self` | 單獨控制某一 item 的垂直對齊 | `center`, `flex-start`, `flex-end` | 單一 item 垂直置中：`align-self: center;` |
+| `order` | 排序順序 | 整數 | 小的先排，大的後排 |
+
+---
 
 ---
 
