@@ -15,6 +15,10 @@
 </template>
 ```
 
+0 : 代表固定。
+
+1 : 代表彈性。
+
 ```vue
 <template>
   <div style="display: flex; width: 100%;">
