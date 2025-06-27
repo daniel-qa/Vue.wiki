@@ -1,6 +1,31 @@
 # Flexbox 排版速查表
 
-##  常用實戰範例：
+##  常用範例：
+
+### 二欄切版（左 30%，右 70%）
+
+* 最上層元件，有固定寬度下，設定下層 DOM百分比
+
+```
+<template>
+  <div style="display: flex; width: 750px;">
+    <div style="flex: 0 0 30%; background-color: #f0f0f0;">左邊</div>
+    <div style="flex: 0 0 70%; background-color: #d0d0d0;">右邊</div>
+  </div>
+</template>
+```
+
+```vue
+<template>
+  <div style="display: flex; width: 100%;">
+    <div style="flex: 0 0 30%; background-color: #f0f0f0;">左邊</div>
+    <div style="flex: 0 0 70%; background-color: #d0d0d0;">右邊</div>
+  </div>
+</template>
+```
+
+---
+##  flex 說明
 
 flex 是縮寫屬性，全名包含：
 
@@ -19,31 +44,7 @@ flex: [grow] [shrink] [basis];
 | **flex-basis**  | 初始大小 | `200px` 或 `30%` 或 `auto` | 元素的**預設大小**，類似寬度或高度 |
 
 
-### 二欄切版（左 30%，右 70%）
 
-* 最上層元件，有固定寬度下，設定下層 DOM百分比
-
-```
-<template>
-  <div style="display: flex; width: 750px;">
-    <div style="flex: 0 0 30%; background-color: #f0f0f0;">左邊</div>
-    <div style="flex: 0 0 70%; background-color: #d0d0d0;">右邊</div>
-  </div>
-</template>
-```
-
-0 : 代表固定。
-
-1 : 代表彈性。
-
-```vue
-<template>
-  <div style="display: flex; width: 100%;">
-    <div style="flex: 0 0 30%; background-color: #f0f0f0;">左邊</div>
-    <div style="flex: 0 0 70%; background-color: #d0d0d0;">右邊</div>
-  </div>
-</template>
-```
 
 ---
 
