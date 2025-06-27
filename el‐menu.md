@@ -1,5 +1,7 @@
 # el-menu
 
+![](https://github.com/daniel-qa/Vue/blob/main/PIC/%E6%B0%B4%E5%B9%B3%E9%81%B8%E5%96%AE.png?raw=true)
+
 ```
 <el-menu :default-active="activeMenu"
          mode="horizontal"
