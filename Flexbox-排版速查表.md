@@ -7,6 +7,10 @@ flex 是縮寫屬性，全名包含：
 ```
 flex-grow flex-shrink flex-basis
 ```
+參數:
+```
+flex: [grow] [shrink] [basis];
+```
 ### 二欄切版（左 30%，右 70%）
 
 * 最上層元件，有固定寬度下，設定下層 DOM百分比
