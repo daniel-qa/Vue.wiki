@@ -16,3 +16,11 @@
     <el-menu-item index="4" v-if="msgType === 'notify'">{{ t('systemConfig.pushmsg.selectByLang') }}</el-menu-item>
 </el-menu> 
 ```
+
+| 改動                      | 說明                                            |
+| ----------------------- | ------------------------------------------- |
+| `mode="horizontal"`     | 切換成橫向模式                                     |
+| 移除高度限制                | 原本那個 `style="height:63vh;"` 不適合水平選單         |
+| 可選：加背景色、底線           | 用 `background-color` 和 `border-bottom` 做分隔感 |
+| 可選：Sticky 效果            | 用 `position: sticky; top: 0;` 讓選單固定頂部         |
+| 可選：item 間距優化          | 用 CSS 微調 `.el-menu--horizontal > .el-menu-item` |
