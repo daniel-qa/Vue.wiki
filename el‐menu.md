@@ -1,6 +1,10 @@
 # el-menu
 
+* 樣式
+
 ![](https://github.com/daniel-qa/Vue/blob/main/PIC/%E6%B0%B4%E5%B9%B3%E9%81%B8%E5%96%AE.png?raw=true)
+
+* 程式
 
 ```
 <el-menu :default-active="activeMenu"
@@ -16,6 +20,8 @@
     <el-menu-item index="4" v-if="msgType === 'notify'">{{ t('systemConfig.pushmsg.selectByLang') }}</el-menu-item>
 </el-menu> 
 ```
+
+* 說明
 
 | 改動                      | 說明                                            |
 | ----------------------- | ------------------------------------------- |
