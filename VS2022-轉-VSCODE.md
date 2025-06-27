@@ -18,9 +18,9 @@ dotnet run <YourProject>.csproj
 
 **建議順序**：
 
-先啟動前端（Vue 開發伺服器，npm run serve），等 http://localhost:8080 可以正常開啟。
+**先啟動前端（Vue 開發伺服器，npm run serve）**，等 http://localhost:8080 可以正常開啟。
 
-再啟動後端（.NET Core API）。
+**再啟動後端（.NET Core API）。**
 
 ***
 
