@@ -2,6 +2,41 @@
 
 [#](https://element-plus.org/en-US/component/radio.html)
 
+
+* 間距排版範例
+
+```
+ <el-radio-group v-model="noticeForm.sender" class="compact-radio-group">
+     <el-radio label="HiTeach" size="large" border>HiTeach</el-radio>
+     <el-radio label="IES" size="large" border>IES</el-radio>
+     <el-radio label="Sokrates" size="large" border>Sokrates</el-radio>
+     <el-radio label="Auth" size="large" border>Auth</el-radio>
+     <el-radio label="Event" size="large" border>Event</el-radio>
+     <el-radio label="IES MGR" size="large" border>IES MGR</el-radio>
+     <!-- <el-radio label="HiTA" size="large" border>HiTA</el-radio> -->
+ </el-radio-group>
+```
+```
+<style scoped>
+.compact-radio-group {
+	display: flex;
+	flex-wrap: wrap; /* 要不要換行，看需求 */
+	gap: 4px 4px; /* 垂直間距 4px，水平間距 8px，可調 */
+}
+
+	.compact-radio-group .el-radio {
+		margin: 4px;
+		padding: 4px 8px; /* 控制單個 radio 的內部 padding */
+		font-size: 12px;
+	}
+</style>	
+```	
+
+
+
+
+***
+
 * **ex**
 ```
 <div style="display: flex; flex-direction: column; align-items: flex-start;background-color:white;padding-top:20px;">
