@@ -8,7 +8,7 @@ watch(teacherIds, (newList) => {
 })
 ```
 
-* 用函式 watch(() => xxx) 的方式監看表達式
+* **用函式 watch(() => xxx) 的方式監看表達式**
 
 ```
 // 監看變換挑選方式
@@ -17,7 +17,7 @@ watch(() => noticeForm.method, (newVal, oldVal) => {
 });
 ```
 ***
-* 對 ref 的支援
+* **對 ref 的支援**
 
 如果 teacherIds 是 ref，可以更進一步簡化：
 
