@@ -13,6 +13,6 @@ watch(teacherIds, (newList) => {
 ```
 // 監看變換挑選方式
 watch(() => noticeForm.method, (newVal, oldVal) => {
-    column3Items.value = []; // 清空接收名單
+    ReceiverList = []; // 清空接收名單
 });
 ```
