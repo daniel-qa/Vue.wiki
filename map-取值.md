@@ -19,8 +19,6 @@ noticeHistory.value = response.map((item) => {
             if (s.tmId) {
                 if (Array.isArray(s.tmId)) {
                     tmIds.push(...s.tmId);  // 展開陣列，逐一加入
-                } else {
-                    tmIds.push(s.tmId);    // 單一值直接加入
                 }
             }
 
