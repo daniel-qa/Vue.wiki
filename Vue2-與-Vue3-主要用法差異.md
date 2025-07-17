@@ -31,9 +31,11 @@ const increment = () => {
 </script>
 ```
 
-2. 響應式數據
-Vue 2
-javascript
+## 2. 響應式數據
+
+* **Vue 2**
+
+```
 data() {
   return {
     message: 'Hello',
@@ -43,8 +45,10 @@ data() {
     }
   }
 }
-Vue 3
-vue
+```
+* **Vue 3**
+
+```
 <script setup>
 import { ref, reactive } from 'vue'
 
@@ -54,3 +58,4 @@ const user = reactive({
   age: 30
 })
 </script>
+```
