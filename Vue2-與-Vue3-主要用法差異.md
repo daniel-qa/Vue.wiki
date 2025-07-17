@@ -1,4 +1,4 @@
-# Vue 3 Setup Script 與 Vue 2 的主要差異
+# Vue2 與 Vue3 主要用法差異
 
 ## 1. 組件定義方式
 
