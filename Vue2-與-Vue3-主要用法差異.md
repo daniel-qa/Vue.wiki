@@ -59,3 +59,24 @@ const user = reactive({
 })
 </script>
 ```
+
+## 3. 計算屬性
+
+* **Vue 2**
+```
+computed: {
+  fullName() {
+    return this.firstName + ' ' + this.lastName
+  }
+}
+```
+* Vue 3
+```
+<script setup>
+import { computed } from 'vue'
+
+const fullName = computed(() => {
+  return firstName.value + ' ' + lastName.value
+})
+</script>
+```
