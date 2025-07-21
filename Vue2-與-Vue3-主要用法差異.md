@@ -49,6 +49,25 @@ default: () => {
   return {}
 }
 ```
+如果使用箭式，可以直接使用 箭號，省去 return
+```
+props: {
+  tags: {
+    type: Array,
+    default: () => []
+  }
+}
+```
+這裡的 () => [] 是 一個箭頭函式（arrow function），
+
+而因為沒有大括號 {}，所以它是 隱式 return。
+
+它其實等同於：
+```
+default: () => {
+  return []
+}
+```
 
 
 ***
