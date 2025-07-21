@@ -123,3 +123,30 @@ export default {
 }
 </script>
 ```
+
+***
+* **render 說明**
+
+```
+render: (h, params) => {
+  return h('div', {
+    style: {
+      width: '40px',
+      height: '40px',
+      borderRadius: '50%',
+      background: '#ccc',
+      textAlign: 'center',
+      lineHeight: '40px',
+      color: '#fff'
+    }
+  }, params.row.name.substr(0, 1));
+}
+```
+
+這個 render 的確就是回傳一個虛擬 DOM 物件，用來渲染畫面上的內容（在 Vue 2 的虛擬 DOM 系統裡）。這是動態自訂內容的一種寫法。
+
+**h 是 Vue 2 中的「createElement」函數（Hyperscript function）。**
+
+建立一個 div 元素，設定樣式為圓形、有背景色、置中對齊。
+
+params.row.name.substr(0, 1) 取的是該列的名字的第一個字，顯示在圈圈裡。
