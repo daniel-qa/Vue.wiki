@@ -16,6 +16,14 @@ data：
 組件可以自由修改 data 中的值
 ```
 
+* **props: { productInfo: { ... } }**
+
+這是 Vue 2 的 props 宣告方式。
+
+這段定義了 productInfo 這個 prop，代表這個元件可以**從父元件接收到一個 productInfo 的屬性**。
+
+
+
 ***
 
 ## 1. 組件定義方式
