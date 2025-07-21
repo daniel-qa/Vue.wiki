@@ -2,6 +2,7 @@
 
 for vue2
 
+## Table
 
 ```
 <Table border :columns="tableColumns" :data="tableData" @on-select="handleSelect"></Table>
