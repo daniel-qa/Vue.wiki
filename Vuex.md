@@ -70,6 +70,10 @@ const store = new Vuex.Store({
 
 **當 mutation 被呼叫時，Vuex 會自動把這個 state 傳進去，讓你可以直接對它做操作！**
 
+
+* **getters 和 mapGetters 寫法
+
+
 ## Vuex 的基本使用範例
 
 ```
