@@ -1,5 +1,7 @@
 # Vue2 與 Vue3 主要用法差異
 
+* [Vuex](https://github.com/daniel-qa/Vue/wiki/Vuex)
+
 ## vue2 特性
 
 
