@@ -39,8 +39,31 @@ props: {
   }
 }
 ```
-***
 
+* Watch 監看
+
+```
+watch: {
+  service: {
+    deep: true,
+    immediate: true,
+    handler(n, o) {
+      if (n) {
+        this.formatData()
+      }
+    }
+  }
+}
+```
+| 屬性                | 意義                                     |
+| ----------------- | -------------------------------------- |
+| `service`         | 要監聽的資料欄位（可以是 props、data、computed）      |
+| `deep: true`      | 深層監聽（如果 `service` 是一個物件或陣列，內部屬性改變也會觸發） |
+| `immediate: true` | 立即執行 handler，一進來就觸發一次（不是等資料變動才執行）      |
+| `handler(n, o)`   | 變動時的處理函式，`n` 是新值，`o` 是舊值               |
+
+
+***
 
 
 * **props 與 data:**
