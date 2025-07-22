@@ -17,17 +17,17 @@ this.$api.serviceDriveAuth.getSchoolProduct(this.$store.state.userInfo.schoolCod
 
 **this.productData = res**	把從伺服器取得的資料響應式變數 productData，可直接用在畫面上綁定顯示
 
- 使用 prop 傳資料給子組件
+* **使用 prop 傳資料給子組件**
 
-* **service 資料的傳遞方式**
+ **service 資料的傳遞方式**
 
 從 Index.vue 到 Product.vue 的傳遞： 在 Index.vue 的模板中，可以看到 service 資料是通過 props 傳遞給 Service 組件（即 Product.vue）的：
 ```
 <Service v-if="tabName == 'service'" :service="productData.service"></Service>
 ```
-這裡，productData.service 是從 API 獲取的服務資料，**通過 :service 屬性傳遞給 Service 組件**。
+**productData.service** 是從 API 獲取的服務資料，**通過 :service 屬性傳遞給 Service 組件**。
 
-在 Product.vue 中接收： 在 Product.vue 中，**通過 props 接收這個 service 資料**：
+在 Product.vue 中，**通過 props 接收這個 service 資料**：
 
 ```
 props: {
