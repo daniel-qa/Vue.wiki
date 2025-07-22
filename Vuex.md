@@ -49,6 +49,27 @@ mutations: {
 this.$store.commit('setUserName', '小明');
 ```
 
+* state 是哪來的？
+
+當你建立一個 Vuex store，通常會這樣寫：
+
+```
+const store = new Vuex.Store({
+  state: {
+    userName: '小明',
+    age: 30
+  },
+  mutations: {
+    updateName(state, newName) {
+      // 這裡的 state 指的就是上面那個 state
+      state.userName = newName;
+    }
+  }
+});
+```
+
+**當 mutation 被呼叫時，Vuex 會自動把這個 state 傳進去，讓你可以直接對它做操作！**
+
 ## Vuex 的基本使用範例
 
 ```
