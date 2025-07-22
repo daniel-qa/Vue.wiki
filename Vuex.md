@@ -27,6 +27,28 @@ Vuex 是專為 Vue.js 應用程式設計的狀態管理库。
 | **Modules**   | 將 Vuex store 拆分成更小的、可管理的模組。                                 |
 
 
+
+* **Mutation 是什麼？**
+
+在 Vuex 中，mutation 是唯一可以「同步地」修改 state 的方式。
+
+就像是你要改資料庫裡的值，一定要透過「表單」來送出，不可以直接偷改欄位 😏。
+
+* 基本語法
+```
+mutations: {
+  setUserName(state, newName) {
+    state.userName = newName;
+  }
+}
+```
+
+用法（元件中觸發）：
+
+```
+this.$store.commit('setUserName', '小明');
+```
+
 ## Vuex 的基本使用範例
 
 ```
