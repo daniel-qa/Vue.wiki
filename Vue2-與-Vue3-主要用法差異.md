@@ -40,7 +40,7 @@ props: {
 }
 ```
 
-* Watch 監看
+* **Watch 監看**
 
 ```
 watch: {
