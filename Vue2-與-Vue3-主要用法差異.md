@@ -2,6 +2,21 @@
 
 ## vue2 特性
 
+
+* 取得 API
+
+```
+this.$api.serviceDriveAuth.getSchoolProduct(this.$store.state.userInfo.schoolCode).then(
+  res => {
+    this.productData = res
+  }
+)
+```
+
+**.then(res => { ... })**	等待 API 回應成功後，把結果 res 拿來做事（這裡是設定 productData）
+
+**this.productData = res**	把從伺服器取得的資料（通常是陣列或物件）存進元件的響應式變數 productData，可直接用在畫面上綁定顯示
+
 * **props 與 data:**
 ```
 props：
