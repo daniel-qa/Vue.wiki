@@ -3,7 +3,7 @@
 ## vue2 特性
 
 
-* 取得 API
+* **取得 API**
 
 ```
 this.$api.serviceDriveAuth.getSchoolProduct(this.$store.state.userInfo.schoolCode).then(
