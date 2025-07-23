@@ -1,5 +1,9 @@
 # Vue2 與 Vue3 主要用法差異
 
+* 先查版本
+
+**npm list vue**
+
 * [Composition API](https://github.com/daniel-qa/Vue/wiki/Composition-API)
 
 * [Vuex](https://github.com/daniel-qa/Vue/wiki/Vuex)
