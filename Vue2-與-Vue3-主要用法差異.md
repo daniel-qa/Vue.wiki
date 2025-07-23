@@ -2,7 +2,7 @@
 
 * 先查版本
 
-**npm list vue**, **package-lock.json**
+**npm list vue**, 查看 **package-lock.json**
 
 ```
 "vue": "^2.6.10"
