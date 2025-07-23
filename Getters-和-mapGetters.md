@@ -44,7 +44,7 @@ Vuex store 裡用來定義「計算屬性」的區塊。
 
 mapGetters 是 Vuex 提供的輔助函式，用來把 store 中的 getters 映射到元件的 computed 屬性。
 
-這樣你可以直接在元件中用 this.doneTodos 讀取，無須手動寫 computed。
+這樣你可以**直接在元件中用 this.doneTodos 讀取，無須手動寫 computed**。
 
 用法
 
