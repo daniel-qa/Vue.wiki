@@ -4,6 +4,17 @@
 
 **npm list vue**, **package-lock.json**
 
+```
+"vue": "^2.6.10"
+```
+這表示 **允許使用 >=2.6.10 <3.0.0 的任何版本**。
+
+然而你實際安裝的是：
+```
++-- vue@2.7.15
+```
+**這是 目前 Vue 2 的最後穩定版，也是符合 ^2.6.10 的最大可能版本，所以 npm 自動幫你升上來了。**
+
 * [Composition API](https://github.com/daniel-qa/Vue/wiki/Composition-API)
 
 * [Vuex](https://github.com/daniel-qa/Vue/wiki/Vuex)
