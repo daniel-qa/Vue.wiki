@@ -2,7 +2,7 @@
 
 * 先查版本
 
-**npm list vue**
+**npm list vue**, **package-lock.json**
 
 * [Composition API](https://github.com/daniel-qa/Vue/wiki/Composition-API)
 
