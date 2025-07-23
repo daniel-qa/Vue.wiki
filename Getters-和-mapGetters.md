@@ -8,7 +8,7 @@ getters 是 Vuex store 中的「**計算屬性（computed）**」。
 
 定義在 store 裡，回傳值可以直接在元件中拿來用。
 
-範例
+**範例**
 
 ```
 const store = new Vuex.Store({
