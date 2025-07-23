@@ -26,6 +26,20 @@ const store = new Vuex.Store({
 });
 ```
 
+**getters**
+
+Vuex store 裡用來定義「計算屬性」的區塊。
+
+**doneTodos(state)**
+
+這是定義的一個 getter 函式，名字叫 doneTodos，會收到 Vuex 的 state 當作參數。
+
+**return state.todos.filter(todo => todo.done)**
+
+從 state 裡的 todos 陣列中，篩選出 done 屬性為 true 的項目，也就是「完成的待辦事項」。
+
+
+
 * **2. mapGetters 是什麼？**
 
 mapGetters 是 Vuex 提供的輔助函式，用來把 store 中的 getters 映射到元件的 computed 屬性。
