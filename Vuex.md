@@ -27,6 +27,7 @@ Vuex 是專為 Vue.js 應用程式設計的狀態管理库。
 | **Modules**   | 將 Vuex store 拆分成更小的、可管理的模組。                                 |
 
 
+* [Getters 和 mapGetters](https://github.com/daniel-qa/Vue/wiki/Getters-%E5%92%8C-mapGetters)
 
 * **Mutation 是什麼？**
 
