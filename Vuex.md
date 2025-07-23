@@ -1,5 +1,8 @@
 # Vuex
 
+[Vuex 目錄結構](https://github.com/daniel-qa/Vue/wiki/Vuex-%E7%9B%AE%E9%8C%84%E7%B5%90%E6%A7%8B)
+
+***
 * 什麼是 Vuex？
 
 Vuex 是專為 Vue.js 應用程式設計的狀態管理库。
