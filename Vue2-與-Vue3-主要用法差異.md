@@ -2,7 +2,6 @@
 
 * [查 vue 版本](https://github.com/daniel-qa/Vue/wiki/%E6%9F%A5vue%E7%89%88%E6%9C%AC)
 
-* [Composition API](https://github.com/daniel-qa/Vue/wiki/Composition-API)
 
 * [Vuex](https://github.com/daniel-qa/Vue/wiki/Vuex)
 
@@ -222,3 +221,8 @@ const fullName = computed(() => {
 })
 </script>
 ```
+***
+
+## 參考
+
+* [Composition API](https://github.com/daniel-qa/Vue/wiki/Composition-API)
