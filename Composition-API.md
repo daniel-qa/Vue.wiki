@@ -1,5 +1,12 @@
 # Composition API
 
+* 檢查安裝必要的依賴並正確配置 Vue 2.7 的 Composition API 支援。
+``
+npm list @vue/composition-api
+```
+
+***
+
 ## 差異點：組件的註冊方式
 
 * **Vue 3 + <script setup>**
