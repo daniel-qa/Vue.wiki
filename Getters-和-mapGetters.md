@@ -1,1 +1,45 @@
 # Getters 和 mapGetters
+
+* **1. getters 是什麼？**
+
+getters 是 Vuex store 中的「計算屬性（computed）」。
+
+它讓你從 state 派生出新的資料，比如過濾列表、計算總數、格式化資料等。
+
+定義在 store 裡，回傳值可以直接在元件中拿來用。
+
+範例
+
+```
+const store = new Vuex.Store({
+  state: {
+    todos: [
+      { id: 1, done: true },
+      { id: 2, done: false }
+    ]
+  },
+  getters: {
+    doneTodos(state) {
+      return state.todos.filter(todo => todo.done);
+    }
+  }
+});
+```
+
+* **2. mapGetters 是什麼？**
+
+mapGetters 是 Vuex 提供的輔助函式，用來把 store 中的 getters 映射到元件的 computed 屬性。
+
+這樣你可以直接在元件中用 this.doneTodos 讀取，無須手動寫 computed。
+
+用法
+
+```
+import { mapGetters } from 'vuex';
+
+export default {
+  computed: {
+    ...mapGetters(['doneTodos'])
+  }
+};
+```
