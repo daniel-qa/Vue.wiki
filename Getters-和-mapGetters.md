@@ -36,7 +36,7 @@ Vuex store 裡用來定義「計算屬性」的區塊。
 
 **return state.todos.filter(todo => todo.done)**
 
-從 state 裡的 todos 陣列中，篩選出 done 屬性為 true 的項目，也就是「完成的待辦事項」。
+**從 state 裡的 todos 陣列中，篩選出 done 屬性為 true 的項目，也就是「完成的待辦事項」。**
 
 
 
