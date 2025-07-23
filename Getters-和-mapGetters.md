@@ -2,9 +2,9 @@
 
 * **1. getters 是什麼？**
 
-getters 是 Vuex store 中的「計算屬性（computed）」。
+getters 是 Vuex store 中的「**計算屬性（computed）**」。
 
-它讓你從 state 派生出新的資料，比如過濾列表、計算總數、格式化資料等。
+它讓你**從 state 派生出新的資料，比如過濾列表、計算總數、格式化資料等**。
 
 定義在 store 裡，回傳值可以直接在元件中拿來用。
 
