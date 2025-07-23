@@ -53,6 +53,26 @@ export default defineComponent({
 
 **Vue 2.7：「還是得乖乖手動來」**
 
+要使用 return
+
+```
+// 返回要在模板中使用的數據和方法
+return {
+  message,      
+  updateMessage
+}
+```
+
+**在 setup()**
+
+**函數內部定義的變數和函數默認是私有的，模板無法訪問**
+
+**只有通過 return 返回的數據和方法才能在模板中使用（如 {{ message }} 或 @click="updateMessage"）**
+
+* 封裝性更好：
+
+這種設計允許您在 setup() 中定義一些輔助變數或函數，但不必全部暴露給模板
+
 ***
 
 * 在 Vue 2.7 版本
