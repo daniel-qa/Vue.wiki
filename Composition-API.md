@@ -2,7 +2,7 @@
 
 ## 差異點：組件的註冊方式
 
-* Vue 3 + <script setup>
+* **Vue 3 + <script setup>**
 
 引入元件時，就自動完成註冊
 
@@ -21,7 +21,7 @@ import MyButton from './MyButton.vue'
 </template>
 ```
 
-* Vue 2.7 + Composition API
+* **Vue 2.7 + Composition API**
 
 **雖然支援 Composition API，但仍是基於 Vue 2 的元件架構**
 
