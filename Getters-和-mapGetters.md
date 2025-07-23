@@ -1,5 +1,12 @@
 # Getters 和 mapGetters
 
+```
+this.$store.getters.doneTodos
+```
+**直接拿到已完成的待辦清單。**
+
+***
+
 * **1. getters 是什麼？**
 
 getters 是 Vuex store 中的「**計算屬性（computed）**」。
