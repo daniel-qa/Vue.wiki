@@ -1,19 +1,6 @@
 # Vue2 與 Vue3 主要用法差異
 
-* 先查版本
-
-**npm list vue**, 查看 **package-lock.json**
-
-```
-"vue": "^2.6.10"
-```
-這表示 **允許使用 >=2.6.10 <3.0.0 的任何版本**。
-
-然而你實際安裝的是：
-```
-+-- vue@2.7.15
-```
-**這是 目前 Vue 2 的最後穩定版，也是符合 ^2.6.10 的最大可能版本，所以 npm 自動幫你升上來了。**
+* [查 vue 版本](https://github.com/daniel-qa/Vue/wiki/%E6%9F%A5vue%E7%89%88%E6%9C%AC)
 
 * [Composition API](https://github.com/daniel-qa/Vue/wiki/Composition-API)
 
