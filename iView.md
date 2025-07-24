@@ -2,6 +2,18 @@
 
 for vue2
 
+
+##  iView 訊息通知
+
+屬於 浮動式 toast / alert 訊息，會短暫顯示在畫面右上角或指定位置
+
+```
+this.$Message.info('資訊訊息');
+this.$Message.success('成功訊息');
+this.$Message.error('錯誤訊息');
+this.$Message.warning('警告訊息');
+```
+
 ## Table
 
 ```
