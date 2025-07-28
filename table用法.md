@@ -44,5 +44,4 @@ selectTeachers(selections) {
   this.$emit('on-selection-change', selections)
 }
 ```
-將勾選的教師保存到 selectedTeachers 陣列中
-**觸發 on-selection-change 事件，將勾選資料傳遞給父組件**
+**將勾選的教師保存到 selectedTeachers 陣列中**，**觸發 on-selection-change 事件，將勾選資料傳遞給父組件**
