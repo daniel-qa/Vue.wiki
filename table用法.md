@@ -20,3 +20,18 @@ table用法
 
 **@on-selection-change="selectTeachers"** 監聽勾選變更事件
 
+
+**表格列定義：**
+```
+tableColumns() {
+  return [
+    {
+      type: 'selection',
+      width: 60,
+      align: 'center'
+    },
+    // 其他列定義...
+  ]
+}
+type: 'selection' 創建勾選框列
+```
