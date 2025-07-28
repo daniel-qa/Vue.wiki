@@ -45,3 +45,10 @@ selectTeachers(selections) {
 }
 ```
 **將勾選的教師保存到 selectedTeachers 陣列中**，**觸發 on-selection-change 事件，將勾選資料傳遞給父組件**
+
+
+在組件的 data 選項中定義 selectedTeachers 
+```
+selectedTeachers: [],      // 左側已選的教師
+rightSelectedTeachers: [], // 右側已選教師
+```
