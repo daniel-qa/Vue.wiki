@@ -8,7 +8,7 @@ table用法
 
 * 在 TeacherList.vue 中的實現
 
-表格勾選功能：
+## 1 . 表格勾選功能：
 
 ```
 <Table stripe ref="selection" :columns="tableColumns" :data="tableDataShow" @on-selection-change="selectTeachers" :height="380">
@@ -21,7 +21,8 @@ table用法
 **@on-selection-change="selectTeachers"** 監聽勾選變更事件
 
 
-**表格列定義：**
+## 2 表格列定義：
+
 ```
 tableColumns() {
   return [
@@ -36,7 +37,7 @@ tableColumns() {
 type: 'selection' 創建勾選框列
 ```
 
-**勾選事件處理：**
+## 3 勾選事件處理：
 
 ```
 selectTeachers(selections) {
@@ -52,3 +53,14 @@ selectTeachers(selections) {
 selectedTeachers: [],      // 左側已選的教師
 rightSelectedTeachers: [], // 右側已選教師
 ```
+
+## 4 已選教師顯示：
+
+```<div class="selected-teachers" v-if="selectedTeachers.length > 0">
+  <Tag v-for="teacher in selectedTeachers" :key="teacher.id" closable @on-close="removeSelectedTeacher(teacher)">
+    {{getNameText(teacher)}}
+  </Tag>
+</div>
+```
+使用 Tag 組件顯示已選教師
+支援點擊關閉按鈕移除已選教師
