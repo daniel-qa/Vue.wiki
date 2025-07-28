@@ -13,3 +13,9 @@ table用法
 ```
 <Table stripe ref="selection" :columns="tableColumns" :data="tableDataShow" @on-selection-change="selectTeachers" :height="380">
 ```
+
+使用 **View Design (iView) 的 Table 組件**
+
+**:columns="tableColumns"** 定義表格列，其中包含 **type: 'selection' 的列來啟用勾選功能**
+
+@on-selection-change="selectTeachers" 監聽勾選變更事件
