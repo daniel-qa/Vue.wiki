@@ -2,6 +2,7 @@
 
 * [查 vue 版本](https://github.com/daniel-qa/Vue/wiki/%E6%9F%A5vue%E7%89%88%E6%9C%AC)
 
+* [table用法](https://github.com/daniel-qa/Vue/wiki/table%E7%94%A8%E6%B3%95)
 
 * [Vuex](https://github.com/daniel-qa/Vue/wiki/Vuex)
 
