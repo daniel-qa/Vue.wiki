@@ -1,5 +1,8 @@
 # gitignore 的用法
 
+
+.gitignore 只管“未追踪”，对已追踪文件不起作用。
+
 ### appsettings.Development.json，應不應該加入 git?
 
 appsettings.Development.json 理論上不應該加入 Git，這是 .NET 項目中很典型的「開發機專用設定檔」，應該只存在於本地電腦。
