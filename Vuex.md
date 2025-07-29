@@ -2,6 +2,25 @@
 
 **Vuex 提供了資料抽象隔離，和 API 操作的抽象，使組件可以專注於 UI 邏輯，而不需要關心資料如何獲取和更新。**
 
+
+* Vuex Store 使用範例
+
+先用 computed 的 mapGetters 從 Vuex store 中取得資料，同樣在 computed，用陣列組組成所需要資料
+
+```
+computed: {
+  ...mapGetters({
+    teacherJoin: 'user/getTeacherJoined',  // 取得已加入此學校的使用者
+```
+
+```
+computed: {
+ teachers() {
+   let data = []
+   data.push(...this.teacherJoin)
+```
+
+
 ***
 
 
