@@ -1,5 +1,10 @@
 # Vuex
 
+**Vuex 提供了資料抽象隔離，和 API 操作的抽象，使組件可以專注於 UI 邏輯，而不需要關心資料如何獲取和更新。**
+
+***
+
+
 * [Vuex 目錄結構](https://github.com/daniel-qa/Vue/wiki/Vuex-%E7%9B%AE%E9%8C%84%E7%B5%90%E6%A7%8B)
 
 ***
