@@ -6,6 +6,9 @@
 
 * [Vuex](https://github.com/daniel-qa/Vue/wiki/Vuex)
 
+
+* Vue 2 模板必須「只有一個根元素」，Vue 3 已經支援所謂的 Fragments（片段），也就是可以在 < template> 中寫多個平行的元素，不再需要硬包一層 div。
+
 ## vue2 特性
 
 
