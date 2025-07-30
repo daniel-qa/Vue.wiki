@@ -1,0 +1,1 @@
+Wireframe、Mockup、Prototype這三個詞，雖然都跟「畫面」有關，但其實各自負責的階段與目的卻不相同
