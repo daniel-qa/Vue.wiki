@@ -34,3 +34,7 @@ Wireframe、Mockup、Prototype這三個詞，雖然都跟「畫面」有關，�
 ### 總結
 
 **簡單來說，Wireframe 解決的是系統脈絡，Mockup 呈現的是外觀，而 Prototype 則用來模擬操作流程**
+
+***
+
+繪製Wireframe並不是堆疊 UI 元素，更重要的是背後能站得住腳的操作流程。
