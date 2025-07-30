@@ -2,6 +2,28 @@
 
 for vue2
 
+## Radion Button
+
+```
+<template>
+    <RadioGroup v-model="animal">
+        <Radio label="金斑蝶"></Radio>
+        <Radio label="爪哇犀牛"></Radio>
+        <Radio label="印度黑羚"></Radio>
+    </RadioGroup>
+</template>
+<script>
+    export default {
+        data () {
+            return {
+                phone: 'apple',
+                animal: '爪哇犀牛'
+            }
+        }
+    }
+</script>
+```
+
 
 ##  iView 訊息通知
 
