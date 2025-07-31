@@ -38,6 +38,24 @@ this.$Message.warning('警告訊息');
 
 ## Table
 
+* **_disabled: true**
+
+當 iView Table 元件在渲染每一行 (row) 時，它會檢查綁定到這一行的那筆資料物件。
+
+  **如果那筆資料物件含有 `_disabled: true` 這個屬性，那麼 Table 元件就會把這一行最前面的複選框 (checkbox) 渲染為禁用狀態。**    
+
+  所以，用「唯讀」來形容這個複選框的狀態是很貼切的：
+
+   * 你看得到它 (通常會以灰化的外觀呈現)。
+
+   * 你無法與它互動 (無法點擊勾選或取消勾選)。
+
+  這個機制是逐行獨立判斷的。這也意味著你可以只讓列表中的某幾行被禁用，只要為對應的資料物件加上 _disabled: true
+
+  即可。在我們的案例中，我們是為所有行都加上了這個屬性，從而達成了整個列表的勾選功能都被禁用的效果。
+
+***
+
 ```
 <Table border :columns="tableColumns" :data="tableData" @on-select="handleSelect"></Table>
 ```
