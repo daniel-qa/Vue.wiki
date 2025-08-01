@@ -1,6 +1,20 @@
 table用法
 
 
+## 表頭保留空白 (renderHeader)
+
+如果你真的不想渲染任何表頭內容，也不想顯示符號或空白區塊，應該這樣寫：
+```
+{
+  slot: 'picture',
+  width: 70,
+  align: 'center',
+  key: 'picture',
+  renderHeader: () => ''
+}
+```
+這樣可以 完全控制表頭渲染邏輯，也避免 UI 框架偷偷幫你補上內容。
+
 
 ## :min="0" 的功能
 
