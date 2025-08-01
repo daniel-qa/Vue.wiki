@@ -1,6 +1,25 @@
 table用法
 
 
+## 插槽的使用方法
+
+```
+<template #spaceShare="{ row, index }">
+  第 {{ index + 1 }} 行：{{ row.spaceUsed }} GB
+</template>
+```
+
+row 代表的是每一筆紀錄
+
+```
+  <!---手動輸入空間欄位-->
+  <template slot-scope="{ row }" slot="spaceShare">
+    <InputNumber :min="0" placeholder="-" v-model="row.size" @on-change="handleSetSpace($event,row)" /> GB
+  </template>
+</Table>
+```
+
+
 ## 名單，鉤選的功能
 
 
