@@ -1,3 +1,9 @@
+
+* 系統提示（透過 GEMINI.md）以及適用於個人和團隊的設定功能
+
+
+
+***
 Gemini CLI 指令
 
 * /restore
