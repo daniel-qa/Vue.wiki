@@ -1,6 +1,8 @@
 table用法
 
 
+## [Table寬度滿版設定](https://github.com/daniel-qa/Vue/wiki/Table%E5%AF%AC%E5%BA%A6%E6%BB%BF%E7%89%88%E8%A8%AD%E5%AE%9A)
+
 ## 表頭保留空白 (renderHeader)
 
 如果你真的不想渲染任何表頭內容，也不想顯示符號或空白區塊，應該這樣寫：
