@@ -2,6 +2,23 @@
 
 for vue2
 
+## Tooltip
+
+```
+<Tooltip>
+  <!-- 這裡是觸發 Tooltip 的區塊，也就是“表格中會看到的內容” -->
+  <span class="product-name">HiTeach 配額授權管理 (1)</span>
+
+  <!-- 這裡才是 Tooltip 彈出來的內容 -->
+  <div slot="content">我是 Tooltip 的內容</div>
+</Tooltip>
+```
+Vue 渲染這個元件時，會把 < span class="product-name">... 放在 DOM 中，
+
+而 < div slot="content"> 是 Tooltip 彈出的內容，預設隱藏，只有觸發時才顯示。
+
+
+
 
 ## :transfer="true"
 
