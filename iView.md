@@ -6,11 +6,11 @@ for vue2
 ## :transfer="true"
 
 
-這是 View UI（原 iView）中的 Tooltip 等彈出元件 提供的一個屬性，用來控制 是否將該元件的內容渲染到 <body> 外層。
+**這是 View UI（原 iView）中的 Tooltip 等彈出元件 提供的一個屬性，用來控制 是否將該元件的內容渲染到 < body> 外層**。
 
 * 中文解釋：
 
-**transfer（傳送）：**字面意思是「把內容傳送走」。
+**transfer**（傳送）：字面意思是「**把內容傳送走」**。
 
 :transfer="true" 的意思是：
 
