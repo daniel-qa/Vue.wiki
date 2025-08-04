@@ -8,7 +8,7 @@ z-index 控制的是「元素在畫面上的堆疊順序」。
 
 數字越大，元素顯示得越上層。
 
-只有在元素有設定 **position（如 absolute, relative 等）**時才有效。
+只有在元素有設定 **position**（如 **absolute, relative** 等）時才有效。
 
 * 基本範例：
 
