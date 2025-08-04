@@ -13,9 +13,9 @@ for vue2
   <div slot="content">我是 Tooltip 的內容</div>
 </Tooltip>
 ```
-Vue 渲染這個元件時，會把 < span class="product-name">... 放在 DOM 中，
+Vue 渲染這個元件時，**會把 < span class="product-name">... 放在 DOM 中**，
 
-而 < div slot="content"> 是 Tooltip 彈出的內容，預設隱藏，只有觸發時才顯示。
+而 **< div slot="content"> 是 Tooltip 彈出的內容，預設隱藏，只有觸發時才顯示**。
 
 
 
