@@ -2,6 +2,22 @@
 
 for vue2
 
+
+## :transfer="true"
+
+
+這是 View UI（原 iView）中的 Tooltip 等彈出元件 提供的一個屬性，用來控制 是否將該元件的內容渲染到 <body> 外層。
+
+* 中文解釋：
+
+**transfer（傳送）：**字面意思是「把內容傳送走」。
+
+:transfer="true" 的意思是：
+
+**將這個 Tooltip 元件的 DOM 節點，從原來的父層 DOM 結構中「搬出來」，掛到整個頁面的 <body> 下方。**
+
+**這樣就可以避開父層設定的 overflow: hidden、position: relative 等限制，讓 Tooltip 不會被遮或切斷。**
+
 ## z-index
 
 z-index 控制的是「元素在畫面上的堆疊順序」。
