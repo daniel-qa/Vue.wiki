@@ -1,6 +1,6 @@
 Web Icon
 
-* chevron-up
+* **chevron-up**
 
 ![](https://www.svgrepo.com/show/522373/chevron-up.svg)
 
