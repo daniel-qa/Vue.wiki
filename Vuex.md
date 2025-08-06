@@ -2,6 +2,22 @@
 
 **Vuex 提供了資料抽象隔離，和 API 操作的抽象，使組件可以專注於 UI 邏輯，而不需要關心資料如何獲取和更新。**
 
+***
+
+```
+this.$store.dispatch('user/getSchoolTeacher')
+```
+
+**this.$store** 指的是  ClientApp\src\store\module\user.js 的  **ClientApp\src\store** 資料夾
+
+**user** 代表的是 **user.js**
+
+
+**getSchoolTeacher** 則是實際使用的 function 名稱
+
+**在 store 的 module 下面的 user.js 的 user 是要引用的名稱( 在 getSchoolTeacher 函式前的前綴)**
+
+***
 
 * Vuex Store 使用範例
 
