@@ -2,7 +2,7 @@
 
 **Vuex 提供了資料抽象隔離，和 API 操作的抽象，使組件可以專注於 UI 邏輯，而不需要關心資料如何獲取和更新。**
 
-p.s  Vuex 是在 src/stroe 資料夾下, /src/api 是直接封裝 api，不是 Vuex 
+p.s  Vuex 是在 src/stroe 資料夾下, /src/api 是純粹的 API 呼叫，不涉及狀態管理
 
 ***
 * **ex**
