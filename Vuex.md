@@ -3,7 +3,7 @@
 **Vuex 提供了資料抽象隔離，和 API 操作的抽象，使組件可以專注於 UI 邏輯，而不需要關心資料如何獲取和更新。**
 
 ***
-
+* **ex**
 ```
 this.$store.dispatch('user/getSchoolTeacher')
 ```
