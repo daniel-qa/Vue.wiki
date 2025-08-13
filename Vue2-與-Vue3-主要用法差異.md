@@ -9,6 +9,25 @@
 
 * Vue 2 模板必須「只有一個根元素」，Vue 3 已經支援所謂的 Fragments（片段），也就是可以在 < template> 中寫多個平行的元素，不再需要硬包一層 div。
 
+* **傳遞 object 的方式**
+
+將 selectedProductData 往下傳
+
+```
+<HiTeachQuotaOverview v-else-if="showAuthOverview" :productData="selectedProductData" @back-to-index="backToIndex" style="width: 100%; height: 100vh;" />
+```
+
+接收 productData
+```
+props: {
+    productData: {
+      type: Object,
+      default: () => ({})
+    }
+  },
+```
+
+
 ## vue2 特性
 
 
