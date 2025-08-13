@@ -14,7 +14,7 @@
 將 selectedProductData 往下傳
 
 ```
-<HiTeachQuotaOverview v-else-if="showAuthOverview" :productData="selectedProductData" />
+<HiTeachQuotaOverview :productData="selectedProductData" />
 ```
 
 接收 productData
