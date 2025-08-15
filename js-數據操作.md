@@ -1,7 +1,8 @@
 # js 數據操作
 
-
 [#](https://developer.mozilla.org/zh-TW/docs/Web/JavaScript/Guide)
+
+## [Object](https://github.com/daniel-qa/Vue/wiki/Object)
 
 ## [Ref Object 的複製](https://github.com/daniel-qa/Vue/wiki/ref-%E7%9A%84%E8%A4%87%E8%A3%BD)
 
@@ -19,7 +20,6 @@
 
 ## [Array](https://github.com/daniel-qa/Vue/wiki/Array) 
 
-## [Object](https://github.com/daniel-qa/Vue/wiki/Object)
 
 
 ## [js Loop: For Of](https://github.com/daniel-qa/Vue/wiki/js-%E7%9A%84-For_Of)
