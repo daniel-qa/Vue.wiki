@@ -1,5 +1,23 @@
 # Object
 
+* **Object.keys(obj)**
+
+```
+Object.keys(service.aprule)[0]
+```
+
+Object.keys(...) 會回傳陣列
+
+
+[0] 代表取這個陣列的第一個元素，也就是「第一個 key」
+
+例子：
+
+```
+const firstKey = Object.keys(aprule)[0]
+console.log(firstKey) // "ezs"
+```
+
 
 * 範例: 不為空值，再加入資料
 
