@@ -1,5 +1,11 @@
 # Object
 
+* 取得 ojbect 長度
+
+```
+Object.keys(aprule).length
+```
+
 * **Object.keys(obj)**
 
 ```
