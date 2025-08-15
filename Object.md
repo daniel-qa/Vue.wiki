@@ -13,10 +13,31 @@ Object.keys(...) 會回傳陣列
 
 例子：
 
+如果你只需要 第一個 key，並且希望它是陣列形式，就可以直接這樣做：
+
 ```
-const firstKey = Object.keys(aprule)[0]
-console.log(firstKey) // "ezs"
+if (service?.aprule && typeof service.aprule === 'object') {
+    const firstKeyArray = [Object.keys(service.aprule)[0]] // 取得第一個 key，包成陣列
+    return firstKeyArray
+}
+return []
 ```
+說明：
+
+**Object.keys(service.aprule)[0] → 取第一個 key（字串）**
+
+**[ ... ] → 包成陣列**
+
+如果 aprule 是空物件或不存在，回傳空陣列 []，避免報錯
+
+這樣回傳結果就是：
+
+```
+["ezs"] // 如果第一個 key 是 "ezs"
+```
+
+
+完全符合你說的「key 陣列就好」的需求。
 
 
 * 範例: 不為空值，再加入資料
