@@ -8,6 +8,13 @@ Object.keys(aprule).length
 
 * **Object.keys(obj)**
 
+取得所有 key
+
+```
+const allKeysArray = Object.keys(service.aprule)
+return allKeysArray
+```
+取得第一個 key
 ```
 Object.keys(service.aprule)[0]
 ```
@@ -26,25 +33,10 @@ if (service?.aprule && typeof service.aprule === 'object') {
     const firstKeyArray = [Object.keys(service.aprule)[0]] // 取得第一個 key，包成陣列
     return firstKeyArray
 }
-return []
 ```
 說明：
 
 **Object.keys(service.aprule)[0] → 取第一個 key（字串）**
-
-**[ ... ] → 包成陣列**
-
-如果 aprule 是空物件或不存在，回傳空陣列 []，避免報錯
-
-這樣回傳結果就是：
-
-```
-["ezs"] // 如果第一個 key 是 "ezs"
-```
-
-
-完全符合你說的「key 陣列就好」的需求。
-
 
 * **範例: 不為空值，再加入資料**
 
