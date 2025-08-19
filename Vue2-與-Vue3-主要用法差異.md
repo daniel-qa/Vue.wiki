@@ -1,5 +1,7 @@
 # Vue2 與 Vue3 主要用法差異
 
+* [Vue 生命周期與 async/await](https://github.com/daniel-qa/Vue/wiki/Vue-%E7%94%9F%E5%91%BD%E5%91%A8%E6%9C%9F%E8%88%87-async-await)
+
 * [查 vue 版本](https://github.com/daniel-qa/Vue/wiki/%E6%9F%A5vue%E7%89%88%E6%9C%AC)
 
 * [table用法](https://github.com/daniel-qa/Vue/wiki/table%E7%94%A8%E6%B3%95)
