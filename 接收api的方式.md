@@ -23,3 +23,31 @@ async updateHiTeachQuotaProduct() {
     }
 }
 ```
+
+### 3. 如果需要錯誤處理：
+
+
+```
+// 使用 .catch()
+this.getTeacherCount(serviceId)
+    .then(count => {
+        this.assignedTeacherCount = count;
+    })
+    .catch(error => {
+        console.error('發生錯誤:', error);
+    });
+
+// 或使用 async/await 的 try/catch
+async updateHiTeachQuotaProduct() {
+    try {
+        if (serviceId) {
+            this.assignedTeacherCount = await this.getTeacherCount(serviceId);
+        }
+    } catch (error) {
+        console.error('發生錯誤:', error);
+    }
+}
+```
+**建議使用 async/await 寫法，因為它更簡潔易讀，特別是在處理多個異步操作時。**
+
+
