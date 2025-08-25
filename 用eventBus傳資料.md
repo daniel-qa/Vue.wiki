@@ -1,12 +1,13 @@
 用eventBus傳資料
 
-
+* event 傳資料
 ```
 // 將 teachersQuotaData 通過 EventBus 傳遞給 HiTeachQuotaOverview.vue
    if (this.$EventBus) {
           this.$EventBus.$emit('update-teachers-quota-data', this.teachersQuotaData);
    }
 ```
+* 監聽 event 收資料
 
 ```
 // 監聽 EventBus 事件，接收從 Product.vue 傳來的 teachersQuotaData
