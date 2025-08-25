@@ -1,5 +1,8 @@
  Vue2 與 Vue3 主要用法差異
 
+
+* [Vue2子元件調用父元件函式](https://github.com/daniel-qa/Vue/wiki/Vue2%E5%AD%90%E5%85%83%E4%BB%B6%E8%AA%BF%E7%94%A8%E7%88%B6%E5%85%83%E4%BB%B6%E5%87%BD%E5%BC%8F)
+
 * [Vue 響應式 & 更新機制](https://github.com/daniel-qa/Vue/wiki/Vue-%E9%9F%BF%E6%87%89%E5%BC%8F-&-%E6%9B%B4%E6%96%B0%E6%A9%9F%E5%88%B6)
 
 * [接收api的方式](https://github.com/daniel-qa/Vue/wiki/%E6%8E%A5%E6%94%B6api%E7%9A%84%E6%96%B9%E5%BC%8F)
