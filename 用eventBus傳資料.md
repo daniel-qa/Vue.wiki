@@ -7,3 +7,18 @@
           this.$EventBus.$emit('update-teachers-quota-data', this.teachersQuotaData);
    }
 ```
+
+```
+// 監聽 EventBus 事件，接收從 Product.vue 傳來的 teachersQuotaData
+    if (this.$EventBus) {
+      this.$EventBus.$on('update-teachers-quota-data', (data) => {
+        console.log('接收到 teachersQuotaData:', data);
+        this.quotaData = data;
+      });
+    }
+    
+    // 如果沒有 quotaData，則呼叫 API 獲取
+    if (!this.quotaData) {
+      this.getTeachersQuota(); // 取得授權服務(service), 和授權教師(techers)
+    }
+```
