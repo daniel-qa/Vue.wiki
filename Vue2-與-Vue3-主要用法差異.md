@@ -1,5 +1,6 @@
  Vue2 與 Vue3 主要用法差異
 
+* [用eventBus傳資料](https://github.com/daniel-qa/Vue/wiki/%E7%94%A8eventBus%E5%82%B3%E8%B3%87%E6%96%99)
 
 * [Vue2子元件調用父元件函式](https://github.com/daniel-qa/Vue/wiki/Vue2%E5%AD%90%E5%85%83%E4%BB%B6%E8%AA%BF%E7%94%A8%E7%88%B6%E5%85%83%E4%BB%B6%E5%87%BD%E5%BC%8F)
 
