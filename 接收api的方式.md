@@ -44,7 +44,7 @@ getQuotaData() {
     })
 },
 ```
-
+resolve(res) 的作用是將 API 請求回傳的資料 (res) 傳遞出去，讓外面調用這個函式的 .then() 區塊能夠接收到這些資料並進行後續處理。
 
 
 ### 2 .使用 async/await 寫法（更簡潔）：
