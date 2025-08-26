@@ -11,6 +11,42 @@ this.getTeacherCount(serviceId).then(count => {
 });
 ```
 
+ex2
+```
+this.getQuotaData().then(res => {
+  this.quotaData = res;
+  console.log('配額授權資料載入完成:', res)
+})
+```
+```
+// 取得HiTeach 配額授權資料 (service,Teachers)
+getQuotaData() {
+    return new Promise((resolve, reject) => {
+
+        // 使用固定參數取得全部授權資料
+        const params = {
+            schoolId: this.$store.state.userInfo?.schoolCode, // 使用系統固定的學校ID
+            prodCode: 'xxxxxx'           // 固定產品代碼
+        }
+
+        // 使用 API 獲取教師配額及空間一覽
+        this.$api.serviceDriveAuth.getTeachersQuota(params).then(
+            res => {
+                resolve(res)
+            }
+        ).catch(err => {
+            console.error('獲取授權一覽名單失敗:', err)
+            this.$Message.error('獲取授權一覽名單失敗')
+            reject(err)
+        }).finally(() => {
+            //this.isLoading = false
+        })
+    })
+},
+```
+
+
+
 ### 2 .使用 async/await 寫法（更簡潔）：
 
 直接用 await, 在函式前面加上 await
