@@ -46,6 +46,15 @@ getQuotaData() {
 ```
 resolve(res) 的作用是將 API 請求回傳的資料 (res) 傳遞出去，讓外面調用這個函式的 .then() 區塊能夠接收到這些資料並進行後續處理。
 
+**resolve(res) 沒有「回傳」實際的資料，它是把資料傳遞出去。這是一個重要的區別。**
+
+```
+this.getQuotaData().then(data => {
+  // 這裡的 data 才是實際的資料
+  this.quotaData = data
+})
+```
+
 
 ### 2 .使用 async/await 寫法（更簡潔）：
 
