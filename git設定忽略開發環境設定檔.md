@@ -59,6 +59,19 @@ git update-index --skip-worktree ClientApp/src/store/module/config.js
 
 🔍 (方法二)的檢查狀態
 
+
+用 findstr（CMD 原生可用）
+```
+git ls-files -v | findstr "appsettings.Development.json"
+git ls-files -v | findstr "ClientApp/src/store/module/config.js"
+```
+
+結果會看到開頭的字母：
+
+S → skip-worktree
+
+H → normal tracked file
+
 要確認是否已經成功設為 skip-worktree：
 
 ```
