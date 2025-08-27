@@ -16,8 +16,28 @@ git update-index --assume-unchanged appsettings.Development.json
 
 **push/pull 完全不會影響 repo 上的 appsettings.Development.json。**
 
-
-
 ⚠️ 缺點：
 
 如果團隊真的更新了 repo 裡的 appsettings.Development.json，你 pull 下來也不會更新到（因為你本機已經被標記忽略）。
+
+
+## 解法 2：skip-worktree（進階忽略）
+
+```
+git update-index --skip-worktree appsettings.Development.json
+```
+
+
+差異：
+
+**assume-unchanged 是「效能優化」用的，有時候 Git 還是會檢查。**
+
+**skip-worktree 更適合用在「配置檔案」，意思是「這個檔案我本機有客製化，不要管它」。**
+
+👉 推薦你用這個。
+
+**要恢復追蹤只要：**
+
+```
+git update-index --no-skip-worktree appsettings.Development.json
+```
