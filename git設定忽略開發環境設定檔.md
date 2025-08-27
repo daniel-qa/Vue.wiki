@@ -28,7 +28,7 @@ git update-index --skip-worktree appsettings.Development.json
 ```
 
 
-差異：
+* 差異：
 
 **assume-unchanged 是「效能優化」用的，有時候 Git 還是會檢查。**
 
