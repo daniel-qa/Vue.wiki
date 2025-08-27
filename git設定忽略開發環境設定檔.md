@@ -50,7 +50,12 @@ appsettings.Development.json            //後端
 ClientApp\src\store\module\config.js    //前端
 ```
 
+* 指令
 
+```
+git update-index --skip-worktree appsettings.Development.json
+git update-index --skip-worktree ClientApp/src/store/module/config.js
+```
 
 🔍 (方法二)的檢查狀態
 
