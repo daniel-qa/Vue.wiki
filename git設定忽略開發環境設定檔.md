@@ -1,5 +1,14 @@
 git設定忽略開發環境設定檔
 
+儘量使用小範圍的 pull 和 push (指定檔案或資料夾)
+
+pull 會覆蓋開發設定檔，所以要保留一分，在 pull 完後，再覆蓋回來
+
+方法二，只能讓你的 push 不影響 Rep，但無法影響 Pull
+
+p.s ignore 只對未 track 的檔案有效，已經 commit 過(Track)的檔案，無影響
+
+***
 
 ## 解法 1：assume-unchanged（本機忽略變動）
 
