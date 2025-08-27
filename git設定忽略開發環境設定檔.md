@@ -8,6 +8,8 @@ pull 會覆蓋開發設定檔，所以要保留一分，在 pull 完後，再覆
 
 p.s ignore 只對未 track 的檔案有效，已經 commit 過(Track)的檔案，ignor 設定無作用
 
+方法一，在切換 Rep時，會失效，也不是很推薦
+
 ***
 
 ## 解法 1：assume-unchanged（本機忽略變動）
