@@ -6,7 +6,7 @@ pull 會覆蓋開發設定檔，所以要保留一分，在 pull 完後，再覆
 
 方法二，只能讓你的 push 不影響 Rep，但無法影響 Pull
 
-p.s ignore 只對未 track 的檔案有效，已經 commit 過(Track)的檔案，無影響
+p.s ignore 只對未 track 的檔案有效，已經 commit 過(Track)的檔案，ignor 設定無作用
 
 ***
 
