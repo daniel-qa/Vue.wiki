@@ -41,3 +41,11 @@ git update-index --skip-worktree appsettings.Development.json
 ```
 git update-index --no-skip-worktree appsettings.Development.json
 ```
+
+
+一前會設定前端和後端的設定檔
+
+```
+appsettings.Development.json            //後端  
+ClientApp\src\store\module\config.js    //前端
+```
