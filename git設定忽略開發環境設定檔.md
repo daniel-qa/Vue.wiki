@@ -49,3 +49,21 @@ git update-index --no-skip-worktree appsettings.Development.json
 appsettings.Development.json            //後端  
 ClientApp\src\store\module\config.js    //前端
 ```
+
+
+
+🔍 (方法二)的檢查狀態
+
+要確認是否已經成功設為 skip-worktree：
+
+```
+git ls-files -v | grep "appsettings.Development.json"
+git ls-files -v | grep "ClientApp/src/store/module/config.js"
+```
+
+結果會看到檔名前有 S，代表 skip-worktree：
+
+```
+S appsettings.Development.json
+S ClientApp/src/store/module/config.js
+```
