@@ -1,6 +1,8 @@
 
 * [ Wireframe 工具](https://github.com/daniel-qa/Vue/wiki/Wireframe-%E5%B7%A5%E5%85%B7)
 
+* [Vue 2](https://github.com/daniel-qa/Vue/wiki/Vue-2)
+
 * [Vue 3](https://github.com/daniel-qa/Vue/wiki/Vue-3)
 
 * [TERM](https://github.com/daniel-qa/Vue/wiki/%E5%B0%88%E6%9C%89%E5%90%8D%E8%A9%9E)
