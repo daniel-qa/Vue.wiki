@@ -1,6 +1,15 @@
 Vue2 原型鍊方法
 
 
+```
+ Vue.prototype.$mindMapInfo = this
+
+this.$mindMapInfo.變數或method 
+
+vue2超實用
+```
+
+
 你可以透過修改 Vue.prototype 來為所有 Vue 實例新增全域方法或屬性。這在開發插件或新增一些常用工具方法時非常有用。
 
 ```
