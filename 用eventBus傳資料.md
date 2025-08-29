@@ -37,4 +37,83 @@ beforeDestroy() {
 }
 ```
 
-我們移除的不是「組件」，而是「事件監聽器」(Event Listener)
+***
+
+* **我們移除的不是「組件」，而是「事件監聽器」(Event Listener)**
+
+**註冊監聽器時：**
+
+```
+created() {
+  // 把處理函數「掛」到 EventBus 上
+  this.$EventBus.$on('switch-to-quota-tab', this.handleQuotaTab)
+}
+
+// EventBus 內部變成：
+// events: {
+//   'switch-to-quota-tab': [this.handleQuotaTab] ← 新增了這個函數
+// }
+```
+
+**移除監聽器時：**
+```
+beforeDestroy() {
+  // 把處理函數「從」EventBus 上移除
+  this.$EventBus.$off('switch-to-quota-tab', this.handleQuotaTab)
+}
+// EventBus 內部變成：
+// events: {
+//   'switch-to-quota-tab': [] ← 函數被移除了
+// }
+```
+**為什麼這個區別很重要？**
+
+**1. 技術準確性**
+
+```
+// 組件 = 整個 Vue 實例 + 模板 + 數據 + 方法
+// 監聽器 = 只是其中一個小小的函數引用
+```
+**2. 理解記憶體洩漏的原因**
+
+```
+// 組件銷毀了，但 EventBus 仍然持有：
+this.$EventBus.events['switch-to-quota-tab'] = [
+  this.handleQuotaTab  // ← 這個函數引用還在！
+]
+// 因為這個函數是組件實例的方法
+// 所以整個組件實例無法被垃圾回收
+```
+**3. 除錯時的思考方式**
+
+```
+// 如果出現重複觸發問題
+// 你會檢查：「是不是有多個監聽器函數？」
+// 而不是：「是不是有多個組件？」
+```
+
+**類比說明**
+
+想像 EventBus 是一個公佈欄：
+
+```
+公佈欄（EventBus）
+├── 「配額管理」通知欄
+│   ├── 張三的電話號碼 (監聽器1)
+│   └── 李四的電話號碼 (監聽器2)
+└── 「授權一覽」通知欄
+    └── 王五的電話號碼 (監聽器3)
+```
+當張三要離開時：
+
+❌ 不是把「張三這個人」從公佈欄移除
+✅ 而是把「張三的電話號碼」從公佈欄撕掉
+
+**總結**
+
+**移除監聽器」= 移除函數引用**
+
+**「移除組件」= 銷毀整個實例**
+
+我們做的是前者，不是後者！
+
