@@ -1,7 +1,7 @@
 [el-collapse](https://github.com/daniel-qa/Vue/wiki/el%E2%80%90collapse)
 
 
-在 < el-collapse-transition> 組件中，顯示/隱藏的控制是設定在其直接子元素上的，通常是第一個 <div> 元素。
+**在 < el-collapse-transition> 組件中，顯示/隱藏的控制是設定在其直接子元素上的，通常是第一個 <div> 元素。**
 
 具體來說：
 
