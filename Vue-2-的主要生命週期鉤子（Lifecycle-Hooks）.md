@@ -1,5 +1,8 @@
  Vue 2 的主要生命週期鉤子（Lifecycle Hooks）
 
+
+* [利用 Lifecycle 特性處理 Data Loading 特效](https://github.com/daniel-qa/Vue/wiki/%E5%88%A9%E7%94%A8-Lifecycle-%E7%89%B9%E6%80%A7%E8%99%95%E7%90%86-Data-Loading-%E7%89%B9%E6%95%88)
+
 | 生命週期鉤子     | 說明                                                                 |
 |------------------|----------------------------------------------------------------------|
 | `beforeCreate`   | 實例初始化完成前，資料觀察與事件尚未設置。                                   |
