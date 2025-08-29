@@ -1,0 +1,1 @@
+利用 Lifecycle 特性處理 Data Loading 特效
