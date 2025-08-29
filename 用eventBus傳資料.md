@@ -24,13 +24,17 @@
     }
 ```
 
-* 註消 eventBus 的監聽組件
+* 清理 EventBus 監聽器
+
 ```
 beforeDestroy() {
-    // 重點是這裡的清理
-    if (this.$EventBus) {
-      this.$EventBus.$off('switch-to-quota-tab', this.handleQuotaTab)
-      this.$EventBus.$off('switch-to-auth-overview-tab', this.handleAuthOverview)
-    }
-  },
+  // 注銷 EventBus 的事件監聽器，防止記憶體洩漏
+  if (this.$EventBus) {
+    this.$EventBus.$off('switch-to-quota-tab', this.handleQuotaTab)
+    this.$EventBus.$off('switch-to-auth-overview-tab', this.handleAuthOverview)
+    this.$EventBus.$off('update-quota-data', this.handleUpdateQuotaData)
+  }
+}
 ```
+
+我們移除的不是「組件」，而是「事件監聽器」(Event Listener)
