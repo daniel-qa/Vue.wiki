@@ -23,3 +23,14 @@
       this.getTeachersQuota(); // 取得授權服務(service), 和授權教師(techers)
     }
 ```
+
+* 註消 eventBus 的監聽組件
+```
+beforeDestroy() {
+    // 重點是這裡的清理
+    if (this.$EventBus) {
+      this.$EventBus.$off('switch-to-quota-tab', this.handleQuotaTab)
+      this.$EventBus.$off('switch-to-auth-overview-tab', this.handleAuthOverview)
+    }
+  },
+```
