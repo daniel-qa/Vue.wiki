@@ -1,9 +1,12 @@
 凍結 Header
-
+```
+<div class="auth-tab-wrap sticky-header">
+```
+* css 設定
 
 ```
 /* 基础 sticky 设置 */
-.sticky-element {
+.sticky-header {
   position: sticky;
   top: 0;
   z-index: 1000;
@@ -15,7 +18,7 @@
 
 ```
 /* 基础 sticky 设置 */
-.sticky-element {
+.sticky-header {
   /* 粘性定位：滚动时元素会"粘"在指定位置 */
   position: sticky;
   
