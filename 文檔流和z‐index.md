@@ -44,3 +44,20 @@ css.background { z-index: 0; }        /* 背景層 */
 .modal { z-index: 1000; }          /* 彈窗 */
 .loading { z-index: 9999; }        /* 載入畫面 */
 ```
+
+
+* **基本使用**
+
+```
+css.product-item {
+  position: relative; /* 建立定位上下文，讓 z-index 生效 */
+  z-index: 1;         /* 確保不會被固定元素覆蓋 */
+}
+```
+
+解讀：
+
+**產品項目保持在文檔流中（按 HTML 順序顯示）**
+
+**層級設為 1，高於預設的 0**
+會顯示在一般元素上方，但低於更高 z-index 的元素
