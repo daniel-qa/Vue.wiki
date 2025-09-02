@@ -1,3 +1,22 @@
+ex: 
+
+使用 fixed，overflow-y:hidden
+
+```
+&.fixed-space-box {
+  position: fixed;
+  top: 0;
+  height: 100vh;
+  overflow-y: hidden;
+  z-index: 10;
+}
+```
+**overflow-y: hidden;** → 垂直方向超出的內容全部隱藏，不允許滾動。
+
+→ 這是關鍵：如果右側欄**內容比 100vh 還高，就會被截掉，完全不能滾**。
+
+***
+
 * **ex**
 
 ```
