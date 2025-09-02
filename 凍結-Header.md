@@ -52,15 +52,23 @@
 
 * Position 的選項
 
-fixed 是最強力的固定
+**fixed ✅（最霸道）**
 
+特性：定位基準幾乎永遠是 viewport（瀏覽器視窗），不隨著頁面內容滾動。
 
+效果：滾動再多，它都穩穩地浮在視窗上。
+
+比喻：像是把東西釘死在你眼球上，不管捲到哪裡都在那。
+
+如果沒設 z-index，它可能還是被其他元素（有 stacking context 的）蓋掉。
+
+```
 static / relative → 腳踩地面，乖乖排隊。
 
 absolute / fixed → 脫離地面，漂浮起來，但高低要看 z-index。
 
 sticky → 原本在地面，但有條件時會黏在牆上。
-
+```
 
 
 | Position  | 值是否在文檔流 | z-index 是否生效 | 定位參考       | 使用場景                  |
