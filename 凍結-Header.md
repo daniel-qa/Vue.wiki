@@ -1,3 +1,18 @@
+* **ex**
+
+```
+.fixed-space-box {
+  position: sticky !important;
+  top: 0 !important;
+  height: 100vh !important;
+  overflow-y: auto !important;
+  z-index: 10 !important; /* 確保在其他元素上方 */
+}
+```
+**!important 會強制該 CSS 屬性擁有最高優先級，無視正常的 CSS 優先級規則。**
+
+***
+
 凍結 Header
 ```
 <div class="auth-tab-wrap sticky-header">
