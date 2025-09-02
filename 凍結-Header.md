@@ -6,6 +6,7 @@ ex:
 &.fixed-space-box {
   position: fixed;
   top: 0;
+  right: 0;
   height: 100vh;
   overflow-y: hidden;
   z-index: 10;
@@ -14,6 +15,10 @@ ex:
 **overflow-y: hidden;** → 垂直方向超出的內容全部隱藏，不允許滾動。
 
 → 這是關鍵：如果右側欄**內容比 100vh 還高，就會被截掉，完全不能滾**。
+
+**top: 0** - 固定在視窗頂部
+
+**right: 0** - 固定在視窗右側
 
 ***
 
