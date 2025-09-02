@@ -24,3 +24,23 @@
 | absolute  | ❌ 脫離文檔流  | ✅ 有效           | 最近的定位祖先 | 精確定位                  |
 | fixed     | ❌ 脫離文檔流  | ✅ 有效           | 視窗           | 固定位置                  |
 | sticky    | 部分脫離       | ✅ 有效           | 視窗           | **黏性定位**                  |
+
+
+* **基本規則**
+
+預設值：所有 DOM 元素預設 z-index: 0
+
+數值規則：數值越大 = 層級越高 = 越上層顯示
+
+生效條件：只對已定位元素（position ≠ static）有效
+
+* 常見 z-index 慣例
+
+```
+css.background { z-index: 0; }        /* 背景層 */
+.content { z-index: 1; }           /* 一般內容 */
+.dropdown { z-index: 100; }        /* 下拉選單 */
+.tooltip { z-index: 500; }         /* 工具提示 */
+.modal { z-index: 1000; }          /* 彈窗 */
+.loading { z-index: 9999; }        /* 載入畫面 */
+```
