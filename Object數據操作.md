@@ -1,6 +1,8 @@
 Object數據操作
 
 
+* [Object](https://github.com/daniel-qa/Vue/wiki/Object)
+
 * **Object Destructuring（物件解構）**
 
 由 ojbect 直接抓出想要的資料
