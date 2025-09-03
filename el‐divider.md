@@ -2,6 +2,11 @@
 
 [#](https://element-plus.org/en-US/component/divider.html)
 
+* 水平虛線
+```
+<div style="border-top: 1px dashed black;"></div>
+```
+
 水平分割線
 
 ```
