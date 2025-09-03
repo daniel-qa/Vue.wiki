@@ -1,0 +1,18 @@
+Object數據操作
+
+
+* **Object Destructuring（物件解構）**
+
+由 ojbect 直接抓出想要的資料
+
+```
+Object Destructuring（物件解構）
+const user = { name: "Alex", age: 30, role: "admin" }
+
+// 解構賦值
+const { name, age } = user
+
+// 相當於：
+const name = user.name
+const age = user.age
+```
