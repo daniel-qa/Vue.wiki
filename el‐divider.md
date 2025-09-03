@@ -7,7 +7,7 @@
 <div style="border-top: 1px dashed black;"></div>
 ```
 ```
-<div style="border-top: 1px dashed black; width: 50%;"></div>
+<div style="border-top: 1px dashed #ccc; width: 50%;"></div>
 ```
 
 水平分割線
