@@ -2,6 +2,8 @@
 
 [#](https://element-plus.org/en-US/component/tag)
 
+[vue2 的 el-tag](https://element.eleme.io/#/zh-CN/component/tag#bu-tong-chi-cun)
+
 * ex
 ```
  <el-tag type="info" effect="Light">端外通知</el-tag>
