@@ -1,5 +1,13 @@
 # js 時間
 
+在 JavaScript 中：
+
+```
+new Date() - 取得本地時間
+new Date().getTime() - 取得 UTC 時間戳（毫秒）
+Date.now() - 取得 UTC 時間戳（毫秒）
+```
+
 ## **dayjs**
 
 * 將 時間字串，轉換為 UNIX Time (se)
