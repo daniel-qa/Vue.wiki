@@ -6,8 +6,9 @@
 
 ```
 new Date() - 取得本地時間
-new Date().getTime() - 取得 UTC 時間戳（毫秒）
-Date.now() - 取得 UTC 時間戳（毫秒）
+Date.now() - 取得 UTC 時間戳（毫秒）            //較新，建議使用
+new Date().getTime() - 取得 UTC 時間戳（毫秒）  //較舊，支援性好
+ 
 ```
 
 ## **dayjs**
