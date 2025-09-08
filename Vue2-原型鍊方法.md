@@ -1,5 +1,11 @@
 Vue2 原型鍊方法
 
+**Vue.prototype** 指向 Vue 實例的原型
+
+**所有 Vue 組件都會沿著這個原型鏈尋找 $mindMapInfo**
+
+沒寫 Vue.prototype → 這個屬性就只存在單一物件或單一組件，無法全局共享
+
 
 ```
  Vue.prototype.$mindMapInfo = this
