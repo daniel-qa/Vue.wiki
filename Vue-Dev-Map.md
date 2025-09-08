@@ -1,7 +1,8 @@
 Vue Dev Map
 
 Vue + JavaScript 開發 Wiki Map 歸納法
-1. 語言基礎 (JS 打底，Vue 使用必備)
+
+### 1. 語言基礎 (JS 打底，Vue 使用必備)
 
 變數與作用域
 
@@ -25,7 +26,7 @@ var / let / const (ES6)
 
 三元運算子 → Vue :class、:style 常搭配
 
-2. 函式與結構 (邏輯核心)
+### 2. 函式與結構 (邏輯核心)
 
 函式
 
@@ -43,7 +44,7 @@ var / let / const (ES6)
 
 Vue 常見場景：從 props 或 store 解構資料
 
-3. 非同步處理
+### 3. 非同步處理
 
 Promise (ES6)
 
@@ -55,7 +56,7 @@ API 請求 (axios)
 
 組件初始化 onMounted(async ()=>{})
 
-4. 模組化
+### 4. 模組化
 
 ES Modules
 
@@ -67,7 +68,7 @@ Vue 常見場景：
 
 Vue Router 設定
 
-5. 物件導向 & 擴充
+### 5. 物件導向 & 擴充
 
 Class (ES6)
 
@@ -79,7 +80,7 @@ Vue 常見場景：
 
 封裝可重用邏輯 (class + Vue composition API)
 
-6. Vue 特化整合
+### 6. Vue 特化整合
 
 響應式 (Reactivity)
 
@@ -105,7 +106,7 @@ Vue: :class / :style
 
 JS: 三元運算子、展開運算子
 
-7. 版本與演進 (標籤化歸納)
+### 7. 版本與演進 (標籤化歸納)
 
 ES6 (2015) → 現代 JS 的基礎 (let/const, 箭頭函式, class, Promise, 展開運算子)
 
