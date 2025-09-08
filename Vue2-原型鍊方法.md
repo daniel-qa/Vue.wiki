@@ -7,6 +7,52 @@ Vue2 原型鍊方法
 沒寫 Vue.prototype → 這個屬性就只存在單一物件或單一組件，無法全局共享
 
 
+原型鏈原理
+
+每個物件都有一個內部鏈接，指向它的原型（[[Prototype]] / __proto__）。
+
+訪問屬性或方法時：
+
+JS 先在自身物件找
+
+找不到就沿著原型鏈向上查找
+
+一層一層找，直到原型為 null 為止
+
+Vue.prototype 就是 Vue 實例的原型：
+
+所有 Vue 組件實例都沿著這個鏈查找 $mindMapInfo
+
+所以只要注入一次，就能被每個組件使用
+
+* **視覺化比喻**
+
+```
+this.$mindMapInfo
+     │
+     ▼
+Vue Instance
+     │
+     ▼
+Vue.prototype.$mindMapInfo   ← 定義在這裡，所有實例都可用
+     │
+     ▼
+Object.prototype           ← JS 內建方法
+     │
+     ▼
+null                       ← 原型鏈終點
+```
+
+💡 核心重點：
+
+**原型鏈就像「樹狀結構」，向上尋找屬性**
+
+**Vue 利用原型鏈做全局方法/屬性注入**
+
+**這也是 JS 物件導向的重要機制**
+
+
+
 ```
  Vue.prototype.$mindMapInfo = this
 
