@@ -1,5 +1,28 @@
 Vue2 原型鍊方法
 
+
+### 1. 基本示例
+
+**在main.js中添加一个变量到 Vue.prototype**
+
+
+```
+Vue.prototype.$appName = 'My App'
+```
+
+这样 $appName 就在所有的 Vue 实例中可用了，甚至在实例被创建之前就可以
+
+```
+new Vue({
+  beforeCreate: function () {
+    console.log(this.$appName)
+  }
+})
+```
+控制台会打印出 My App
+
+***
+
 * **原型鏈原理**
 
 **每個物件都有一個內部鏈接，指向它的原型（[[Prototype]] / __proto__）。**
