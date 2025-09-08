@@ -1,8 +1,11 @@
 # 常用 CSS
 
-## [凍結 Header](https://github.com/daniel-qa/Vue/wiki/%E5%87%8D%E7%B5%90-Header)
+### [凍結 Header](https://github.com/daniel-qa/Vue/wiki/%E5%87%8D%E7%B5%90-Header)
 
-## Flex Box
+### [用物件方式綁定行內樣式](https://github.com/daniel-qa/Vue/wiki/%E7%94%A8%E7%89%A9%E4%BB%B6%E6%96%B9%E5%BC%8F%E7%B6%81%E5%AE%9A%E8%A1%8C%E5%85%A7%E6%A8%A3%E5%BC%8F)
+
+
+### Flex Box
 
 * [flex 排滿自動換行](https://github.com/daniel-qa/Vue/wiki/flex-%E6%8E%92%E6%BB%BF%E8%87%AA%E5%8B%95%E6%8F%9B%E8%A1%8C)
 
