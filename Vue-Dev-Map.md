@@ -87,7 +87,7 @@
   - JS: 三元運算子、展開運算子
 
 * **全局 / 原型方法**
-  - Vue 2: `Vue.prototype.$xxx` → 子組件使用 `this.$xxx`
+  - Vue 2: [`Vue.prototype.$xxx`](https://github.com/daniel-qa/Vue/wiki/Vue2-%E5%8E%9F%E5%9E%8B%E9%8D%8A%E6%96%B9%E6%B3%95) → 子組件使用 `this.$xxx`
   - Vue 3: `app.config.globalProperties.$xxx` / `provide/inject` → 全局可訪問
   - 用途：跨組件共用資料或方法、注入工具函式、配置物件
 
