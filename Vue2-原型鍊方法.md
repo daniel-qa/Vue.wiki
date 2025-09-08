@@ -1,6 +1,28 @@
 Vue2 原型鍊方法
 
 ```
+Vue.prototype.$integratedQuotaService = integratedQuotaService;
+console.log('已將 integratedQuotaService 加入 Vue.prototype:', Vue.prototype.$integratedQuotaService);
+```
+這樣就能在 console 看到 service。
+
+然後在任何元件裡：
+
+```
+export default {
+  mounted() {
+    console.log(this.$integratedQuotaService) // ✅ 可用
+  }
+}
+```
+
+在設定的那個組件，要用 **Vue.prototype.$xxx**
+
+在其他組件，就用  **this.$xxx**
+ 
+
+
+```
 // 把 integratedQuotaService 加入 prototype
 Vue.prototype.integratedQuotaService = this.integratedQuotaService;
 
