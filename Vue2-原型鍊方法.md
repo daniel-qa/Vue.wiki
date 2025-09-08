@@ -10,7 +10,7 @@ Vue2 原型鍊方法
 Vue.prototype.$appName = 'My App'
 ```
 
-这样 $appName 就在所有的 Vue 实例中可用了，甚至在实例被创建之前就可以
+这样 **$appName 就在所有的 Vue 实例中可用了**，甚至在实例被创建之前就可以
 
 ```
 new Vue({
