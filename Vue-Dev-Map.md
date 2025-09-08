@@ -18,11 +18,11 @@ var / let / const (ES6)
 
 物件屬性存取 → Vue props 綁定時常用
 
-運算子
+### 運算子
 
 算術、比較、邏輯
 
-展開運算子 ... → 常用於 Vue props 傳遞、合併物件
+[展開運算子 ...](https://github.com/daniel-qa/Vue/wiki/%E5%B1%95%E9%96%8B%E9%81%8B%E7%AE%97%E5%AD%90-...) → 常用於 Vue props 傳遞、合併物件
 
 三元運算子 → Vue :class、:style 常搭配
 
