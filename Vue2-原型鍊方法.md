@@ -1,5 +1,12 @@
 Vue2 原型鍊方法
 
+```
+// 把 integratedQuotaService 加入 prototype
+Vue.prototype.integratedQuotaService = this.integratedQuotaService;
+
+console.log('已將 integratedQuotaService 加入 Vue.prototype:', Vue.prototype.integratedQuotaService);
+```
+
 
 ### 1. 基本示例
 
