@@ -70,6 +70,11 @@
 
 ### 6. Vue 特化整合
 
+* **強制刷新**
+
+  - ```this.$forceUpdate()```  // Vue 2 / Vue 3 Options API 可用
+
+
 * **響應式 (Reactivity)**
   - ref / reactive / computed / watch (Vue 3 API)
   - 對應 JS 概念：物件/陣列的淺拷貝 vs 深拷貝
