@@ -74,10 +74,21 @@
 
   - ```this.$forceUpdate()```  // Vue 2 / Vue 3 Options API 可用
 
-
 * **響應式 (Reactivity)**
   - ref / reactive / computed / watch (Vue 3 API)
   - 對應 JS 概念：物件/陣列的淺拷貝 vs 深拷貝
+
+```
+Vue 2 限制與技巧
+
+  Vue 2 對陣列內部物件屬性改變不敏感
+
+  透過 [...array] 或 Vue.set 替換整個陣列 → 強制模板更新
+
+  this.integratedQuotaService = [...this.integratedQuotaService]（淺拷貝產生新 reference）
+```
+
+
 
 * **條件與迴圈渲染**
   - Vue: v-if / v-for
