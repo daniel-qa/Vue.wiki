@@ -71,6 +71,7 @@
 ### 6. Vue 特化整合
 
 * **強制刷新**
+  - [**使用 :key 重新掛載組件**](https://github.com/daniel-qa/Vue/wiki/%E4%BD%BF%E7%94%A8-:key-%E9%87%8D%E6%96%B0%E6%8E%9B%E8%BC%89%E7%B5%84%E4%BB%B6)
 
   - ```this.$forceUpdate()```  // Vue 2 / Vue 3 Options API 可用
 
