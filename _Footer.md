@@ -1,4 +1,4 @@
-* [Vue Dev Map](https://github.com/daniel-qa/Vue/wiki/Vue-Dev-Map) ( Vue 開發場景與 JS 語法對照 )
+* [Vue Dev Map](https://github.com/daniel-qa/Vue/wiki/Vue-Dev-Map) ( Vue 開發與 JS 語法對照 )
 
 * [ Wireframe 工具](https://github.com/daniel-qa/Vue/wiki/Wireframe-%E5%B7%A5%E5%85%B7)
 
