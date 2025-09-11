@@ -2,7 +2,7 @@
 
 ## Vue + JavaScript 開發 Wiki Map 歸納
 
-### 1. 語言基礎 (JS 打底，Vue 使用必備)
+### 1. 語言基礎
 
 * **變數與作用域**
   - var / let / const (ES6)
