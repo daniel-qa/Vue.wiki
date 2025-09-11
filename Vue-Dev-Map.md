@@ -1,6 +1,6 @@
 # Vue Dev Map
 
-## Vue + JavaScript 開發 Wiki Map 歸納
+## Vue + JavaScript 開發 Map
 
 ### 1. 語言基礎
 
