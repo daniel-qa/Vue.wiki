@@ -6,6 +6,11 @@ Object數據操作
 
 * **Object.keys(obj)** : **會把物件裡的「屬性名稱」抓出來變成陣列。**
 
+```
+order.serial?.forEach(s => {
+  s.authKey = Object.keys(s.aprule || {})
+})
+```
 * **Object Destructuring（物件解構）**
 
 由 ojbect 直接抓出想要的資料
