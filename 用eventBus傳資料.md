@@ -1,5 +1,9 @@
 用eventBus傳資料
 
+```
+注意，只有 on 的地方，才需要 off 監聽器，多加的話，會造成收不到 evnet ( 因為被註銷掉了)
+```
+
 * event 傳資料
 ```
 // 將 teachersQuotaData 通過 EventBus 傳遞給 HiTeachQuotaOverview.vue
