@@ -2,9 +2,6 @@
 
 ## [自動滾動 overflow](https://github.com/daniel-qa/Vue/wiki/CSS:-Overflow) 
 
-```
-overflow : auto;
-```
 
 * 將 DOM 固定在右上角
 
