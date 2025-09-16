@@ -16,3 +16,9 @@ auto: 根據需要自動提供滾動條。
 overflow : auto;
 ```
 
+***
+
+### 父子組件都設有 overflow
+
+**CSS overflow 是一層一層生效的，每個元素自己管自己的「可視範圍」**
+
