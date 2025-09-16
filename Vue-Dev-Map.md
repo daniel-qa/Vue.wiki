@@ -123,7 +123,7 @@ Vue 2 限制與技巧
 
 * **內聯樣式**
 
-style="overflow:auto;" → 靜態 CSS
+[style="overflow:auto;"](https://github.com/daniel-qa/Vue/wiki/CSS:-Overflow) → 靜態 CSS
 
 :style="{ overflow: 'auto', height: '200px' }" → Vue 綁定物件
 
