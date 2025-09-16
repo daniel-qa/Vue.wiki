@@ -116,7 +116,27 @@ Vue 2 限制與技巧
 
 ---
 
-### 7. 版本與演進 (標籤化歸納)
+
+### 7 . 樣式與 UI 控制 (CSS / Vue 整合)
+
+**基礎樣式操作**
+
+* **內聯樣式**
+
+style="overflow:auto;" → 靜態 CSS
+
+:style="{ overflow: 'auto', height: '200px' }" → Vue 綁定物件
+
+:style="[ baseStyle, extraStyle ]" → Vue 綁定陣列
+
+* **class 綁定**
+
+:class="{ active: isActive }" → 條件樣式
+
+:class="[classA, classB]" → 動態組合
+
+
+### 8. 版本與演進 (標籤化歸納)
 
 * ES6 (2015) → 現代 JS 的基礎 (let/const, 箭頭函式, class, Promise, 展開運算子)
 * ES2017+ → async/await, Object.entries, Optional chaining (?.)
