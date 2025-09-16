@@ -72,6 +72,8 @@
 
 ### 6. Vue 特化整合
 
+* [**$refs 取得元件高度**](https://github.com/daniel-qa/Vue/wiki/$refs-%E5%8F%96%E5%BE%97%E5%85%83%E4%BB%B6%E9%AB%98%E5%BA%A6)
+
 * [**$nextTick**](https://github.com/daniel-qa/Vue/wiki/$nextTick)
 
 * **強制刷新**
