@@ -1,5 +1,12 @@
 # 常用 CSS
 
+* 將 DOM 固定在右上角
+
+```
+style="position: fixed; top: 50px; right: 10px;
+```
+
+
 ### [凍結 Header](https://github.com/daniel-qa/Vue/wiki/%E5%87%8D%E7%B5%90-Header)
 
 ### [用物件方式綁定行內樣式](https://github.com/daniel-qa/Vue/wiki/%E7%94%A8%E7%89%A9%E4%BB%B6%E6%96%B9%E5%BC%8F%E7%B6%81%E5%AE%9A%E8%A1%8C%E5%85%A7%E6%A8%A3%E5%BC%8F)
