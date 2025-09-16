@@ -2,8 +2,6 @@
 
 ## [自動滾動 overflow](https://github.com/daniel-qa/Vue/wiki/CSS:-Overflow) 
 
-
-
 ```
 overflow : auto;
 ```
