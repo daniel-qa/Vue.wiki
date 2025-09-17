@@ -117,23 +117,8 @@ Vue 2 限制與技巧
 ---
 
 
-### 7 . 樣式與 UI 控制 (CSS / Vue 整合)
+### 7 . [樣式與 UI 控制 (CSS / Vue 整合)](https://github.com/daniel-qa/Vue/wiki/%E6%A8%A3%E5%BC%8F%E8%88%87-UI-%E6%8E%A7%E5%88%B6-(CSS---Vue-%E6%95%B4%E5%90%88))
 
-**基礎樣式操作**
-
-* **內聯樣式**
-
-[style="overflow:auto;"](https://github.com/daniel-qa/Vue/wiki/CSS:-Overflow) → 靜態 CSS
-
-:style="{ overflow: 'auto', height: '200px' }" → Vue 綁定物件
-
-:style="[ baseStyle, extraStyle ]" → Vue 綁定陣列
-
-* **class 綁定**
-
-:class="{ active: isActive }" → 條件樣式
-
-:class="[classA, classB]" → 動態組合
 
 
 ### 8. 版本與演進 (標籤化歸納)
