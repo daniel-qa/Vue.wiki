@@ -1,3 +1,41 @@
+
+* **Promise 範例**
+
+```
+let params = {
+  action: "upd",
+  school_code: this.$store.state.userInfo.schoolCode,
+  teachers: this.updTeachers
+}
+this.isLoading = true
+this.$api.spaceAuth.teacherSpace(params).then(
+  res => {
+    this.$Message.success(this.$t('teachermgmt.message.saveOk'))
+    this.$store.commit('user/updTeacher', this.updTeachers)
+    this.getTeachersTemp()
+  },
+  err => {
+
+  }
+).finally(() => {
+  this.isLoading = false
+})
+```
+
+**這段程式碼就是在消費 (consume) 一個 Promise。**
+
+this.$api.spaceAuth.teacherSpace 是一個發出網路請求的函式，它就是那個披薩店員，會**給你一張 Promise 的收據**。
+
+當請求成功，res 裡會拿到回傳的資料，執行 then 裡的第一個函式。
+
+當請求失敗，err 裡會拿到錯誤訊息，執行 then 裡的第二個函式。
+
+不管結果如何，最後都會執行 finally 裡的程式碼，把 isLoading 設為 false。
+
+**程式碼本身不是 Promise，而是利用 Promise 的機制來優雅地處理非同步操作。**
+
+***
+
 # Promise 的特點
 
 ## Promise 的特点
