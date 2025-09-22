@@ -43,6 +43,37 @@ res 就是 resolved（成功）時的回傳值。
 
 err 就是 rejected（失敗）時的回傳值。
 ```
+***
+
+* **resolved 和 rejected 是 Promise 的兩個最終狀態，代表一個非同步操作的最終結果。**
+
+**resolved (已實現)**
+
+當一個非同步操作成功完成時，Promise 的狀態就會變成 resolved。這代表：
+
+任務順利完成。
+
+你得到了一個預期的結果或資料。
+
+**rejected (已拒絕)**
+
+當一個非同步操作失敗或出錯時，Promise 的狀態就會變成 rejected。這通常是因為：
+
+任務無法完成。
+
+發生了意料之外的錯誤。
+
+
+* **Promise 只有三種狀態：**
+
+**pending** (待定)：剛開始，還在等待結果。
+
+**resolved** (已實現)：成功了，得到結果。
+
+**rejected** (已拒絕)：失敗了，得到錯誤。
+
+**一個 Promise 一旦從 pending 變成 resolved 或 rejected，它的狀態就不會再改變了。這就是為什麼 Promise 被稱為「一次性」的非同步處理機制。**
+
 
 ***
 
