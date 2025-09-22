@@ -51,7 +51,7 @@
 
 * 型別 (Types)
 
-### 指南 (Guides)
+### 專題指引 (Guides)
 
 * 錨點定位 (Anchor positioning)
 
