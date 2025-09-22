@@ -12,9 +12,6 @@
 
 * 例子
 
-创建一个 Promise 的简单示例：
-
-javascript
 ```
 const myPromise = new Promise((resolve, reject) => {
     // 模拟异步操作
