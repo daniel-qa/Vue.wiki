@@ -41,11 +41,11 @@
 
 ### 3. 非同步處理
 
-* Promise (ES6)
+* [Promise](https://github.com/daniel-qa/Vue/wiki/Promise-%E7%9A%84%E7%89%B9%E9%BB%9E)
 * async / await (ES2017)
 
 * **Vue 常見場景**
-  - API 請求 (axios)
+  - [API 請求 (axios)](https://github.com/daniel-qa/Vue/wiki/API-%E8%AB%8B%E6%B1%82)
   - 組件初始化 onMounted(async ()=>{})
 
 ---
