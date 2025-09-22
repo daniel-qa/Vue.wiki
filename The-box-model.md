@@ -1,5 +1,22 @@
 ### **CSS `box-sizing`**
 
+```
+方法一：直接限制 tooltip-inner
+.tooltip-custom .ivu-tooltip-inner {
+  min-width: 500px !important;
+  max-width: 550px !important;
+  box-sizing: border-box;
+  overflow-wrap: break-word; /* 長字自動換行 */
+}
+```
+
+這樣無論 transfer 到哪裡，都會生效，不依賴 slot 內 div。
+
+border-box 可以防止超框
+
+
+***
+
 * **box-sizing 的作用**
 
 在 CSS 的預設盒模型（**content-box**）中，當你設定元素的 width 和 height 時，這些值只包含內容區域的大小，不包括邊框和內距。這意味著，實際渲染出來的元素大小會比你設定的 width 和 height 還要大。
