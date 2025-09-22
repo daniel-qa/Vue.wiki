@@ -1,11 +1,38 @@
 ### **CSS `box-sizing`**
 
-#### **概念**
-`box-sizing` 是一個 CSS 屬性，用來控制元素的**寬度**（width）和**高度**（height）的計算方式。它決定了 `width` 和 `height` 的值是否包含：
+* **box-sizing 的作用**
 
-* 內容區域（content）
-* 內距（padding）
-* 邊框（border）
+在 CSS 的預設盒模型（content-box）中，當你設定元素的 width 和 height 時，這些值只包含內容區域的大小，不包括邊框和內距。這意味著，實際渲染出來的元素大小會比你設定的 width 和 height 還要大。
+
+而當你使用 box-sizing: border-box; 時，元素的 width 和 height 包含了邊框和內距。也就是說，設定的寬高會是元素的總寬高，這樣可以更精確地控制元素的尺寸，尤其在進行響應式設計時非常有用。
+
+* **CSS 盒模型回顧**
+
+元素寬高計算包含：
+
+**content**：內容區域（文字、圖片等）
+
+**padding**：內距
+
+**border**：邊框
+
+**margin**：外距（不影響元素寬高，只影響外部間距）
+
+* **預設盒模型（content-box）**
+
+```
+.tooltip-inner {
+  width: 200px; /* 設定的是 content 寬度 */
+  padding: 10px;
+  border: 2px solid #000;
+}
+```
+
+實際佔用寬度 = content + padding + border
+
+計算：200 + 102 + 22 = 224px
+
+所以即使你寫 width: 200px，實際顯示會比你預期寬。
 
 ---
 
