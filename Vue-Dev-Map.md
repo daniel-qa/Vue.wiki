@@ -2,6 +2,8 @@
 
 ## Vue + JavaScript 開發 Map
 
+### 0. [網站功能設計階段](https://github.com/daniel-qa/Vue/wiki/%E7%B6%B2%E7%AB%99%E5%8A%9F%E8%83%BD%E8%A8%AD%E8%A8%88%E9%9A%8E%E6%AE%B5)
+
 ### 1. 語言基礎
 
 * **變數與作用域**
