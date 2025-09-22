@@ -34,6 +34,16 @@ this.$api.spaceAuth.teacherSpace 是一個發出網路請求的函式，它就�
 
 **程式碼本身不是 Promise，而是利用 Promise 的機制來優雅地處理非同步操作。**
 
+```
+res 是成功的回傳值 ，err 是錯誤的回傳值
+
+在 Promise 的 .then() 方法裡：
+
+res 就是 resolved（成功）時的回傳值。
+
+err 就是 rejected（失敗）時的回傳值。
+```
+
 ***
 
 # Promise 的特點
