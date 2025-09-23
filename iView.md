@@ -1,6 +1,6 @@
 # iView
 
-for vue2
+for vue2 版本
 
 
 **iView 3.x → 套件名是 iview（Vue 2）**。 iView 改名 → **view-design 4.x（Vue 2）**。
