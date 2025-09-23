@@ -27,6 +27,8 @@ Vue 渲染這個元件時，**會把 < span class="product-name">... 放在 DOM 
 
 
 
+**建議**：Tooltip max-width 應略大或等於 solot 的 max-width 
+
 
 ### :transfer="true"
 
