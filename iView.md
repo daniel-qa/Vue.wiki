@@ -28,8 +28,9 @@ Vue 渲染這個元件時，**會把 < span class="product-name">... 放在 DOM 
 
 
 
-## :transfer="true"
+### :transfer="true"
 
+* **觀念解釋**
 
 **這是 View UI（原 iView）中的 Tooltip 等彈出元件 提供的一個屬性，用來控制 是否將該元件的內容渲染到 < body> 外層**。
 
