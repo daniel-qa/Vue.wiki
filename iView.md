@@ -2,13 +2,11 @@
 
 for vue2
 
-```
-iView 3.x → 套件名是 iview（Vue 2）。
 
-iView 改名 → view-design 4.x（Vue 2）。
+**iView 3.x → 套件名是 iview（Vue 2）**。 iView 改名 → **view-design 4.x（Vue 2）**。
 
-版本 view-design 4.7.0，屬於 Vue 2 的最後一代版本，算是相對穩定的。
-```
+**版本 view-design 4.7.0，屬於 Vue 2 的最後一代版本**，算是相對穩定的。
+
 
 ## Tooltip
 
@@ -27,7 +25,15 @@ Vue 渲染這個元件時，**會把 < span class="product-name">... 放在 DOM 
 
 
 
-**建議**：Tooltip max-width 應略大或等於 solot 的 max-width 
+* **建議**：Tooltip max-width 應略大或等於 solot 的 max-width 
+
+```
+Tooltip max-width = 外殼最大寬度上限
+
+slot-content 寬度 = 彈性寬度，受 min/max 限制
+
+組件會讓內容在這兩個限制之間自動排版，不會截掉文字
+```
 
 
 ### :transfer="true"
