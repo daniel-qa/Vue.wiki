@@ -46,6 +46,34 @@ Vue 渲染這個元件時，**會把 < span class="product-name">... 放在 DOM 
 
 **這樣就可以避開父層設定的 overflow: hidden、position: relative 等限制，讓 Tooltip 不會被遮或切斷。**
 
+### transferClassName
+
+**transferClassName="tooltip-custom" 是 給 transfer 後的 Tooltip 彈出層加一個自訂 CSS class。**
+
+當你使用 transfer 時，Tooltip 元素會被移到 body 下，不再是原本 DOM 的子元素
+
+如果你想 改變彈出層的樣式（寬度、顏色、陰影、字體…），就不能直接改原本父元素的 CSS
+
+這時候 transferClassName 就派上用場了：
+
+它會把你指定的 class (tooltip-custom) 加到真正生成在 body 下的 Tooltip DOM 上
+
+你就可以針對這個 class 寫 CSS，自由調整樣式
+
+* 範例
+```
+/* 自訂彈出層樣式 */
+.tooltip-custom {
+  background-color: #f5f5f5;
+  border: 1px solid #ddd;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 13px;
+}
+```
+
+
 ## [Radion Button](https://v4.iviewui.com/components/radio-en?utm_source=chatgpt.com)
 
 ```
