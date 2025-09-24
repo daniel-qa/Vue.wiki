@@ -27,9 +27,51 @@ Promise.all([
 
 缺點：一個錯誤就會讓整批失敗。
 
+### Promise
+
+* 範例:
+
+基本格式
+
+```
+new Promise((resolve, reject) => {
+  this.$api.serviceAuth.teacherSpace()
+    .then(res => {
+      resolve(res)  // API 回傳成功，這裡把結果傳給 then
+    })
+    .catch(err => {
+      reject(err)   // API 失敗，丟給 catch
+    })
+})
+```
+resolve(res) 就是把 API 成功結果「傳給外層 Promise」
+
+這樣外層的 .then() 就能拿到這個結果。
+
+
+* 範例2 
+
+```
+new Promise((resolve, reject) => {
+  const success = false
+  if (success) {
+    resolve("OK")      // 成功 → 走 then
+  } else {
+    reject("出錯了")   // 失敗 → 走 catch
+  }
+})
+.then(res => console.log("成功:", res))
+.catch(err => console.error("錯誤:", err))
+```
+
+resolve() → 表示這件事成功
+
+reject() → 表示失敗，需要在 .catch() 處理
 
 
 
+
+***
 
 * **Promise 範例**
 
