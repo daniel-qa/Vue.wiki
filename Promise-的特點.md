@@ -1,3 +1,20 @@
+### Promise.all
+
+```
+Promise.all([
+  this.$api.serviceAuth.teacherSpace(),  // 第一個 Promise
+  this.$api.serviceAuth.studentSpace(),  // 第二個 Promise
+  this.$api.serviceAuth.adminSpace()     // 第三個 Promise
+])
+.then(([teacher, student, admin]) => {
+  console.log("老師資料:", teacher)
+  console.log("學生資料:", student)
+  console.log("管理員資料:", admin)
+})
+```
+
+
+
 
 * **Promise 範例**
 
