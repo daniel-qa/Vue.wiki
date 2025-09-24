@@ -16,6 +16,8 @@ Promise.all([
 
 [teacher, student, admin] 對應 [第一個 Promise, 第二個 Promise, 第三個 Promise]。
 
+**Promise.all 的結果 只能在 then 裡面或用 await 拿到。** 外面直接拿是拿不到的。
+
 
 
 * **Promise 範例**
