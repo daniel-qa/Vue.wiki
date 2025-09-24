@@ -12,7 +12,9 @@ Promise.all([
   console.log("管理員資料:", admin)
 })
 ```
+**Promise.all 會依 陣列順序 將每個 Promise 的結果放進 then 的參數陣列。**
 
+[teacher, student, admin] 對應 [第一個 Promise, 第二個 Promise, 第三個 Promise]。
 
 
 
