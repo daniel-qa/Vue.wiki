@@ -1,5 +1,6 @@
 ### Promise.all
 
+* 範例
 ```
 Promise.all([
   this.$api.serviceAuth.teacherSpace(),  // 第一個 Promise
@@ -17,6 +18,16 @@ Promise.all([
 [teacher, student, admin] 對應 [第一個 Promise, 第二個 Promise, 第三個 Promise]。
 
 **Promise.all 的結果 只能在 then 裡面或用 await 拿到。** 外面直接拿是拿不到的。
+
+* **什麼時候用 Promise.all？**
+
+**需要同時發多個請求，而且結果要一起處理時。**
+
+節省時間（並行，而不是一個一個等）。
+
+缺點：一個錯誤就會讓整批失敗。
+
+
 
 
 
