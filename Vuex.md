@@ -14,7 +14,7 @@ p.s  Vuex 是在 src/stroe 資料夾下, /src/api 是純粹的 API 呼叫，不�
 this.$store.dispatch('user/getSchoolTeacher')
 ```
 
-**this.$store** 指的是  ClientApp\src\store\module\**user.js** 的  **ClientApp\src\store** 資料夾
+**this.$store** 指的是  ClientApp\src\store\module\ **user.js** 的  **ClientApp\src\store** 資料夾
 
 **user** 代表的是 **user.js**
 
