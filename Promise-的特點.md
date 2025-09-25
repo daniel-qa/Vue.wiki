@@ -151,8 +151,6 @@ err 就是 rejected（失敗）時的回傳值。
 
 ***
 
-# Promise 的特點
-
 ## Promise 的特点
 
 * 内置：Promise 是 ECMAScript 6（ES6）引入的标准功能，所有**现代浏览器和 Node.js 环境都原生支持它**。
