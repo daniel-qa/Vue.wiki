@@ -1,3 +1,29 @@
+## Promise 鏈式呼叫（最基礎、最通用）
+
+Vue 2 最常見的方式：
+
+```
+this.$api.mainTask(params)
+  .then(res => {
+    if (res.success) {
+      // 第一個 API 成功後再執行刷新畫面
+      return this.$api.refreshView()
+    }
+  })
+  .then(refreshRes => {
+    this.tableData = refreshRes.data // 更新畫面資料
+  })
+  .catch(err => {
+    console.error(err)
+    this.$message.error('操作失敗')
+  })
+```
+
+優點： **無需修改 Vue 設定，適合大多數場景**
+
+缺點： **可讀性略低，巢狀較多時會不好維護**
+
+
 ### Promise.all
 
 * 範例
