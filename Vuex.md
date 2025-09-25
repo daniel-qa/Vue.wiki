@@ -16,7 +16,7 @@ this.$store.dispatch('user/getSchoolTeacher')
 
 **this.$store** 指的是  **ClientApp\src\store** 資料夾
 
-**user** 代表的是 **user.js**, 位於  ClientApp\src\store\module\\**user.js** 
+**user** 代表的是 **user.js**, 位於  **\\ClientApp\src\store\module\user.js** 
 
 
 **getSchoolTeacher** 則是實際使用的 function 名稱
