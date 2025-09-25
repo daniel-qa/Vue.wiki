@@ -75,7 +75,7 @@
 
 ### 6. Vue 特化整合
 
-* [狀態管理 Vuex]()
+* [狀態管理 Vuex](https://github.com/daniel-qa/Vue/wiki/%E7%8B%80%E6%85%8B%E7%AE%A1%E7%90%86)
 
 * [**$refs 取得元件高度**](https://github.com/daniel-qa/Vue/wiki/$refs-%E5%8F%96%E5%BE%97%E5%85%83%E4%BB%B6%E9%AB%98%E5%BA%A6)
 
