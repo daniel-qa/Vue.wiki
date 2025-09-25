@@ -21,3 +21,5 @@ methods: {
   }
 }
 ```
+
+**「在 async 裡面，能用 await 就不要用 .then()」**
