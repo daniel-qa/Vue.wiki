@@ -1,5 +1,19 @@
 # Vuex
 
+
+* **Vuex 的 commit() 語法**：
+
+```
+this.$store.commit( mutationType, payload )
+```
+
+**mutationType**：要呼叫的 mutation 名稱（字串）
+
+**payload（可選）**：傳給 mutation 的資料（可以是物件、字串、數字…）
+
+
+***
+
 * **版本概念**
 
 Vue 2 + Vuex 3 , Vue 3 + Vuex 4
