@@ -72,8 +72,8 @@ Vuex 是專為 Vue.js 應用程式設計的狀態管理库。
 | **State**     | 這是你的應用程式的數據源。                                                  |
 | **Mutations** | 這是唯一可以**改變 state 的方法**，並且**必須是同步的**。                          |
 | **Actions**   | Actions 可以包含任意**異步操作**，並最終**通過 commit mutation 來更新 state**。    |
-| **Getters**   | 可以從 state 中衍生出一些計算屬性，方便組件使用。                          |
-| **Modules**   | 將 Vuex store 拆分成更小的、可管理的模組。                                 |
+| **Getters**   | 可以從 state 中衍生出一些**計算屬性**，方便組件使用。                          |
+| **Modules**   | **將 Vuex store 拆分成更小的、可管理的模組**。                                 |
 
 
 * [Getters 和 mapGetters](https://github.com/daniel-qa/Vue/wiki/Getters-%E5%92%8C-mapGetters)
