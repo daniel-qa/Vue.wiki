@@ -97,6 +97,7 @@ computed: {
 
 **Vuex 的設計裡，action 最後還是要靠 commit mutation 來更新 state，這是核心規則**
 
+action 可以做異步、邏輯運算、API 請求等，但不能直接改 state
 
 ***
 
