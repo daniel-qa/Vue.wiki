@@ -11,6 +11,19 @@ this.$store.commit( mutationType, payload )
 
 **payload（可選）**：傳給 mutation 的資料（可以是物件、字串、數字…）
 
+ex:
+
+```
+this.$store.commit('user/updTeacher', this.updTeachers)
+```
+
+| 部分 | 意思 | 說明 |
+|------|------|------|
+| this.$store | 你的 Vuex store 物件 | Vue 元件內部自動可用，用來呼叫 state、getter、mutation、action |
+| .commit() | 呼叫 mutation 的方法 | 用來「同步修改 state」的唯一推薦方式 |
+| 'user/updTeacher' | ✅ mutationType：「模組名/方法名」 | 表示你要執行 user 模組裡的 updTeacher 這個 mutation |
+| this.updTeachers | ✅ payload：傳遞資料 | 傳給 updTeacher 的參數（通常是要更新的老師資料） |
+
 
 ***
 
