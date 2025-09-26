@@ -101,7 +101,7 @@ this.$store.commit('setUserName', '小明');
 
 * state 是哪來的？
 
-當你建立一個 Vuex store，通常會這樣寫：
+當你**建立一個 Vuex store**，通常會這樣寫：
 
 ```
 const store = new Vuex.Store({
