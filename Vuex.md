@@ -42,9 +42,9 @@ updTeacher(state, teachers) {
 ```
 🔹 參數說明
 
-mutation: 第1個參數永遠是 state, 是自動傳入的該模組（或全域 store）的 state。
+**state** :  mutation 第1個參數永遠是 state, 是自動傳入的該模組（或全域 store）的 state。
 
-teachers:commit 時你傳入的 payload
+**teachers** :commit 時你傳入的 payload
 
 ***
 
