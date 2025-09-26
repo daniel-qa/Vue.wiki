@@ -93,6 +93,13 @@ computed: {
 
 ***
 
+### action
+
+**Vuex 的設計裡，action 最後還是要靠 commit mutation 來更新 state，這是核心規則**
+
+
+***
+
 
 * [Vuex 目錄結構](https://github.com/daniel-qa/Vue/wiki/Vuex-%E7%9B%AE%E9%8C%84%E7%B5%90%E6%A7%8B)
 
