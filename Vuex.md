@@ -25,6 +25,26 @@ this.$store.commit('user/updTeacher', this.updTeachers)
 | this.updTeachers | ✅ payload：傳遞資料 | 傳給 updTeacher 的參數（通常是要更新的老師資料） |
 
 
+* updTeacher 的 muation
+
+```
+updTeacher(state, teachers) {
+    if (teachers && teachers.length) {
+        teachers.forEach((item) => {
+            let index = state.teachers.findIndex(t => t.id == item.id)
+            debugger
+            if (index > -1) {
+                state.teachers.splice(index, 1, item)
+            }
+        })
+    }
+}
+```
+🔹 參數說明
+參數	說明
+state	Vuex 自動傳入的該模組（或全域 store）的 state。mutation 第1個參數永遠是 state。
+teachers	commit 時你傳入的 payload（這裡是 this.updTeachers）。
+
 ***
 
 * **版本概念**
