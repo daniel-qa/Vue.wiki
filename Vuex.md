@@ -41,9 +41,10 @@ updTeacher(state, teachers) {
 }
 ```
 🔹 參數說明
-參數	說明
-state	Vuex 自動傳入的該模組（或全域 store）的 state。mutation 第1個參數永遠是 state。
-teachers	commit 時你傳入的 payload（這裡是 this.updTeachers）。
+
+mutation: 第1個參數永遠是 state, 是自動傳入的該模組（或全域 store）的 state。
+
+teachers:commit 時你傳入的 payload
 
 ***
 
