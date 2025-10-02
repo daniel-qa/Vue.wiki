@@ -115,8 +115,3 @@
 
 
 
-### 8. 版本與演進 (標籤化歸納)
-
-* ES6 (2015) → 現代 JS 的基礎 (let/const, 箭頭函式, class, Promise, 展開運算子)
-* ES2017+ → async/await, Object.entries, Optional chaining (?.)
-* 最新 (ES2024) → 正則新特性、陣列操作方法 (如 toSorted)
