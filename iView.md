@@ -26,6 +26,15 @@ Vue 渲染這個元件時，**會把 < span class="product-name">... 放在 DOM 
 而 **< div slot="content"> 是 Tooltip 彈出的內容，預設隱藏，只有觸發時才顯示**。
 
 
+* **transferClassName="tooltip-quota-overview"**
+
+**transferClassName** 是指 浮層（tooltip/popover）被傳送到 document.body 時，額外加上的 class 名稱。
+
+**transfer**：代表這個 tooltip **不會渲染在原本的父層**，而是 動態掛到 document.body（避免被父層的 overflow:hidden、z-index 等影響）。
+
+**transferClassName="tooltip-quota-overview"**：讓這個被「傳送」出去的浮層，有一個可以**客製化樣式的 class**。
+
+***
 
 * **建議**：Tooltip max-width 應略大或等於 solot 的 max-width 
 
