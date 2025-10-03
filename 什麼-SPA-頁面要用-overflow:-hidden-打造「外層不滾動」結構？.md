@@ -25,6 +25,14 @@
 
 
 ```
+/* 外層容器：固定高度 & 不滾動 */
+.app-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden; /* ✨關鍵：鎖住外層滾動 */
+}
+
 /* Content 是主要內容區 */
 .content {
   flex: 1;
