@@ -12,11 +12,13 @@ for vue2 版本
 
 ```
 <Tooltip>
-  <!-- 這裡是觸發 Tooltip 的區塊，也就是“表格中會看到的內容” -->
-  <span class="product-name">HiTeach 配額授權管理 (1)</span>
+  <!-- 這裡是觸發 Tooltip 的區塊，也就是“實際會看到的內容” -->
+  <span class="product-name">HiTeach 配額授權管理</span>
 
   <!-- 這裡才是 Tooltip 彈出來的內容 -->
-  <div slot="content">我是 Tooltip 的內容</div>
+  <div slot="content">
+     我是 Tooltip 的內容
+  </div>
 </Tooltip>
 ```
 Vue 渲染這個元件時，**會把 < span class="product-name">... 放在 DOM 中**，
