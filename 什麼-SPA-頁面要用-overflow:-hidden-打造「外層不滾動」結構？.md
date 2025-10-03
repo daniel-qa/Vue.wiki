@@ -2,6 +2,48 @@
 
 **SPA 不會像傳統網站那樣切換頁面，而是透過前端框架（如 Vue、React）動態切換內容區塊。**
 
+### 範例代碼 (概念說明)
+
+```
+<template>
+  <div class="app-container">
+    <header class="header">這是 Header（固定不動）</header>
+
+    <div class="main">
+      <aside class="sidebar">這是 Sidebar（固定不動）</aside>
+
+      <div class="content">
+        <div class="scroll-area">
+          <!-- 模擬很多內容 -->
+          <p v-for="i in 100" :key="i">這是第 {{ i }} 行內容</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</template>
+```
+
+
+```
+/* Content 是主要內容區 */
+.content {
+  flex: 1;
+  background: #fafafa;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* ✨ 真正可滾動的區塊 */
+.scroll-area {
+  flex: 1;
+  overflow-y: auto; /* ✅ 只讓這裡滾動 */
+  padding: 20px;
+}
+```
+
+***
+
 這種設計有一個核心目標：
 
 **👉 主框架不動、內容切換流暢、狀態不重置。**
