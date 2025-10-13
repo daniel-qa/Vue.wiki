@@ -50,11 +50,13 @@ git update-index --skip-worktree appsettings.Development.json
 
 👉 推薦你用這個。
 
-**要恢復追蹤只要：**
+**恢復追蹤：**
 
 ```
 git update-index --no-skip-worktree appsettings.Development.json
+git update-index --no-skip-worktree ClientApp/src/store/module/config.js
 ```
+
 
 
 一前會設定前端和後端的設定檔
