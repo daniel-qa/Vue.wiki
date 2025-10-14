@@ -5,7 +5,7 @@ for vue2 版本
 
 **iView 3.x → 套件名是 iview（Vue 2）**。 iView 改名 → **view-design 4.x（Vue 2）**。
 
-**版本 view-design 4.7.0，屬於 Vue 2 的最後一代版本**，算是相對穩定的。
+**版本 view-design 4.7.0，屬於 Vue 2 的最後一代版本**，算是相對穩定的。 [官方連結](https://v4.iviewui.com/docs/introduce)
 
 
 ## Tooltip
