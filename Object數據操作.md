@@ -1,5 +1,13 @@
 Object數據操作
 
+* 新增一筆值
+
+```
+aprule.irs = "true";
+```
+如果 irs 屬性不存在，則會新增該屬性並賦值。
+
+如果 irs 屬性已經存在，則會更新該屬性的值為 "true"。
 
 * [Object](https://github.com/daniel-qa/Vue/wiki/Object)
 
