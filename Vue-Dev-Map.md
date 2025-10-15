@@ -16,6 +16,8 @@
 * **物件 / 陣列**
   - 物件屬性存取 → Vue props 綁定時常用
    
+  - [Array 數據操作](https://github.com/daniel-qa/Vue/wiki/Array)
+
   - [Object數據操作](https://github.com/daniel-qa/Vue/wiki/Object%E6%95%B8%E6%93%9A%E6%93%8D%E4%BD%9C)
 
 * **運算子**
