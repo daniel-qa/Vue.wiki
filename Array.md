@@ -1,5 +1,21 @@
 # Array
 
+* Find
+
+```
+const irsItem = this.integratedQuotaServiceItems.find(
+  item => item.aprule && item.aprule.hasOwnProperty('irs')
+)
+
+if (irsItem) {
+  const newItem = JSON.parse(JSON.stringify(irsItem)) // 深拷貝一份
+  newItem.aprule.irs = 'false'
+  console.log('新資料：', newItem)
+  console.log('原資料未被改動：', this.integratedQuotaServiceItems)
+}
+```
+
+
 * 複製陣列
 
 ```
