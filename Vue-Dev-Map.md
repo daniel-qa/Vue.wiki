@@ -89,7 +89,7 @@
   - ```this.$forceUpdate()```  // Vue 2 / Vue 3 Options API 可用
 
 * [**響應式 (Reactivity)**](https://github.com/daniel-qa/Vue/wiki/%E9%9F%BF%E6%87%89%E5%BC%8F-(Reactivity))
-  - [this.$set / Vue.set] → 新增屬性保持響應式
+  - [this.$set / Vue.set](https://github.com/daniel-qa/Vue/wiki/this.$set---Vue.set%5D) → 新增屬性保持響應式
   - ref / reactive / computed / watch (Vue 3 API)
   - 對應 JS 概念：物件/陣列的淺拷貝 vs 深拷貝
 
