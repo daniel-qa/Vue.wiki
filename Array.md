@@ -2,6 +2,7 @@
 
 * Find
 
+.find() 回傳的是原物件的引用，**修改就等於改原資料**。
 ```
 const irsItem = this.integratedQuotaServiceItems.find(
   item => item.aprule && item.aprule.hasOwnProperty('irs')
