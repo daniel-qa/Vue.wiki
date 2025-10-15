@@ -8,8 +8,6 @@ if (irsItem) {
 ```
 ### 執行邏輯：
 
-if (irsItem)
-→ 確保你真的有找到那一筆資料。
 
 if (!irsItem.aprule)
 → 如果 aprule 是 null 或 undefined，先幫它補上一個空物件。
