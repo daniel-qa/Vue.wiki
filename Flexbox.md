@@ -23,7 +23,7 @@
 }
 ```
 
-由於 .search-area 使用 display: flex 布局，margin-left: auto 會自動將按鈕推到容器的最右側
+**由於 .search-area 使用 display: flex 布局，margin-left: auto 會自動將按鈕推到容器的最右側**
 
 margin-left: auto 是 flex 排版中讓元素「自動推向右邊」的簡潔解法
 
