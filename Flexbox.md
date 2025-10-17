@@ -8,7 +8,7 @@
 <div class="search-area">
     
 	<Input class="search-input light-iview-input"  v-model="keyword" style="width:250px" />	
-	<Button type="primary" @click="handleConfirmSelection" :disabled="disabled" style="margin-left: auto;">確認選擇</Button>
+	<Button type="primary" @click="handleSelection" :disabled="disabled" style="margin-left: auto;">確認選擇</Button>
 
 </div>
 ```
