@@ -1,5 +1,37 @@
-# Flexbox
 
+
+### 按鍵靠右
+
+用 Flexbox 排版（最推薦、最現代）
+
+```
+<div class="search-area">
+    
+	<Input class="search-input light-iview-input"  v-model="keyword" style="width:250px" />	
+	<Button type="primary" @click="handleConfirmSelection" :disabled="disabled" style="margin-left: auto;">確認選擇</Button>
+
+</div>
+```
+
+```
+.search-area {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+}
+```
+
+由於 .search-area 使用 display: flex 布局，margin-left: auto 會自動將按鈕推到容器的最右側
+
+margin-left: auto 是 flex 排版中讓元素「自動推向右邊」的簡潔解法
+
+如果元件要靠左，使用Flexbox預設即可
+
+
+
+***
 容器（Flex Container）： 將需要使用 Flexbox 進行布局的元素設置為 Flex 容器。這可以通過將 display 屬性設置為 flex 或 inline-flex 來實現。
 ```
 .flex-container {
