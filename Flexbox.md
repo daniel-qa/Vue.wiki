@@ -2,7 +2,7 @@
 
 ### 按鍵靠右
 
-用 Flexbox 排版（最推薦、最現代）
+用 Flexbox 排版（最推薦、最現代）; **margin-left: auto**
 
 ```
 <div class="search-area">
