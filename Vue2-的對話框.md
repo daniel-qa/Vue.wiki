@@ -5,21 +5,23 @@ Vue2 的對話框
 handleAuthModeChange(mode) {
   // 跳出確認對話框
   this.$confirm(
-    this.$t('auth.confirmChangeMode'),   // 內容訊息
-    this.$t('common.confirmTitle'),      // 標題
+    '您確定要切換授權模式嗎？',   // 內容訊息 (硬編碼)
+    '確認操作',                   // 標題 (硬編碼)
     {
-      confirmButtonText: this.$t('common.confirm'),
-      cancelButtonText: this.$t('common.cancel'),
+      confirmButtonText: '確定',
+      cancelButtonText: '取消',
       type: 'warning'
     }
   )
     .then(() => {
-      // 使用者按下「確認」
+      // 使用者按下「確定」
+
       if (mode === 'auto') {
         const canUse = this.avaliable - this.allocated;
 
         if (canUse === 0 || this.unauthorizedTeachers.length > canUse) {
-          this.$message.error(this.$t('auth.insufficientAuth'));
+          // 資源不足的錯誤訊息 (硬編碼)
+          this.$message.error('可用授權資源不足！');
           this.$nextTick(() => {
             this.authMode = 'manual';
           });
@@ -35,7 +37,9 @@ handleAuthModeChange(mode) {
     })
     .catch(() => {
       // 使用者按下「取消」
-      this.$message.info(this.$t('common.operationCancelled'));
+
+      // 取消操作的提示訊息 (硬編碼)
+      this.$message.info('操作已取消');
       // 回復原本狀態
       this.$nextTick(() => {
         this.authMode = this.authMode === 'auto' ? 'manual' : 'auto';
