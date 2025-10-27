@@ -4,6 +4,8 @@
 
 * [iView](https://github.com/daniel-qa/Vue/wiki/iView)
 
+* [Vue2](https://github.com/daniel-qa/Vue/wiki/Vue-2)
+
 * [Vue3](https://github.com/daniel-qa/Vue/wiki/Vue3)
 
 * [手工訂製](https://github.com/daniel-qa/Vue/wiki/%E6%89%8B%E5%B7%A5%E8%A8%82%E8%A3%BD)
