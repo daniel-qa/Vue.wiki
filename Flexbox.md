@@ -1,6 +1,10 @@
 
 ### [自動縮放](https://github.com/daniel-qa/Vue/wiki/FlexBox%E8%87%AA%E5%8B%95%E7%B8%AE%E6%94%BE)
 
+```
+flex: auto → 1 1 auto（可伸可縮，依內容初始）
+```
+
 ### 按鍵靠右
 
 用 Flexbox 排版（最推薦、最現代）; **margin-left: auto**
