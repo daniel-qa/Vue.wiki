@@ -1,5 +1,8 @@
 Vue 2
 
+
+* [vuedraggable 拖曳排序套件](https://github.com/daniel-qa/Vue/wiki/vuedraggable)
+
 * [Vue2 的對話框](https://github.com/daniel-qa/Vue/wiki/Vue2-%E7%9A%84%E5%B0%8D%E8%A9%B1%E6%A1%86)
 
 * [vue2 的 tag](https://element.eleme.io/#/zh-CN/component/tag#events)
