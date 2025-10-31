@@ -37,6 +37,12 @@ export default {
     }
   }
 }
-
-
 ```
+
+v-model="fileList"	綁定資料陣列，自動同步順序
+
+item-key="id"	指定唯一 key（必要）
+
+@end="onDragFilesEnd"	拖曳結束事件（可以儲存順序）
+
+#item slot	自訂每個項目的渲染方式
