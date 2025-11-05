@@ -1,3 +1,18 @@
+* **架構**
+
+* Kestrel Web Server（ASP.NET Core 內建的 HTTP 伺服器）
+
+用一句比喻講完：
+
+🔹「Kestrel」是老闆，
+
+🔹「Thread」是廚師，
+
+🔹「Task」是訂單。
+
+老闆收到訂單（HTTP Request），派廚師（Thread）去做，
+廚師把訂單（Task）拿去執行，遇到要等的時候（await），
+就先處理別的單，等食材回來再繼續煮。
 
 * 同步/非同步
 
