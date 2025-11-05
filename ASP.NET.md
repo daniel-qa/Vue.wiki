@@ -1,3 +1,7 @@
+
+
+* [cosmos DB 操作](https://github.com/daniel-qa/Vue/blob/main/PIC/azure_comos%20%E6%93%8D%E4%BD%9C.png?raw=true)
+
 * **架構**
 
 * Kestrel Web Server（ASP.NET Core 內建的 HTTP 伺服器）
