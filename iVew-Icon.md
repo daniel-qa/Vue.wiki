@@ -1,2 +1,7 @@
 
 [iVew Icon](https://v4.iviewui.com/components/icon)
+
+
+```
+<Icon type="ios-information-circle-outline" />
+```
