@@ -9,6 +9,8 @@ for vue2 版本
 
 ## [iVew Table](https://github.com/daniel-qa/Vue/wiki/iVew-Table)
 
+## [Icon](https://github.com/daniel-qa/Vue/wiki/iVew-Icon)
+
 ## [Tag](https://github.com/daniel-qa/Vue/wiki/View-UI-Tag)
 
 ## Tooltip
