@@ -7,6 +7,7 @@ for vue2 版本
 
 **版本 view-design 4.7.0，屬於 Vue 2 的最後一代版本**，算是相對穩定的。 [官方連結](https://v4.iviewui.com/docs/introduce)
 
+## [iVew Table](https://github.com/daniel-qa/Vue/wiki/iVew-Table)
 
 ## [Tag](https://github.com/daniel-qa/Vue/wiki/View-UI-Tag)
 
