@@ -7,12 +7,8 @@
     <Button @click="isModalOpen = true">開啟彈窗</Button>
 
     <!-- Modal -->
-    <Modal
-      v-model="isModalOpen"
-      width="600"
-      footer-hide
-      @on-visible-change="onModalChange"
-    >
+    <Modal v-model="isModalOpen" width="600" footer-hide @on-visible-change="onModalChange">
+
       <!-- 自訂標題 -->
       <div slot="header" class="modal-header">
         這是 Modal 標題
@@ -22,6 +18,7 @@
       <div class="modal-body">
         這裡是彈窗的內容。
       </div>
+
     </Modal>
   </div>
 </template>
