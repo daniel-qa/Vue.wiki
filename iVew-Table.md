@@ -63,6 +63,10 @@
 
 * 欄寬
 
+width: 固定寬度
+
+minWidth: 最小寬度（比較常用）
+
 ```
 columns: [
   {
