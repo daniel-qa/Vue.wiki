@@ -59,5 +59,15 @@
         }
     }
 </script>
+```
 
+* 欄寬
+
+```
+columns: [
+  {
+    title: '姓名',
+    key: 'name',
+    width: 120
+  },
 ```
