@@ -1,9 +1,9 @@
 [iVew Table](https://v4.iviewui.com/components/table) 
 
 
-1 . 要先制定欄位的 Data Schema ，(:columns="columns1")
+* 1 . 要先制定欄位的 Data Schema ，(:columns="columns1")
 
-2 . 設定資料  (:data="data1")
+* 2 . 設定資料  (:data="data1")
 
 
 
