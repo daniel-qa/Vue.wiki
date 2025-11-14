@@ -9,7 +9,7 @@ for vue2 版本
 
 ## [Modal](https://github.com/daniel-qa/Vue/wiki/iView%E2%80%90Modal)
 
-## [iVew Table](https://github.com/daniel-qa/Vue/wiki/iVew-Table)
+## [Table](https://github.com/daniel-qa/Vue/wiki/iVew-Table)
 
 ## [Icon](https://github.com/daniel-qa/Vue/wiki/iVew-Icon)
 
