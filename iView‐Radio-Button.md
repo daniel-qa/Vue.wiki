@@ -1,3 +1,42 @@
 
 [#](https://iview.github.io/components/radio)
 
+
+iView 的 <Radio> 有支援 type="button" 和 label，但 沒有直接提供 block 類型。
+不過 <Radio-group> 裡的每個 <Radio> 都是行內元素，我們可以用 CSS 讓它變成 block。
+
+➤ **每個 Radio 都變成獨立一行**
+
+```
+<template>
+  <div>
+    <Radio v-model="disabledSingle" disabled class="radio-block">Radio</Radio>
+
+    <Radio-group v-model="disabledGroup">
+      <Radio label="金斑蝶" disabled class="radio-block"></Radio>
+      <Radio label="爪哇犀牛" class="radio-block"></Radio>
+      <Radio label="印度黑羚" class="radio-block"></Radio>
+    </Radio-group>
+  </div>
+</template>
+
+<script>
+export default {
+  data () {
+    return {
+      disabledSingle: true,
+      disabledGroup: '爪哇犀牛'
+    }
+  }
+}
+</script>
+
+<style>
+.radio-block {
+  display: block;
+  margin-bottom: 6px; /* 可加可不加，看你爽度 */
+}
+</style>
+```
+
+
