@@ -39,4 +39,4 @@ export default {
 </style>
 ```
 
-
+* **Radio-group : 綁定整組選項的選取結果**
