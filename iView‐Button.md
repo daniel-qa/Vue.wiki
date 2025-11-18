@@ -18,5 +18,5 @@
     }
 </script>
 ```
-![替代文字](圖片網址)
+
 ![](https://ask.qcloudimg.com/raw/yehe-1935fe496ecd940/3aax6czry9.png)
