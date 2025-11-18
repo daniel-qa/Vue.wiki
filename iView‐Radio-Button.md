@@ -42,6 +42,6 @@ export default {
 
 * **Radio-group : 綁定整組選項的選取結果**
 
-* **v-model 綁定單選按鈕的值**
+* **v-model 綁定單選按鈕的值** (被選中 ⇒ true，沒選 ⇒ false)
 
 **< RadioGroup>，預設就是「只能選一個」的互斥選項組。**
