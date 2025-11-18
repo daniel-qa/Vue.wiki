@@ -10,7 +10,7 @@ iView 的 <Radio> 有支援 type="button" 和 label，但 沒有直接提供 blo
 ```
 <template>
   <div>
-    <Radio-group v-model="disabledGroup">
+    <Radio-group v-model="selectedOption">
       <Radio label="金斑蝶" disabled class="radio-block"></Radio>
       <Radio label="爪哇犀牛" class="radio-block"></Radio>
       <Radio label="印度黑羚" class="radio-block"></Radio>
@@ -26,7 +26,7 @@ export default {
   data () {
     return {
       disabledSingle: true,
-      disabledGroup: '爪哇犀牛'
+      selectedOption: '爪哇犀牛'
     }
   }
 }
