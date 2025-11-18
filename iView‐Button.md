@@ -19,4 +19,4 @@
 </script>
 ```
 
-![alt](https://ask.qcloudimg.com/raw/yehe-1935fe496ecd940/3aax6czry9.png)
+[](https://ask.qcloudimg.com/raw/yehe-1935fe496ecd940/3aax6czry9.png)
