@@ -13,7 +13,14 @@ row（預設） → flex-basis 表現得像「寬度」
 
 column → flex-basis 表現得像「高度」
 ```
+```
+display: flex;
+justify-content: center;
+flex-basis: 100%;
+```
+✔ flex-basis: 100% → 元素在 flex container 裡佔整列
 
+✔ justify-content: center → 讓裡面的東西置中
 
 
 ### [自動縮放](https://github.com/daniel-qa/Vue/wiki/FlexBox%E8%87%AA%E5%8B%95%E7%B8%AE%E6%94%BE)
