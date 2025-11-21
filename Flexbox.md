@@ -1,3 +1,20 @@
+### flex-basis: 100%
+
+占滿整行
+
+一般作為 寬度的設定——
+
+但更精準地說，它是 Flex item 在分配空間時的“基準大小”。
+
+如果你的 flex 方向是：
+
+```
+row（預設） → flex-basis 表現得像「寬度」
+
+column → flex-basis 表現得像「高度」
+```
+
+
 
 ### [自動縮放](https://github.com/daniel-qa/Vue/wiki/FlexBox%E8%87%AA%E5%8B%95%E7%B8%AE%E6%94%BE)
 
