@@ -1,5 +1,4 @@
-* 先看 API wiki  [#](http://163.228.141.122:4963/TEAMMODEL/TEAMModelOS/wiki/%25E5%2588%2586%25E4%25BA%25AB%25E8%25AA%25B2%25E7%25B6%25B1)
-
+* 先看 API wiki  
 
 * **取得被分享的課綱**
 
