@@ -6,3 +6,6 @@ ERD = Entity-Relationship Diagram（實體關係圖）
 * **Entity**
 
 **Entity = 系統裡「能被獨立辨識」的一種資料物件，並且具有自己的唯一識別（ID），以及一組屬性（欄位）。**
+
+
+一般也會叫 **Data Model** (討論常用語)
