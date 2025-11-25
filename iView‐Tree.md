@@ -1,6 +1,7 @@
 
 [#](https://iview.github.io/components/tree)
 
+學科固定展開、點擊後展開冊別、每個節點都可勾選;支援父子連動
 
 ```
 <template>
