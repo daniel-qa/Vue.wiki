@@ -3,6 +3,8 @@
 
 學科固定展開、點擊後展開冊別、每個節點都可勾選;支援父子連動
 
+**expand: false**  // 預設收起，true 則展開
+
 ```
 <template>
   <div style="padding: 20px;">
