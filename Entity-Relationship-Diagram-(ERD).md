@@ -1,5 +1,5 @@
 
-[#](https://www.cdata.com/blog/data-modeling-examples?utm_source=chatgpt.com)
+[#你需要了解的資料建模範例和類型](https://www.cdata.com/blog/data-modeling-examples?utm_source=chatgpt.com)
 
 **ERD = Entity-Relationship Diagram（實體關係圖）**
 
