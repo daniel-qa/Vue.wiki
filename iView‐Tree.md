@@ -42,5 +42,103 @@
     </div>
   </div>
 </template>
+```
 
+```
+<script>
+export default {
+  data() {
+    return {
+      subjectTreeData: [
+        {
+          title: '國語文',
+          key: 'chinese',
+          expand: true,
+          children: [
+            { title: '第一冊', key: 'chinese-1' },
+            { title: '第二冊', key: 'chinese-2' },
+            { title: '第三冊', key: 'chinese-3' }
+          ]
+        },
+        {
+          title: '數學',
+          key: 'math',
+          expand: true,
+          children: [
+            { title: '第一冊', key: 'math-1' },
+            { title: '第二冊', key: 'math-2' },
+            { title: '第三冊', key: 'math-3' }
+          ]
+        },
+        {
+          title: '英語',
+          key: 'english',
+          expand: true,
+          children: [
+            { title: '第一冊', key: 'english-1' },
+            { title: '第二冊', key: 'english-2' }
+          ]
+        }
+      ],
+      selectedItems: []
+    };
+  },
+
+  methods: {
+    // 重新整理已選項目
+    updateSelections(checkedNodes) {
+      const list = [];
+
+      const walk = node => {
+        if (node.checked) list.push({ key: node.key, title: node.title, isParent: !!node.children });
+        if (node.children) node.children.forEach(walk);
+      };
+
+      checkedNodes.forEach(walk);
+      this.selectedItems = list;
+    },
+
+    // 移除 Tag 時，同步取消樹狀選取
+    removeItem(item) {
+      const uncheck = nodes => {
+        nodes.forEach(n => {
+          if (n.key === item.key) n.checked = false;
+          if (n.children) uncheck(n.children);
+        });
+      };
+
+      uncheck(this.subjectTreeData);
+      this.selectedItems = this.selectedItems.filter(x => x.key !== item.key);
+      this.$Message.info(`已移除 ${item.title}`);
+    },
+
+    // 清空所有勾選
+    clearAll() {
+      const clear = nodes => {
+        nodes.forEach(n => {
+          n.checked = false;
+          if (n.children) clear(n.children);
+        });
+      };
+
+      clear(this.subjectTreeData);
+      this.selectedItems = [];
+      this.$Message.info('已清除所有選擇');
+    },
+
+    // 取得已選項目
+    getSelected() {
+      const result = {
+        subjects: this.selectedItems.filter(i => i.isParent),
+        volumes: this.selectedItems.filter(i => !i.isParent)
+      };
+
+      console.log('選中的資料:', result);
+      this.$Message.success(`學科 ${result.subjects.length}，冊別 ${result.volumes.length}`);
+
+      return result;
+    }
+  }
+};
+</script>
 ```
