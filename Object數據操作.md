@@ -1,4 +1,4 @@
-* 判斷有沒有回傳值
+* **判斷有沒有回傳值**
 
 ```
 if (res.data && Object.keys(res.data).length > 0) {
@@ -7,11 +7,10 @@ if (res.data && Object.keys(res.data).length > 0) {
   // 沒資料
 }
 ```
-res.data：確保不是 null 或 undefined
+**res.data：確保不是 null 或 undefined**
 
-Object.keys(res.data).length：物件的屬性數量，如果是 0 就代表沒有資料
+**Object.keys(res.data).length：物件的屬性數量，如果是 0 就代表沒有資料**
 
-這樣就能安全判斷物件是否有內容。
 
 * **新增一筆值**
 
