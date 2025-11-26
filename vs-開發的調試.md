@@ -7,6 +7,8 @@ VS 上方選單：Debug（偵錯） → Windows（視窗） → Exception Settin
 
 ![alt](https://github.com/daniel-qa/Vue/blob/main/PIC/VS%20%E4%BE%8B%E5%A4%96%E7%8B%80%E6%B3%81%E8%A8%AD%E5%AE%9A.png?raw=true)
 
+取消鉤選，可以避刷在 Run Debug 時，一直被警告中斷的情形
+
 * 忽略憑證的檢查
 
 ```
