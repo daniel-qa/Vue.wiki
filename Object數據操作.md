@@ -1,3 +1,13 @@
+* **複製 Object**
+
+```
+// 複製 Object
+this.sharedSyllabusMapping = res ? { ...res } : {};
+
+// 複製陣列
+this.sharedSyllabusMapping = Array.isArray(res) ? [...res] : [];
+```
+
 * **判斷有沒有回傳值**
 
 ```
