@@ -1,6 +1,11 @@
 # vs 開發的調試
 
 
+* **例外狀況的調試**
+
+VS 上方選單：Debug（偵錯） → Windows（視窗） → Exception Settings（例外設定）
+
+
 * 忽略憑證的檢查
 
 ```
