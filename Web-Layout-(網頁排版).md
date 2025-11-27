@@ -40,3 +40,10 @@
 border: 1px solid #000; → 黑色簡單框線
 ```
 顏色用 red 也可以
+
+***
+* **簡單排版原則**
+
+**沒有 flex → block 排版**
+
+**有 flex → 預設 row，不會變 block**
