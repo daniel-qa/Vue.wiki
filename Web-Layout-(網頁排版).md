@@ -60,3 +60,25 @@ border: 1px solid #000; → 黑色簡單框線
 ```
 flex-wrap: wrap;
 ```
+
+* 如果要讓這個區塊真正像全螢幕覆蓋，可以配合定位：
+
+```
+<div style="
+    position: fixed; 
+    top: 0; 
+    left: 0; 
+    width: 100vw; 
+    height: 100vh; 
+    z-index: 1000;
+    display: flex; 
+    flex-direction: column;
+">
+    <!-- 你的內容 -->
+</div>
+```
+這樣就能創造出真正的全螢幕覆蓋效果！
+
+* 在最外層父容器中，100vh 和 100% 會相同。
+
+
