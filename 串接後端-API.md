@@ -7,7 +7,7 @@
 URL：{IES5 Domain}/common/volume/find-share
 ```
 
-由前面的字串會找到 Router ( 後端 CS)，後面的字串找到 HttpPost
+**由前面的字串會找到 Router** ( 後端 CS)，**後面的字串找到 HttpPost**
 
 ```
 /common/volume/find-share
