@@ -122,7 +122,7 @@
 
 ### 7 . [樣式與 UI 控制 (CSS / Vue 整合)](https://github.com/daniel-qa/Vue/wiki/%E6%A8%A3%E5%BC%8F%E8%88%87-UI-%E6%8E%A7%E5%88%B6-(CSS---Vue-%E6%95%B4%E5%90%88))
 
-* [Web Layout (網頁排版)]()
+* [Web Layout (網頁排版)](https://github.com/daniel-qa/Vue/wiki/Web-Layout-(%E7%B6%B2%E9%A0%81%E6%8E%92%E7%89%88))
 
 * [**Flexbox**](https://github.com/daniel-qa/Vue/wiki/Flexbox)
 
