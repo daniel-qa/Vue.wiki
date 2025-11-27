@@ -9,7 +9,7 @@
   <div style="height: 100vh; display: flex; flex-direction: column;">
     <!-- 上面 80%：彈性填滿 -->
     <div style="flex: 1; background: #f5f7fa;">
-    		 上面區塊（彈性放大）    
+    	        上面區塊（彈性放大）    
     </div>
     
     <!-- 下面固定 20% 高度 -->
