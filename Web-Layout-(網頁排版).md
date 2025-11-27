@@ -25,11 +25,11 @@
 </template>
 ```
 
-* display: flex → 父容器啟用 Flexbox
+* **display: flex → 父容器啟用 Flexbox**
 
 * flex-direction: column → 上下堆疊
 
-* 上面區塊 flex: 1 → 自動撐滿剩餘空間
+* 上面區塊 **flex: 1 → 自動撐滿剩餘空間**
 
 * 下面區塊 height: 20% → 固定高度
 
