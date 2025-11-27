@@ -4,19 +4,24 @@
 下方佔20%，上面佔80%
 
 ```
+<!-- 分享學校課網頁面-->
 <template>
-  <!-- 預設佔滿 100vh 可視高度 -->
-  <div style="height: 100vh; display: flex; flex-direction: column;">
-    <!-- 上面 80%：彈性填滿 -->
-    <div style="flex: 1; background: #f5f7fa;">
-    	        上面區塊（彈性放大）    
+    <!-- 預設佔滿 100vh 可視高度 -->
+    <div style="height: 100vh; display: flex; flex-direction: column;">
+
+        <!-- 上面 80%：彈性填滿 -->
+        <div style="flex: 1; background: #f5f7fa; border: 1px solid #000;margin:1px;">
+                    上面區塊（彈性放大）,至少佔 80%
+
+            <div style="height: 100px; border: 1px solid blue; margin: 2px;"> Test 撐開的高度</div>
+            
+        </div>
+
+        <!-- 下面固定 20% 高度 -->
+        <div style="height: 20%; background: #e0e0e0;">
+                    下面區塊（固定 20% 高度）                    
+        </div>
     </div>
-    
-    <!-- 下面固定 20% 高度 -->
-    <div style="height: 20%; background: #e0e0e0;">
-    		下面區塊（固定 20% 高度）                    
-    </div>
-  </div>
 </template>
 ```
 
