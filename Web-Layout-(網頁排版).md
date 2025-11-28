@@ -1,4 +1,26 @@
 
+
+* **上面 70%，下面 20%，10%** 
+
+上面 70% 高度，但內容變多時可以「往上撐開」，下面 20% + 10% 依然保持固定高度
+
+```
+<div style="height: 100vh; display: flex; flex-direction: column;">
+  <div style="min-height: 70%; flex: 1; background: #f5f5f5;">
+    上面至少 70%，內容多會往下撐大
+  </div>
+
+  <div style="height: 20%; background: #ddd;">
+    中間固定 20%
+  </div>
+
+  <div style="height: 10%; background: #bbb;">
+    底部固定 10%
+  </div>
+</div>
+
+```
+
 * **切分上下區塊**
 
 下方佔20%，上面佔80%
