@@ -1,24 +1,27 @@
 
 
-* **上面 70%，下面 20%，10%** 
+* **上面區塊 = 固定 70%（或至少 70%）, 下面 20%，10%**
 
-上面 70% 高度，但內容變多時可以「往上撐開」，下面 20% + 10% 依然保持固定高度
+上面區塊 = 固定 70%（或至少 70%）＋ 內容多就捲動，不要往下撐
 
 ```
 <div style="height: 100vh; display: flex; flex-direction: column;">
-  <div style="min-height: 70%; flex: 1; background: #f5f5f5;">
-    上面至少 70%，內容多會往下撐大
-  </div>
+    <!-- 上方固定高度 + scroll -->
+    <div style="height: 70%; overflow-y: auto; background: #f5f5f5;">
+        上面固定 70%，內容多會 scroll，不會往下撐
+        ...
+    </div>
 
-  <div style="height: 20%; background: #ddd;">
-    中間固定 20%
-  </div>
+    <!-- 中間固定 20% -->
+    <div style="height: 20%; background: #ddd;">
+        中間固定 20%
+    </div>
 
-  <div style="height: 10%; background: #bbb;">
-    底部固定 10%
-  </div>
+    <!-- 底部固定 10% -->
+    <div style="height: 10%; background: #bbb;">
+        底部固定 10%
+    </div>
 </div>
-
 ```
 
 * **切分上下區塊**
