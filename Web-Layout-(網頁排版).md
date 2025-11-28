@@ -72,6 +72,7 @@ border: 1px solid #000; → 黑色簡單框線
 
 
 ```
+// el-row 的中間框線
 <el-col :span="12" style="border-right: 1px solid #e8e8e8; box-shadow: 2px 0 4px rgba(0,0,0,0.05); height: 100%; ">
 ```
 
