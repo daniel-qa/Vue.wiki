@@ -70,6 +70,11 @@ border: 1px solid #000; → 黑色簡單框線
 ```
 顏色用 red 也可以
 
+
+```
+<el-col :span="12" style="border-right: 1px solid #e8e8e8; box-shadow: 2px 0 4px rgba(0,0,0,0.05); height: 100%; ">
+```
+
 ***
 * **簡單排版原則**
 
