@@ -1,3 +1,17 @@
+
+* **display:flex 預設就是水平排列**
+
+因為 flex-direction 的預設值是：
+
+```
+flex-direction: row;
+```
+
+也就是 主軸 = 水平軸，元素就會自然「從左排到右」。
+
+***
+
+
 ### flex-basis: 100%
 
 占滿整行
