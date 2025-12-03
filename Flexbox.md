@@ -1,4 +1,32 @@
 
+
+* **分別貼齊左右側**
+
+用 el-col 排版
+
+```
+<!-- 標題與返回連結 -->
+<el-row style="width:100%; height:35px; margin-bottom:15px; display:flex; justify-content:space-between; align-items:center; padding-top:10px;">
+
+    <!-- 左側標題 -->
+    <el-col :span="12" style="display:flex; justify-content:flex-start; align-items:center; padding-left:20px;">
+        <h2 style="margin:0; color:#333; font-size:18px; font-weight:bold;">
+            分享學校課網
+        </h2>
+    </el-col>
+
+    <!-- 右側返回 -->
+    <el-col :span="12" style="display:flex; justify-content:flex-end; align-items:center; padding-right:20px;">
+        <a href="javascript:void(0)" @click="closeTestPage" style="color:#2d8cf0; text-decoration:none; font-size:14px; display:flex; align-tems:center;">
+            <Icon type="md-arrow-round-back" style="margin-right:5px; font-size:16px;" />
+            返回
+        </a>
+    </el-col>
+</el-row>
+```
+
+
+
 * **display:flex 預設就是水平排列**
 
 因為 flex-direction 的預設值是：
