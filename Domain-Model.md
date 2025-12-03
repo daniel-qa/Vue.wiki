@@ -1,6 +1,6 @@
 **Domain Model 專注在「業務邏輯是什麼」 以及 「物件之間的行為與規則」。**
 
-p.s 小專案的話，就組合著用，不必太拘泥
+
 
 
 Domain-Driven Design (DDD) 的思維下，即使底層是用 Cosmos DB，我們的領域模型設計應該要與持久層無關 (Persistence Ignorant)，專注於解決業務問題。
@@ -19,6 +19,7 @@ Domain-Driven Design (DDD) 的思維下，即使底層是用 Cosmos DB，我們�
 
 領域狀態 (Domain State)：例如，name、type、syllabusIds 這些資料。
 
+**p.s 小專案的話，就組合著用，不必太拘泥**
 
 ***
 下面是相關參考:
