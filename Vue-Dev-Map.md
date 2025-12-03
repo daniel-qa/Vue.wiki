@@ -126,6 +126,6 @@
 
 * [**Flexbox**](https://github.com/daniel-qa/Vue/wiki/Flexbox)
 
-Flexbox (彈性盒子)	Flexbox 本身就在此處，用於一維佈局
+Flexbox (彈性盒子) 用於網頁排版佈局
 
 
