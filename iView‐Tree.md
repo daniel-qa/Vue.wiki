@@ -7,7 +7,19 @@
 ```
 handleTreeCheckChange(checkedNodes, node) 
 ```
+
+第二個參數 node 裡面有一個非常關鍵的屬性：
+
+👉 node.children
+
+**如果有內容 → 父節點**
+
+**如果沒有 → 葉子節點（子節點）**
+
+
   checkedNodes : 是全部的鉤選狀態
+
+
 
   node : 是當下被鉤選的節點 (選中或取消)
 
