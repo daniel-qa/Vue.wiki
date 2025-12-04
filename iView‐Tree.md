@@ -5,7 +5,7 @@
 **@on-check-change**  有鉤選時，觸發的事件
 
 ```
- handleTreeCheckChange(checkedNodes, node) 
+handleTreeCheckChange(checkedNodes, node) 
 ```
   checkedNodes : 是全部的鉤選狀態
 
