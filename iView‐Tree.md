@@ -4,6 +4,14 @@
 
 **@on-check-change**  有鉤選時，觸發的事件
 
+```
+ handleTreeCheckChange(checkedNodes, node) 
+
+  checkedNodes : 是全部的鉤選狀態
+
+  node : 是當下被鉤選的節點
+
+```
 **checked**	是否勾选 (父，子元件的狀態，都是獨立的)
 
 學科固定展開、點擊後展開冊別、每個節點都可勾選;支援父子連動
