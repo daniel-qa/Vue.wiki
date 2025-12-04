@@ -1,6 +1,10 @@
 
 [#](https://iview.github.io/components/tree)
 
+**selected**	是否选中子节点	==> 針對單一狀態
+
+**checked**	是否勾选(如果勾选，子节点也会全部勾选)  (基本上，就是全選)
+
 學科固定展開、點擊後展開冊別、每個節點都可勾選;支援父子連動
 
 **expand: false**  // 預設收起，true 則展開
