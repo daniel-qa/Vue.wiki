@@ -7,6 +7,8 @@
 
 
 
+**设置属性 stripe ，表格会间隔显示不同颜色，用于区分不同行数据。**
+
 ```
 <template>
     <Table :columns="columns1" :data="data1"></Table>
