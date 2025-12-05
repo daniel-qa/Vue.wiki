@@ -2,6 +2,12 @@
 [Tag](https://v4.iviewui.com/components/tag)
 
 
+* 顏色
+```
+<Tag color="warning">warning</Tag>
+```
+
+
 ```
 <template>
     <Tag>标签一</Tag>
