@@ -5,10 +5,6 @@
 
 * **2 . 設定資料  (:data="data1")**
 
-
-
-**设置属性 stripe ，表格会间隔显示不同颜色，用于区分不同行数据。**
-
 ```
 <template>
     <Table :columns="columns1" :data="data1"></Table>
@@ -77,3 +73,5 @@ columns: [
     width: 120
   },
 ```
+
+* **设置属性 stripe ，表格会间隔显示不同颜色，用于区分不同行数据。**
