@@ -7,7 +7,7 @@
 <Tag color="warning">warning</Tag>
 ```
 
-
+* Ex:
 ```
 <template>
     <Tag>标签一</Tag>
