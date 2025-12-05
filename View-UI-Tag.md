@@ -4,7 +4,7 @@
 
 * 顏色
 ```
-<Tag color="gold">warning</Tag>
+<Tag color="gold">gold</Tag>
 ```
 
 * Ex:
