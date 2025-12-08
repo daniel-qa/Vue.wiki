@@ -128,6 +128,6 @@
 
 Flexbox (彈性盒子) 用於網頁排版佈局
 
-* [拖曳/排序元件](https://github.com/daniel-qa/Vue/wiki/%E6%8B%96%E6%9B%B3-%E6%8E%92%E5%BA%8F%E5%85%83%E4%BB%B6)
+* [**拖曳/排序元件**](https://github.com/daniel-qa/Vue/wiki/%E6%8B%96%E6%9B%B3-%E6%8E%92%E5%BA%8F%E5%85%83%E4%BB%B6)
  
  Vue.Draggable
