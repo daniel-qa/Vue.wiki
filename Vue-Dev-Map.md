@@ -63,7 +63,7 @@
 
 * **Vue 常見場景**
   - 匯入組件、工具函式
-  - Vue Router 設定
+  - [Vue Router 設定](https://github.com/daniel-qa/Vue/wiki/Vue-Router-%E8%A8%AD%E5%AE%9A)
 
 ---
 
