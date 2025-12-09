@@ -10,6 +10,8 @@ Modal 就是「彈出視窗」。會覆蓋畫面、要求使用者先處理完�
   title="Title"
   :styles="{ top: '20px' }"
 >
+  <p>Content</p>
+</Modal>
 ```
 
 * ex 
