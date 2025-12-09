@@ -2,6 +2,16 @@ Modal 就是「彈出視窗」。會覆蓋畫面、要求使用者先處理完�
 
 [#](https://v4.iviewui.com/components/modal)
 
+* 位置高度調整
+
+```
+<Modal
+  v-model="modal9"
+  title="Title"
+  :styles="{ top: '20px' }"
+>
+```
+
 * ex 
 
 ```
