@@ -2,7 +2,7 @@
 [#](https://iview.github.io/components/radio)
 
 
-* Button 格式的
+* **Button style**
 
 ```
 <Radio-group v-model="button1" type="button">
