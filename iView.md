@@ -11,7 +11,7 @@ for vue2 版本
 
 ## [Button](https://github.com/daniel-qa/Vue/wiki/iView%E2%80%90Button)
 
-## [Radio](https://github.com/daniel-qa/Vue/wiki/iView%E2%80%90Radio-Button)
+## [Radio-group](https://github.com/daniel-qa/Vue/wiki/iView%E2%80%90Radio-Button)
 
 ## [Modal](https://github.com/daniel-qa/Vue/wiki/iView%E2%80%90Modal)
 
