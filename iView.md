@@ -21,6 +21,8 @@ for vue2 版本
 
 ## [Tag](https://github.com/daniel-qa/Vue/wiki/View-UI-Tag)
 
+## [Input](https://github.com/daniel-qa/Vue/wiki/iView%E2%80%90Input)
+
 ## Tooltip
 
 ```
