@@ -2,6 +2,19 @@
 [#](https://iview.github.io/components/radio)
 
 
+* Button 格式的
+
+```
+<Radio-group v-model="button1" type="button">
+	<Radio label="北京"></Radio>
+	<Radio label="上海"></Radio>
+	<Radio label="深圳"></Radio>
+	<Radio label="杭州"></Radio>
+</Radio-group>
+```
+
+***
+
 iView 的 <Radio> 有支援 type="button" 和 label，但 沒有直接提供 block 類型。
 不過 <Radio-group> 裡的每個 <Radio> 都是行內元素，我們可以用 CSS 讓它變成 block。
 
