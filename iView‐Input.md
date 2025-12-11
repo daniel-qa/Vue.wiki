@@ -1,3 +1,8 @@
+
+* 搜尋框
+
+固定寬度，有提示字串
+
 ```
 <Input v-model="keyword"
 	   placeholder="搜尋關鍵字"
