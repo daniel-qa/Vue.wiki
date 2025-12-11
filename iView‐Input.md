@@ -1,0 +1,9 @@
+```
+<Input v-model="keyword"
+	   placeholder="搜尋關鍵字"
+	   clearable
+	   @on-change="handleSearch"
+	   style="width: 260px;">
+<Icon slot="prefix" type="ios-search" />
+</Input>
+```
