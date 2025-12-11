@@ -5,7 +5,7 @@
 iView 的 <Radio> 有支援 type="button" 和 label，但 沒有直接提供 block 類型。
 不過 <Radio-group> 裡的每個 <Radio> 都是行內元素，我們可以用 CSS 讓它變成 block。
 
-➤ **每個 Radio 都變成獨立一行**
+* **每個 Radio 都變成獨立一行**
 
 ```
 <template>
