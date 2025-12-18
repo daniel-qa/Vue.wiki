@@ -5,6 +5,8 @@
 
 * **2 . 設定資料  (:data="data1")**
 
+columns 的 key，定義了 data 的排列依據
+
 ```
 <template>
     <Table :columns="columns1" :data="data1"></Table>
