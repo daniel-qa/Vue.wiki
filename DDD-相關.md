@@ -1,5 +1,6 @@
 DDD 相關
 
+[source](https://github.com/ddd-crew/free-ddd-learning-resources)
 
 DDD 是一種設計學科，其中你
 
