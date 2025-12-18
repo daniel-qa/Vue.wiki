@@ -1,5 +1,40 @@
 # Array
 
+* 格式化 map
+
+```
+// 組合 Table 需要資料
+
+// Colums (學校名稱，科目...)
+
+const baseSchoolColumn = {
+	title: '學校名稱',
+	key: 'schoolName',
+	align: 'center',
+	minWidth: 200,
+	render: (h, params) => {
+		return h(
+			'span',
+			{ style: { fontWeight: 'bold' } },
+			params.row.schoolName
+		);
+	}
+};
+
+const subjectToShareColumn = subject => ({
+	title: subject.name, // name → title
+	key: subject.id,     // id → key
+	align: 'center',
+	minWidth: 120
+});
+
+// 假設 this.overviewTableColums 已經存在
+this.shareListColumns = [
+	baseSchoolColumn,
+	...this.overviewTableColums.map(subjectToShareColumn)
+];
+```
+
 * **Find**
 
 .find() 回傳的是原物件的引用，**修改就等於改原資料**。
