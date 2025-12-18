@@ -21,6 +21,7 @@ const baseSchoolColumn = {
 	}
 };
 
+// 這裡定義了轉化格式的規則
 const subjectToShareColumn = subject => ({
 	title: subject.name, // name → title
 	key: subject.id,     // id → key
@@ -28,7 +29,7 @@ const subjectToShareColumn = subject => ({
 	minWidth: 120
 });
 
-// 假設 this.overviewTableColums 已經存在
+// 這裡使用了 map，套用 subjectToShareColumn 的規則做 Data Mapping
 this.shareListColumns = [
 	baseSchoolColumn,
 	...this.overviewTableColums.map(subjectToShareColumn)
