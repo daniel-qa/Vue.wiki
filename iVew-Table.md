@@ -3,7 +3,7 @@
 
 * **columns** : 欄位定義（表頭、對應資料、顯示方式）
 
-* data : 實際資料來源（每一列 row）
+* **data** : 實際資料來源（每一列 row）
 
 * < Table> : 負責把「columns × data」組合成表格
 
