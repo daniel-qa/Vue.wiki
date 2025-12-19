@@ -7,6 +7,16 @@
 
 * < Table> : 負責把「columns × data」組合成表格
 
+
+***
+
+```
+{
+  title: '英文',
+  render: (h, params) => params.row.english.status
+}
+```
+
 ***
 
 * **title:** 是表頭文字
