@@ -7,7 +7,7 @@
 
 * < Table> : 負責把「columns × data」組合成表格
 
-data 裡的每一筆資料，都要有包含 Colums 裡，定義的 key
+**data 裡的每一筆資料，都要有包含 Colums 裡，定義的 key**
 
 
 ***
