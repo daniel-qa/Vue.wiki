@@ -12,7 +12,7 @@
 第一個，就是對應的 key，這裡會是科目 ID
 
 ```
-english: { count: 10, unit: '冊', status: '全冊' },
+english: { count: 10, unit: '冊', status: '全冊' },  // 這個就是一格的內容，(Cell)
 ```
 
 
