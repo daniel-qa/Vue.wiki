@@ -9,11 +9,6 @@
 
 ***
 
-* **1 . 要先制定欄位 Data Schema ，(:columns="columns1")**
-
-* **2 . 設定資料  (:data="data1")**
-
-
 * **title:** 是表頭文字
 
 * **key:** 定義的是「這一欄對應 row 的哪個屬性」
