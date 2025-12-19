@@ -1,7 +1,7 @@
 [iVew Table](https://v4.iviewui.com/components/table) 
 
 
-* columns : 欄位定義（表頭、對應資料、顯示方式）
+* **columns** : 欄位定義（表頭、對應資料、顯示方式）
 
 * data : 實際資料來源（每一列 row）
 
