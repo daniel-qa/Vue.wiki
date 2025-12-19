@@ -7,7 +7,9 @@
 
 
 * **title** 是表頭文字
-**key** 是 預設情況下，用來**對應 row 資料的欄位名稱**
+
+* **key** 定義的是「這一欄對應 row 的哪個屬性」
+
 
 * **columns 是 View Schema（顯示結構），不是 Data Schema**
 columns 定義的是
