@@ -11,21 +11,11 @@
 * **key:** 定義的是「這一欄對應 row 的哪個屬性」
 
 
-* **columns 是 View Schema（顯示結構），不是 Data Schema**
-columns 定義的是
-
 ```
-「這個表格要顯示哪些欄位、怎麼顯示」
+data 裡的每一個物件，是一整列 row
+
+columns 裡的 key，只是「選擇其中哪些欄位要顯示」
 ```
-
-**columns 決定「畫面怎麼畫」，data 決定「資料長怎樣」**
-
-**colums 中，title 和 key 是固定的欄位**
-
-**key 定義的第一欄顯示的內容**
-
-**在 data 中，除了 key 定義的欄位外，其他都是資料欄位**
-
 
 ```
 <Table stripe
