@@ -52,7 +52,7 @@ shareListColumns: [
 shareListData: [
   {
     id: 1,
-    schoolName: '西宁市明光小学',
+    schoolName: '西宁市明光小学',                           // 第一欄
     english: { count: 10, unit: '冊', status: '全冊' },
     math: { count: 15, unit: '冊', status: '全冊' },
     chinese: { count: 8, unit: '冊', status: '全冊' }
