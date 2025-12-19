@@ -6,6 +6,9 @@
 * **2 . 設定資料  (:data="data1")**
 
 
+* **title** 是表頭文字
+**key** 是 預設情況下，用來**對應 row 資料的欄位名稱**
+
 * **columns 是 View Schema（顯示結構），不是 Data Schema**
 columns 定義的是
 
