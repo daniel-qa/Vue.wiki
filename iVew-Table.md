@@ -6,6 +6,14 @@
 * **2 . 設定資料  (:data="data1")**
 
 
+* **columns 是 View Schema（顯示結構），不是 Data Schema**
+columns 定義的是
+
+```
+「這個表格要顯示哪些欄位、怎麼顯示」
+```
+
+
 **colums 中，title 和 key 是固定的欄位**
 
 **key 定義的第一欄顯示的內容**
