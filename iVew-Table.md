@@ -65,65 +65,14 @@ shareListData: [
     chinese: { count: 6, unit: '冊', status: '6冊' }
   },
 ```
-
-
-
-
 ***
 
-```
-<template>
-    <Table :columns="columns1" :data="data1"></Table>
-</template>
-<script>
-    export default {
-        data () {
-            return {
-                columns1: [
-                    {
-                        title: 'Name',
-                        key: 'name'
-                    },
-                    {
-                        title: 'Age',
-                        key: 'age'
-                    },
-                    {
-                        title: 'Address',
-                        key: 'address'
-                    }
-                ],
-                data1: [
-                    {
-                        name: 'John Brown',
-                        age: 18,
-                        address: 'New York No. 1 Lake Park',
-                        date: '2016-10-03'
-                    },
-                    {
-                        name: 'Jim Green',
-                        age: 24,
-                        address: 'London No. 1 Lake Park',
-                        date: '2016-10-01'
-                    },
-                    {
-                        name: 'Joe Black',
-                        age: 30,
-                        address: 'Sydney No. 1 Lake Park',
-                        date: '2016-10-02'
-                    },
-                    {
-                        name: 'Jon Snow',
-                        age: 26,
-                        address: 'Ottawa No. 2 Lake Park',
-                        date: '2016-10-04'
-                    }
-                ]
-            }
-        }
-    }
-</script>
-```
+只要 data 裡「有足夠被 columns 用到的欄位」，Table 就能正常顯示；
+
+多的資料完全沒關係，少的只會影響該欄顯示，不會讓 Table 壞掉。
+
+ 不是「不行」，而是「顯示會是空或 undefined」。
+
 
 * 欄寬
 
