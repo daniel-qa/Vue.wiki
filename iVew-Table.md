@@ -7,7 +7,7 @@
 
 * < Table> : 負責把「columns × data」組合成表格
 
-
+***
 
 * **1 . 要先制定欄位 Data Schema ，(:columns="columns1")**
 
