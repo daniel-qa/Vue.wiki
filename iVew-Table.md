@@ -8,6 +8,16 @@
 **key 定義的是每一筆資料的辨別 ID**
 
 ```
+<Table stripe
+	   :columns="shareListColumns"
+	   :data="shareListData"
+	   border
+	   style="width: 100%;"
+	   :row-class-name="() => 'share-list-row'">
+</Table>
+```
+
+```
 shareListColumns: [
 {
   title: '學校名稱',
