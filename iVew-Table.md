@@ -9,7 +9,7 @@
 
 **data 裡的每一筆資料，都要有包含 Colums 裡，定義的 key**
 
-第一個，就對應的 key，這裡會正科目 ID
+第一個，就對應的 key，這裡會是科目 ID
 
 ```
 english: { count: 10, unit: '冊', status: '全冊' },
