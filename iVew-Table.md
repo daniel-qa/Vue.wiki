@@ -5,7 +5,7 @@
 
 * **2 . 設定資料  (:data="data1")**
 
-columns 的 key，定義了 data 的排列依據
+key 定義的是每一筆資料的辨別 ID
 
 ```
 <template>
