@@ -6,9 +6,9 @@
 * **2 . 設定資料  (:data="data1")**
 
 
-* **title** 是表頭文字
+* **title:** 是表頭文字
 
-* **key** 定義的是「這一欄對應 row 的哪個屬性」
+* **key:** 定義的是「這一欄對應 row 的哪個屬性」
 
 
 * **columns 是 View Schema（顯示結構），不是 Data Schema**
