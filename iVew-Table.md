@@ -10,6 +10,10 @@
 
 ***
 
+有 key：Table 幫你拿資料
+
+沒 key：你自己在 render 裡拿
+
 ```
 {
   title: '英文',
