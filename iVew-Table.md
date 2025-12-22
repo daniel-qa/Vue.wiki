@@ -218,3 +218,27 @@ const actionColumn = {
   }
 }
 ```
+
+```
+/* 處理編輯操作 */
+handleEdit(row) {
+	console.log('編輯學校:', row);
+	// TODO: 實作編輯功能
+	this.$Message.info(`編輯學校：${row.name}`);
+},
+
+/* 處理刪除操作 */
+handleDelete(row) {
+	this.$Modal.confirm({
+		title: '確認刪除',
+		content: `確定要刪除對 ${row.name} 的課綱分享嗎？`,
+		onOk: () => {
+			console.log('刪除學校:', row);
+			// TODO: 實作刪除功能
+			this.$Message.success(`已刪除對 ${row.name} 的分享`);
+		}
+	});
+},
+
+```
+
