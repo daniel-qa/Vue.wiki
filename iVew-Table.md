@@ -185,6 +185,8 @@ render: (h, params) => {
 
 * **新增 「操作」的 Button**
 
+這裡是 「編輯」，「刪除」
+
 ```
 const actionColumn = {
   title: '操作',
