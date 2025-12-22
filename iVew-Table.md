@@ -151,3 +151,34 @@ CSS
   font-weight: 500;
 }
 ```
+
+* Tooltip 
+
+```
+render: (h, params) => {
+	const value = params.row[subject.id];
+	
+	// Fake 冊別名稱列表
+	const tooltipContent = `• 英語——一年級下學期\n• 英語——二年級上學期\n• 英語學習 A`;
+	
+	return h('Tooltip', {
+	  props: {
+		content: tooltipContent,
+		placement: 'top-start',
+		theme: 'light',
+		maxWidth: 200,
+		transfer: true
+	  },
+	  style: {
+		zIndex: 9999
+	  }
+	}, [
+	  h('span', {
+		style: {
+		  color: '#2d8cf0',
+		  cursor: 'pointer'
+		}
+	  }, value)
+	]);
+}
+```
