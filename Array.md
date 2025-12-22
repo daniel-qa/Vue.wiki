@@ -1,5 +1,27 @@
 # Array
 
+* **Filter 過濾**
+
+濾掉不要的部分
+
+```
+this.overviewTableData = res.school
+    .filter(school => school.id !== this.curCode)
+    .map(school => {
+    const schoolData = {
+        id: school.id,
+        name: school.name
+    };
+    
+    // 為每個科目新增欄位，初始值為 0 冊
+    this.overviewSubjectList.forEach(subject => {
+        schoolData[subject.id] = '0冊';
+    });
+    
+    return schoolData;
+});
+```
+
 * **格式化 map**
 
 ```
