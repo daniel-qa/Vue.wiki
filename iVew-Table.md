@@ -129,5 +129,25 @@ render: (h, params) => {
     value
   )
 }
+```
 
+用 class
+
+```
+推薦：用 class（可維護性最好）
+Column
+render: (h, params) => {
+  const value = params.row[subject.id]
+  return h(
+    'span',
+    { class: 'table-subject-count' },
+    value
+  )
+}
+
+CSS
+.table-subject-count {
+  color: #2d8cf0;
+  font-weight: 500;
+}
 ```
