@@ -116,3 +116,18 @@ columns: [
 **table width: 100% + 欄位 minWidth = 自動滿版** 
 
 * **设置属性 stripe ，表格会间隔显示不同颜色，用于区分不同行数据。**
+
+
+* **改文字顏色 ( Cell)**
+
+```
+render: (h, params) => {
+  const value = params.row[subject.id]
+  return h(
+    'span',
+    { style: { color: '#2d8cf0' } },
+    value
+  )
+}
+
+```
