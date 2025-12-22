@@ -183,7 +183,7 @@ render: (h, params) => {
 }
 ```
 
-* 新增 「操作」的 Button
+* **新增 「操作」的 Button**
 
 ```
 const actionColumn = {
