@@ -182,3 +182,39 @@ render: (h, params) => {
 	]);
 }
 ```
+
+* 新增 「操作」的 Button
+
+```
+const actionColumn = {
+  title: '操作',
+  key: 'action',
+  align: 'center',
+  minWidth: 140,
+  render: (h, params) => {
+    return h('div', [
+      h('Button', {
+        props: {
+          type: 'text',
+          size: 'small'
+        },
+        style: { color: '#2d8cf0' },
+        on: {
+          click: () => this.handleEdit(params.row)
+        }
+      }, '編輯'),
+
+      h('Button', {
+        props: {
+          type: 'text',
+          size: 'small'
+        },
+        style: { color: '#ed4014' },
+        on: {
+          click: () => this.handleDelete(params.row)
+        }
+      }, '刪除')
+    ])
+  }
+}
+```
