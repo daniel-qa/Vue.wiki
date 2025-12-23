@@ -5,18 +5,27 @@
 
 ### 直接鉤選
 
-勾「第一個科目」
-
 ```
-mounted() {
-  this.$nextTick(() => {
-    const firstSubjectKey = this.subjectTreeData[0]?.key;
-    if (firstSubjectKey) {
-      this.$refs.subjectTree.setCheckedKeys([firstSubjectKey]);
+// 科目節點
+{
+  title: '數學',
+  key: subject.id,        // 👈 就是 subjectId
+  subjectId: subject.id,
+  children: [
+    {
+      title: '第一冊',
+      key: volume.id,     // 👈 就是 volumeId
+      volumeId: volume.id
     }
-  });
+  ]
 }
 ```
+
+```
+this.$refs.editModalTree.setCheckedKeys(keysToCheck);
+```
+
+
 
 
 **@on-check-change**  有鉤選時，觸發的事件
