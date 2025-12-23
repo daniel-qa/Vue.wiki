@@ -20,7 +20,7 @@
   ]
 }
 ```
-在 key 剛好等於 subjectId , 可以直接指定 shareSubjects 陣列
+**在 key 剛好等於 subjectId , 可以直接指定 shareSubjects 陣列**
 
 ```
 this.$refs.editModalTree.setCheckedKeys(shareSubjects );
