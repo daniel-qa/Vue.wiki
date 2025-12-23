@@ -11,6 +11,11 @@ const allKeys = tree.data.flatMap(function getKeys(node) {
 });
 ```
 
+* 延遲 50 毫秒後執行
+```
+setTimeout(() => { this.$refs.editModalTree.setCheckedKeys(shareVolumeIds); }, 50);
+```
+
 ### 直接鉤選
 
 ```
