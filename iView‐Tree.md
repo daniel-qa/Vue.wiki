@@ -2,6 +2,23 @@
 [#](https://iview.github.io/components/tree)
 
 
+
+### 直接鉤選
+
+勾「第一個科目」
+
+```
+mounted() {
+  this.$nextTick(() => {
+    const firstSubjectKey = this.subjectTreeData[0]?.key;
+    if (firstSubjectKey) {
+      this.$refs.subjectTree.setCheckedKeys([firstSubjectKey]);
+    }
+  });
+}
+```
+
+
 **@on-check-change**  有鉤選時，觸發的事件
 
 ```
