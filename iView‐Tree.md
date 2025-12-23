@@ -1,6 +1,17 @@
 
 [#](https://iview.github.io/components/tree)
 
+* 取得所有的 key
+
+```
+const tree = this.$refs.editModalTree;
+
+const allKeys = tree.data.flatMap(function getKeys(node) {
+    return [node.key].concat(node.children ? node.children.flatMap(getKeys) : []);
+});
+
+```
+
 ### 直接鉤選
 
 ```
