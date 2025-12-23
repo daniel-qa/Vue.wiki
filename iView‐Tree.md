@@ -1,6 +1,24 @@
 
 [#](https://iview.github.io/components/tree)
 
+* 載入後再執行
+
+iView 的 Modal 有 @on-open / @on-visible-change 事件，可以保證 Modal 打開後再操作 Tree。
+
+```
+<i-modal :visible.sync="showEditModal" @on-visible-change="handleModalVisibleChange">
+  <i-tree ref="editModalTree" :data="treeData" />
+</i-modal>
+```
+```
+handleModalVisibleChange(visible) {
+    if (visible) {
+        this.$nextTick(() => {
+            this.$refs.editModalTree.setCheckedKeys(shareVolumeIds);
+        });
+    }
+}
+```
 * 取得所有的 key
 
 ```
