@@ -20,11 +20,12 @@
   ]
 }
 ```
+在 key 剛好等於 subjectId , 可以直接指定 shareSubjects 陣列
 
 ```
-this.$refs.editModalTree.setCheckedKeys(keysToCheck);
+this.$refs.editModalTree.setCheckedKeys(shareSubjects );
 ```
-
+但後續要另外處理實際鉤選的部分( UI 只會顯示子項目鉤選，但資料層面要另外處理)
 
 
 
