@@ -9,7 +9,6 @@ const tree = this.$refs.editModalTree;
 const allKeys = tree.data.flatMap(function getKeys(node) {
     return [node.key].concat(node.children ? node.children.flatMap(getKeys) : []);
 });
-
 ```
 
 ### 直接鉤選
