@@ -28,6 +28,17 @@ this.$refs.editModalTree.setCheckedKeys(shareSubjects );
 ```
 但後續要另外處理實際鉤選的部分( UI 只會顯示子項目鉤選，但資料層面要另外處理)
 
+要加 ref，editModalTree 才能操作
+```
+  <Tree ref="editModalTree"
+        :data="subjectTreeData"
+        show-checkbox
+        :check-strictly="false"
+        @on-check-change="handleTreeCheckChange"
+        style="margin-left: 20px;">
+  </Tree>
+```
+
 
 
 **@on-check-change**  有鉤選時，觸發的事件
