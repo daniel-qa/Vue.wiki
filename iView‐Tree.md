@@ -1,8 +1,6 @@
 
 [#](https://iview.github.io/components/tree)
 
-
-
 ### 直接鉤選
 
 ```
@@ -20,6 +18,9 @@
   ]
 }
 ```
+**iView Tree 的 setCheckedKeys 只認 key，沒有父子層的概念**
+
+
 **在 key 剛好等於 subjectId , 可以直接指定 shareSubjects 陣列**
 
 ```
