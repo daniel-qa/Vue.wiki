@@ -1,6 +1,8 @@
 
 ![alt](https://github.com/daniel-qa/Vue/blob/main/PIC/iViewTable-Sample.png?raw=true)
 
+* Colums 定義
+
 ```
 // 操作紀錄表格欄位設定
 operationLogColumns: [
