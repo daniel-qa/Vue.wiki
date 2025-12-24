@@ -1,5 +1,7 @@
 [iVew Table](https://v4.iviewui.com/components/table) 
 
+* [Colums定義](https://github.com/daniel-qa/Vue/wiki/iView-Table-Colums%E5%AE%9A%E7%BE%A9)
+
 
 * **columns** : 欄位定義（表頭、對應資料、顯示方式）
 
