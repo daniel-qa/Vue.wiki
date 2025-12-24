@@ -1,7 +1,31 @@
 
 [#](https://iview.github.io/components/tree)
 
-* 載入後再執行
+
+* **node-key="key"** 
+
+**node-key="key" 是 Tree 用來「唯一識別每一個節點」的主鍵。**
+
+沒有它，所有勾選、展開、設定 checkedKeys 的行為都會變得不可靠。
+
+node-key="key" 到底在幹嘛？
+
+在 iView / View UI 的 <Tree> 裡：
+
+```
+<Tree
+  :data="treeData"
+  show-checkbox
+  node-key="key"
+/>
+```
+
+這行的意思是：
+
+**「請用每個 node 裡的 key 欄位，當作這個節點的唯一 ID」**
+
+
+* **載入後再執行**
 
 iView 的 Modal 有 @on-open / @on-visible-change 事件，可以保證 Modal 打開後再操作 Tree。
 
