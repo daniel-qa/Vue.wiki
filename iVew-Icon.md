@@ -8,3 +8,9 @@
 ```
 <Icon type="ios-information" />
 ```
+
+* Color
+
+```
+<Icon type="ios-information-circle-outline" color="#f90" />
+```
