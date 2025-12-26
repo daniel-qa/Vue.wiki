@@ -5,3 +5,6 @@
 ```
 <Icon type="ios-information-circle-outline" />
 ```
+```
+<Icon type="ios-information" />
+```
