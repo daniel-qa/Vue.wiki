@@ -1,6 +1,10 @@
 
 [iVew Icon](https://v4.iviewui.com/components/icon)
 
+```
+<Icon type="md-information-circle" color="#f9b115" size="18" />
+```
+
 * **基本樣式**
 
 ```
