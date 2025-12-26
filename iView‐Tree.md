@@ -1,6 +1,8 @@
 
 [#](https://iview.github.io/components/tree)
 
+* [Tree 預設鉤選](https://github.com/daniel-qa/Vue/wiki/iView-Tree-%E9%A0%90%E8%A8%AD%E9%89%A4%E9%81%B8)
+
 
 * **node-key="key"** 
 
