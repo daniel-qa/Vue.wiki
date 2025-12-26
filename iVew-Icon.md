@@ -9,7 +9,7 @@
 <Icon type="ios-information" />
 ```
 
-* Color
+* **設定 Color**
 
 ```
 <Icon type="ios-information-circle-outline" color="#f90" />
