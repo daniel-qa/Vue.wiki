@@ -17,7 +17,7 @@ DDD 並非適用於所有領域，而是應用於能夠產生最大影響的地�
 
 
 ***
-* 相關的 TERM
+* **相關的 TERM**
 
 **CQRS (Command Query Responsibility Segregation)**
 
