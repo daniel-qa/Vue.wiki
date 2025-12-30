@@ -1,3 +1,11 @@
+* 名詞定義
+
+| 名稱       |  用法                     | 
+|------------|------------------------------|
+| Data Model | 直接表示資料結構（Schema）   | 
+| Data Domain| 表示聚合根、Bounded Context  | 
+| Workflow   | 表示業務流程                 |
+
 GitHub spec-kit: 這是目前推動 SDD 最核心的開源工具包。
 
 Tessl / Kiro: 這些是新興的平台，旨在實現「人類寫規格，AI 維護程式碼」的願景。
