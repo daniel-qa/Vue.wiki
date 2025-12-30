@@ -1,3 +1,9 @@
+* **建議做法**
+
+先提供這三個資料 → AI / Windsurf 可生成基礎骨架
+
+再補充 domain rules / events / policies → 完整落實 DDD
+
 * **Windsurf DDD 上下文說明**
 
 在使用 AI 或生成程式碼時，需提供以下三個維度的上下文給 Windsurf：
