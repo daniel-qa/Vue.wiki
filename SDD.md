@@ -4,6 +4,10 @@
 
 再補充 domain rules / events / policies → 完整落實 DDD
 
+三個核心 + NOTE = DDD 所需的上下文、規則、流程說明
+
+**AI 或 Windsurf 就能生成大部分符合規範的程式碼與流程，減少人工解釋。**
+
 * **Windsurf DDD 上下文說明**
 
 在使用 AI 或生成程式碼時，需提供以下三個維度的上下文給 Windsurf：
