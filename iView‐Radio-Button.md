@@ -12,8 +12,36 @@
 	<Radio label="杭州"></Radio>
 </Radio-group>
 ```
+* 未更新選取狀態
+
+```
+<Radio-group
+  v-model="selectedSchoolId"
+  type="button"
+  :key="'school-radio-' + selectedSchoolId"
+>
+  <Radio
+    v-for="school in sharedFromSchoolsList"
+    :key="school.id"
+    :label="school.id"
+  >
+    {{ school.name }}
+  </Radio>
+</Radio-group>
+```
+
+**:key="'school-radio-' + selectedSchoolId"**
+
+這一行代表什麼？
+
+**每次 selectedSchoolId 改變，整個 Radio-group 都會被 Vue 當成「新元件」重建**
+
+這通常是為了：
+
+**強制重新渲染，解決「資料換了但 UI 沒更新」的問題**
 
 ***
+
 
 iView 的 <Radio> 有支援 type="button" 和 label，但 沒有直接提供 block 類型。
 不過 <Radio-group> 裡的每個 <Radio> 都是行內元素，我們可以用 CSS 讓它變成 block。
