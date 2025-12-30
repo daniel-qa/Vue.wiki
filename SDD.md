@@ -10,6 +10,8 @@ Spec-anchored: 任務完成後規格保留下來，持續用於功能的演進�
 Spec-as-source: 規格成為主要的原始檔，人類只編輯規格、不碰程式碼
 ```
 
+目前的工具大多只停在第 1 層
+
 ***
 
 **Spec-Driven Development (SDD)**
