@@ -1,4 +1,4 @@
-# Windsurf DDD 上下文說明
+* **Windsurf DDD 上下文說明**
 
 在使用 AI 或生成程式碼時，需提供以下三個維度的上下文給 Windsurf：
 
