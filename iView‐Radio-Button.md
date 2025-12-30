@@ -16,6 +16,10 @@
 
 selectedSchoolId 可能型別不合:  string / number
 
+school.id = 1      // number
+
+selectedSchoolId = '' // string
+
 ***
 
 ```
