@@ -1,10 +1,19 @@
-* 名詞定義
+# Windsurf DDD 上下文說明
 
-| 名稱       |  用法                     | 
-|------------|------------------------------|
-| Data Model | 直接表示資料結構（Schema）   | 
-| Data Domain| 表示聚合根、Bounded Context  | 
-| Workflow   | 表示業務流程                 |
+在使用 AI 或生成程式碼時，需提供以下三個維度的上下文給 Windsurf：
+
+| 名稱       | 用法                           |
+|------------|--------------------------------|
+| Data Model | 直接表示資料結構（Schema）      |
+| Data Domain| 表示聚合根、Bounded Context     |
+| Workflow   | 表示業務流程                     |
+
+> 說明：
+> - **Data Model**: 描述每個 Entity 的欄位、型別、關聯等。
+> - **Data Domain**: 說明系統的聚合根與邊界，幫助 AI 理解 domain 的邏輯。
+> - **Workflow**: 描述業務流程、狀態流轉以及事件觸發規則。
+
+***
 
 GitHub spec-kit: 這是目前推動 SDD 最核心的開源工具包。
 
