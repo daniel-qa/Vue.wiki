@@ -14,6 +14,10 @@
 ```
 * 未更新選取狀態
 
+selectedSchoolId 可能型別不合:  string / number
+
+***
+
 ```
 <Radio-group
   v-model="selectedSchoolId"
