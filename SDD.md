@@ -2,6 +2,14 @@ GitHub spec-kit: 這是目前推動 SDD 最核心的開源工具包。
 
 Tessl / Kiro: 這些是新興的平台，旨在實現「人類寫規格，AI 維護程式碼」的願景。
 
+* **SDD Level**
+
+```
+Spec-first: 先寫好規格，用於當下的開發任務
+Spec-anchored: 任務完成後規格保留下來，持續用於功能的演進和維護
+Spec-as-source: 規格成為主要的原始檔，人類只編輯規格、不碰程式碼
+```
+
 ***
 
 **Spec-Driven Development (SDD)**
