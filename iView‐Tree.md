@@ -1,7 +1,7 @@
 
 [#](https://iview.github.io/components/tree)
 
-* 初始問題
+* **初始問題**
 
 
 問題：previewTree 初始值為 null，Tree 組件嘗試讀取 null.length 導致錯誤
