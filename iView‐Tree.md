@@ -1,6 +1,16 @@
 
 [#](https://iview.github.io/components/tree)
 
+* 初始問題
+
+
+問題：previewTree 初始值為 null，Tree 組件嘗試讀取 null.length 導致錯誤
+
+解決：將初始值改為空陣列 []，Tree 組件可以正確處理空陣列
+```
+previewTree: [],
+```
+
 * [Tree 預設鉤選](https://github.com/daniel-qa/Vue/wiki/iView-Tree-%E9%A0%90%E8%A8%AD%E9%89%A4%E9%81%B8)
 
 
