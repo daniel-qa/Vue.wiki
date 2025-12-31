@@ -25,29 +25,6 @@ for vue2 版本
 
 ## [Tooltip](https://github.com/daniel-qa/Vue/wiki/iView%E2%80%90Tooltip)
 
-## [Radion Button](https://v4.iviewui.com/components/radio-en?utm_source=chatgpt.com)
-
-```
-<template>
-    <RadioGroup v-model="animal">
-        <Radio label="金斑蝶"></Radio>
-        <Radio label="爪哇犀牛"></Radio>
-        <Radio label="印度黑羚"></Radio>
-    </RadioGroup>
-</template>
-<script>
-    export default {
-        data () {
-            return {
-                phone: 'apple',
-                animal: '爪哇犀牛'
-            }
-        }
-    }
-</script>
-```
-
-
 ##  iView 訊息通知
 
 屬於 浮動式 toast / alert 訊息，會短暫顯示在畫面右上角或指定位置
