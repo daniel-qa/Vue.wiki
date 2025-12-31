@@ -13,6 +13,13 @@ iView Radio 的「硬限制」你踩到了
 
 v-model 的更新時機 在 click 之後
 
+
+**當 v-model 在 click 之後才更新時，你在 click handler 裡看到的值，一定是「舊的」。**
+
+你現在踩到的 bug，99% 都是從這裡長出來的
+```
+
+
 * **Button style**
 
 ```
