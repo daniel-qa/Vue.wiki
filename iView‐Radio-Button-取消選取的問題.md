@@ -16,11 +16,9 @@ v-model 的更新時機 在 click 之後
 **只要 v-model 是「click 之後才更新」，那就「不要在 click handler 裡處理狀態判斷」**
 
 
-* ** 方法(最推薦）：你自己控制狀態的地方**
+* **方法(最推薦）：你自己控制狀態的地方**
 
 👉 換句話說：不要用 v-model
-
-做法
 
 **Radio-group 用 :value**
 
