@@ -1,6 +1,17 @@
 
 [#](https://iview.github.io/components/radio)
 
+* **取消選取的問題**
+
+iView Radio 的「硬限制」你踩到了
+
+官方行為（設計如此，不是你寫錯）
+
+**Radio-group 一定會保證「永遠有一個值或空值」**
+
+但 點擊已選中的 Radio，不會幫你清空
+
+v-model 的更新時機 在 click 之後
 
 * **Button style**
 
