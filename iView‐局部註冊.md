@@ -1,4 +1,8 @@
 
+```
+npm install view-design --save
+```
+
 ### 全局註冊（最簡單，推薦）
 
 在 main.js：
