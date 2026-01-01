@@ -2,7 +2,10 @@
 ```
 npm install view-design --save
 ```
-
+```
+iView	iview	Vue2	舊名稱，較老版本，最新已不維護
+View Design	view-design	Vue2	iView 改名後的新名稱，功能一樣，維護中
+```
 ### 全局註冊（最簡單，推薦）
 
 在 main.js：
