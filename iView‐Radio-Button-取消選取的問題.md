@@ -1,4 +1,6 @@
+**watch / computed 也無法幫忙，因為重複點擊不會改變 v-model → watch 不觸發**
 
+***
 方法 1：綁在 RadioGroup 的 @on-click（官方事件）
 
 iView 官方提供了 **RadioGroup @on-click：**
