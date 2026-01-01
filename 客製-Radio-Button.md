@@ -51,7 +51,7 @@ export default {
 }
 
 .custom-radio__item {
-  padding: 8px 16px;
+  padding: 4px 16px;    /* 調整高度，寬度 *
   border: 1px solid #ccc;
   border-radius: 0;        /* 無圓角，緊貼 */
   cursor: pointer;
