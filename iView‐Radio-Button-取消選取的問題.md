@@ -1,3 +1,11 @@
+
+* [客製 Radio Button](https://github.com/daniel-qa/Vue/wiki/%E5%AE%A2%E8%A3%BD-Radio-Button)
+
+
+
+***
+**無法解決取消重覆點擊的問題，下面是紀錄**
+***
 **watch / computed 也無法幫忙，因為重複點擊不會改變 v-model → watch 不觸發**
 
 **換句話說，要正確抓重複點擊，需要用 純 click 事件 + 手動控制選中值 的方式，不依賴 v-model 自動更新。**
