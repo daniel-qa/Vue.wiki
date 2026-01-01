@@ -1,10 +1,10 @@
 * [Element UI CDN](https://github.com/daniel-qa/Vue/wiki/Element-UI)
 
-* [Vuex](https://github.com/daniel-qa/Vue/wiki/Vuex)
-
 * [iView](https://github.com/daniel-qa/Vue/wiki/iView)
 
 * [Vue2](https://github.com/daniel-qa/Vue/wiki/Vue-2)
+
+* [Vuex](https://github.com/daniel-qa/Vue/wiki/Vuex)
 
 * [Vue3](https://github.com/daniel-qa/Vue/wiki/Vue3)
 
