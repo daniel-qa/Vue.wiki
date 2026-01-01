@@ -1,7 +1,7 @@
 
 方法 1：綁在 RadioGroup 的 @on-click（官方事件）
 
-iView 官方提供了 RadioGroup @on-click：
+iView 官方提供了 **RadioGroup @on-click：**
 
 ```
 <Radio-group v-model="button1" type="button" @on-click="handleClick">
