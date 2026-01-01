@@ -7,6 +7,10 @@
 
 **答案是：就是在 DOM click 事件發生的那一刻。**
 
+**但在 click 裡直接改 v-model，會被 iView 的內部更新覆蓋掉**
+
+==> 值永考不會更新
+
 ***
 方法 1：綁在 RadioGroup 的 @on-click（官方事件）
 
