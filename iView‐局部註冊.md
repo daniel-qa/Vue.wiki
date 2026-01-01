@@ -2,7 +2,7 @@
 ```
 npm install view-design --save
 ```
-套件說明
+套件版本說明
 ```
 iView	iview	Vue2	舊名稱，較老版本，最新已不維護
 View Design	view-design	Vue2	iView 改名後的新名稱，功能一樣，維護中
