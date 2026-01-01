@@ -1,3 +1,15 @@
+
+方法 1：綁在 RadioGroup 的 @on-click（官方事件）
+
+iView 官方提供了 RadioGroup @on-click：
+
+```
+<Radio-group v-model="button1" type="button" @on-click="handleClick">
+  <Radio label="北京">北京</Radio>
+  <Radio label="上海">上海</Radio>
+</Radio-group>
+```
+***
 iView Radio 的「硬限制」你踩到了
 
 官方行為（設計如此，不是你寫錯）
