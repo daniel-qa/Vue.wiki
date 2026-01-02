@@ -20,3 +20,14 @@ module.exports = defineConfig({
   }
 })
 ```
+
+* 2 . 在 package.json，加入部署用的指令（scripts）。
+
+```
+"scripts": {
+  "serve": "vue-cli-service serve",
+  "build": "vue-cli-service build",
+  "lint": "vue-cli-service lint",
+  "deploy": "gh-pages -d dist"
+},
+```
