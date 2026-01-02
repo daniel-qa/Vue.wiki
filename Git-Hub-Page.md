@@ -31,3 +31,8 @@ module.exports = defineConfig({
   "deploy": "gh-pages -d dist"
 },
 ```
+* 3 .**安裝 gh-pages 套件**
+
+```
+npm install --save-dev gh-pages
+```
