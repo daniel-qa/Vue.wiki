@@ -55,3 +55,7 @@ npm run deploy
 點擊上方選單的 Settings。
 
 點擊左側欄的 Pages。
+
+在 Build and deployment 下方的 Branch，確認選擇的是 gh-pages 分支，資料夾選擇 /(root)。
+
+按下 Save。
