@@ -21,7 +21,7 @@ module.exports = defineConfig({
 })
 ```
 
-* 2 . 在 package.json，加入部署用的指令（scripts）。
+* 2 . 在 package.json，加入部署用的指令（scripts加入 deploy）。
 
 ```
 "scripts": {
