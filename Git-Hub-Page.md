@@ -49,3 +49,9 @@ npm run deploy
 看到 Published 字樣就代表成功了！
 
 * **5 . 到 GitHub 開啟網頁功能**
+
+前往你的 GitHub Repository 網頁。
+
+點擊上方選單的 Settings。
+
+點擊左側欄的 Pages。
