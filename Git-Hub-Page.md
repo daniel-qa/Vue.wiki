@@ -47,3 +47,5 @@ npm run build
 npm run deploy
 ```
 看到 Published 字樣就代表成功了！
+
+* **5 . 到 GitHub 開啟網頁功能**
