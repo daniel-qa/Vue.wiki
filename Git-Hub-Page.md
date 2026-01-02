@@ -1,5 +1,10 @@
 網頁通常是: **https://你的帳號.github.io/vue2-hello-world/。**
 
+```
+npm run build
+
+npm run deploy
+```
 ***
 
 * **1 . 在 root 目錄，修改 vue.config.js**
