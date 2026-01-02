@@ -41,5 +41,8 @@ npm install --save-dev gh-pages
 
 ```
 npm run build
+```
+執行完後，你會看到專案目錄多了一個 dist 資料夾。
+```
 npm run deploy
 ```
