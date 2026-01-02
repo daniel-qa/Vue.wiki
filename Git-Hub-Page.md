@@ -1,5 +1,5 @@
 
-* 1 . 在 root 目錄，修改 vue.config.js
+* **1 . 在 root 目錄，修改 vue.config.js**
 
 ```
 const { defineConfig } = require('@vue/cli-service')
@@ -21,7 +21,7 @@ module.exports = defineConfig({
 })
 ```
 
-* 2 . 在 package.json，加入部署用的指令（scripts加入 deploy）。
+* 2 **. 在 package.json，加入部署用的指令（scripts加入 deploy）。**
 
 ```
 "scripts": {
@@ -31,7 +31,7 @@ module.exports = defineConfig({
   "deploy": "gh-pages -d dist"
 },
 ```
-* 3 .**安裝 gh-pages 套件**
+* 3 **. 安裝 gh-pages 套件**
 
 ```
 npm install --save-dev gh-pages
