@@ -36,3 +36,10 @@ module.exports = defineConfig({
 ```
 npm install --save-dev gh-pages
 ```
+
+* **4 .執行編譯與部署**
+
+```
+npm run build
+npm run deploy
+```
