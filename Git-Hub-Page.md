@@ -46,3 +46,4 @@ npm run build
 ```
 npm run deploy
 ```
+看到 Published 字樣就代表成功了！
