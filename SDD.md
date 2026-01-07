@@ -1,3 +1,14 @@
+
+* **Data Model 的分類**
+
+「**如果明天 UI 全砍，用 API / CLI 操作，這個欄位還有意義嗎？**」
+
+有 => Data Model
+
+沒有 => UI Model
+
+***
+
 * **建議做法**
 
 先提供這三個資料 → AI / Windsurf 可生成基礎骨架
