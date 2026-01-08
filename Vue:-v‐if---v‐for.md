@@ -1,5 +1,5 @@
 
-* **v-for 的連動**
+* **v-for 與 function 的連動**
 
 **在 v-for 呼叫 function，如果是回傳 ARRAY,則會進行連動，逐一讀取資料**
 
