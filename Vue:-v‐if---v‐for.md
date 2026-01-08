@@ -18,5 +18,5 @@ getTargetPeriods() {
         return [];
       }
       return this.targetSchoolData.period;
-    },
+},
 ```
