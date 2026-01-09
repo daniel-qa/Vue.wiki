@@ -1,5 +1,11 @@
 
+* **問題:**
 
+concole 出現 重覆 key 的警告
+```
+vue.js:634 [Vue warn]: Duplicate keys detected: '1'. This may cause an update error.
+```
+=> 這與 Vue 的警告檢查機制有關
 
 **抓資料當然只能用 id（資料主鍵）**
 
