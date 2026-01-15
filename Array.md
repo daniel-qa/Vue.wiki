@@ -1,5 +1,17 @@
 # Array
 
+* **[Filter 陣列 Index](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)**
+
+```
+const arr = ['a', 'b', 'c'];
+
+arr.filter((_, i) => i % 2 === 0); // [ 'a', 'c' ]
+arr.filter((el, idx) => idx % 2 === 0); // [ 'a', 'c' ]，結果一樣
+```
+**在 JS / TS 社群中，_ 常用來表示「我知道有這個參數，但我不會用它」。**
+
+功能完全一樣，跟你寫成 (grade, index) 或 (x, i) 沒差，只是可讀性好。
+
 * **Filter 過濾**
 
 濾掉不要的部分
