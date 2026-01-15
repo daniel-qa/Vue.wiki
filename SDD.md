@@ -1,3 +1,11 @@
+* **Domain Model** 
+
+「業務語言模型」最標準、最被接受的說法是：
+
+ **Domain Model**
+
+ 在 AI / DDD / 軟體工程裡，幾乎都是用這個詞。
+
 
 * **Data Model 的分類**
 
