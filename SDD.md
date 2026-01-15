@@ -1,3 +1,5 @@
+* [Domain Model 範例](https://github.com/daniel-qa/Vue/wiki/Domain-Model-%E7%AF%84%E4%BE%8B)
+
 * **Domain Model** 
 
 「**業務語言模型**」最標準、最被接受的說法是：
