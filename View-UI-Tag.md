@@ -1,10 +1,26 @@
 
 [Tag](https://v4.iviewui.com/components/tag)
 
-* closable 
+* **closable**
 
 修改 cross 的顏色
 
+
+iView Tag 的 close icon class 是：
+
+**.ivu-tag-close**
+
+
+你只要覆蓋它即可。
+
+🌟 建議寫在 scoped 外 or global css
+
+```
+.ivu-tag-gold .ivu-tag-close {
+  color: #333;        /* 深色 */
+  font-weight: bold;
+}
+```
 
 * 顏色
 ```
