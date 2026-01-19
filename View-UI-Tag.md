@@ -1,6 +1,10 @@
 
 [Tag](https://v4.iviewui.com/components/tag)
 
+* closable 
+
+修改 cross 的顏色
+
 
 * 顏色
 ```
