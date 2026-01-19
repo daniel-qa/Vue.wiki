@@ -6,7 +6,7 @@
 修改 cross 的顏色
 
 
-iView Tag 的 close icon class 是：
+**iView Tag 的 close icon class 是：**
 
 **.ivu-tag-close**
 
