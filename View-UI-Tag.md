@@ -3,8 +3,11 @@
 
 * **closable**
 
-修改 cross 的顏色
+```
+style="color: rgb(230, 126, 34)
+```
 
+修改 cross 的顏色
 
 **iView Tag 的 close icon class 是：**
 
