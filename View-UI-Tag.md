@@ -24,7 +24,12 @@
 
 * **設定 Color**
 
+color 和 border, colsable 的組合
+
 ```
+<Tag type="border" closable color="gold">國文</Tag>
+<Tag type="border" closable color="blue">數學</Tag>
+<Tag type="border" closable color="green">英文</Tag>
 <Tag color="default">default</Tag>
 <Tag color="primary">primary</Tag>
 <Tag color="success">success</Tag>
