@@ -56,6 +56,14 @@
 ![alt](https://github.com/daniel-qa/Vue/blob/main/PIC/iView-Tag-Checkable.png?raw=true)
 
 
+* **Size**
+
+```
+<Tag>國文</Tag>
+<Tag size="medium">英文</Tag>
+<Tag size="large">數學</Tag>
+```
+
 ***
 
 * **特殊樣式**
