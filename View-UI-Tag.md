@@ -1,6 +1,14 @@
 
 [Tag](https://v4.iviewui.com/components/tag)
 
+* 基礎用法
+
+```
+<Tag>标签一</Tag>
+<Tag>标签二</Tag>
+```
+
+
 * **closable**
 
 ```
