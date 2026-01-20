@@ -52,6 +52,8 @@ color 和 border, colsable 的組合
 <Tag checkable color="warning">标签四</Tag>
 ```
 
+![alt](https://github.com/daniel-qa/Vue/blob/main/PIC/iView-Tag-Checkable.png?raw=true)
+
 ***
 
 * **特殊樣式**
