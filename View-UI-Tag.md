@@ -9,7 +9,7 @@
 ```
 ![alt](https://github.com/daniel-qa/Vue/blob/main/PIC/iView-Tag-Basic.png?raw=true)
 
-* **加入不同 Type 設定: border, dot, close**
+* **加入不同 Type 設定: border, dot, closable**
 
 加入 broder 後，背景會變白色
 
