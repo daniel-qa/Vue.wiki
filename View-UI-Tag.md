@@ -78,3 +78,9 @@
 ```
 
 ![alt](https://github.com/daniel-qa/Vue/blob/main/PIC/iView-Tag-Color%20%E5%8A%A0%E4%B8%8A%20Closable.png?raw=true)
+
+
+### 解決方案
+
+* 1 深度選擇器
+
