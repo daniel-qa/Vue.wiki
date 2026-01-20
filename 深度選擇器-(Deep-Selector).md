@@ -1,3 +1,25 @@
 **Vue 開發中，當我們使用 scoped CSS 時，父組件的樣式預設不會影響子組件內部的 DOM。**
 
 **為了修改子組件（如 iView 的組件）內部的樣式，我們需要使用深度選擇器（Deep Selectors）。**
+
+
+* **如果使用全域(style 不加 scope):**
+
+如果你為了方便（不想寫 /deep/）而選用一般的 <style>，請務必養成這個習慣：
+
+**「永遠為組件的最外層加上一個唯一的 Class 名稱」**
+
+```
+<template>
+  <div class="custom-login-panel"> <Button type="primary">登入</Button>
+  </div>
+</template>
+
+<style>
+/* 這樣寫雖然是一般 style，但只會影響 custom-login-panel 下的 iView 按鈕 */
+.custom-login-panel .ivu-btn-primary {
+  background-color: #ff6600;
+}
+</style>
+```
+總結： 一般的 style 會像洪水一樣灌入所有子組件。如果你不希望這種「無差別影響」發生，請務必使用 scoped 搭配深度選擇器，或是確保你的 CSS 選擇器夠具體（Specific）。
