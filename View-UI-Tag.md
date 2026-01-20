@@ -56,7 +56,7 @@
 ![alt](https://github.com/daniel-qa/Vue/blob/main/PIC/iView-Tag-Checkable.png?raw=true)
 
 
-* **Size**
+* **size**
 
 不加就是預設 size,還有 medium,large
 
