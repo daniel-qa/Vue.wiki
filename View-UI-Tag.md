@@ -22,6 +22,16 @@
 ![alt](https://github.com/daniel-qa/Vue/blob/main/PIC/iView-Tag-Type.png?raw=true)
 
 
+* **設定 Color**
+
+```
+<Tag color="default">default</Tag>
+<Tag color="primary">primary</Tag>
+<Tag color="success">success</Tag>
+<Tag color="error">error</Tag>
+<Tag color="warning">warning</Tag>
+```
+
 
 ***
 
