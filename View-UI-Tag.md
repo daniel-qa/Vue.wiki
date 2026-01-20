@@ -41,7 +41,7 @@
 
 * **checkable**
 
-取消選取後，背景顏色會消失
+取消選取後，框線和背景顏色會消失
 
 ```
 <Tag color="gold" checkable>國文</Tag>
