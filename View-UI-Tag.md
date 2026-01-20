@@ -37,10 +37,9 @@
 <Tag type="border" closable color="primary">标签一</Tag>
 ```
 
-
 ![alt](https://github.com/daniel-qa/Vue/blob/main/PIC/iView-Tag-Color.png?raw=true)
 
-
+取消選取後，背景顏色會消失
 
 
 * **checkable**
