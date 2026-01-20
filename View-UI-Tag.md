@@ -7,7 +7,7 @@
 <Tag>标签一</Tag>
 <Tag>标签二</Tag>
 ```
-
+![alt](https://github.com/daniel-qa/Vue/blob/main/PIC/iView-Tag-Basic.png?raw=true)
 
 * **closable**
 
