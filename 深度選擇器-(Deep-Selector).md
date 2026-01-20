@@ -22,6 +22,16 @@
 </style>
 ```
 
+最新是用 ::v-deep
+
+```
+<style scoped>
+/* 如果你沒用 Less，或者想要更標準的語法 */
+.my-container ::v-deep .ivu-modal-header {
+    background-color: #f8f8f9;
+}
+</style>
+```
 
 ***
 
