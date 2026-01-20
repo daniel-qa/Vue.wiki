@@ -22,9 +22,7 @@
 ![alt](https://github.com/daniel-qa/Vue/blob/main/PIC/iView-Tag-Type.png?raw=true)
 
 
-* **設定 Color**
-
-color 和 border, colsable 的組合
+* **設定 Color (color 和 border, colsable 的組合)**
 
 ```
 <Tag type="border" closable color="gold">國文</Tag>
@@ -38,7 +36,12 @@ color 和 border, colsable 的組合
 <Tag color="gold">gold</Tag>
 <Tag type="border" closable color="primary">标签一</Tag>
 ```
+
+
 ![alt](https://github.com/daniel-qa/Vue/blob/main/PIC/iView-Tag-Color.png?raw=true)
+
+
+
 
 * **checkable**
 
