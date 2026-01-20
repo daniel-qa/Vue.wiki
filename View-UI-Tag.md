@@ -58,11 +58,14 @@
 
 * **Size**
 
+不加就是預設 size,還有 medium,large
+
 ```
 <Tag>國文</Tag>
 <Tag size="medium">英文</Tag>
 <Tag size="large">數學</Tag>
 ```
+![alt](https://github.com/daniel-qa/Vue/blob/main/PIC/iView-Tag-Size.png?raw=true)
 
 ***
 
