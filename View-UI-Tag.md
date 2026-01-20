@@ -11,6 +11,8 @@
 
 * **加入不同 Type 設定: border, dot, close**
 
+加入 broder 後，背景會變白色
+
 ```
 <Tag type="border">标签三</Tag>
 <Tag type="border" closable>标签四</Tag>
