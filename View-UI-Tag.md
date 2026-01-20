@@ -82,5 +82,4 @@
 
 ### 解決方案
 
-* 1 深度選擇器
-
+* [1 深度選擇器](https://github.com/daniel-qa/Vue/wiki/1-%E6%B7%B1%E5%BA%A6%E9%81%B8%E6%93%87%E5%99%A8)
