@@ -26,6 +26,8 @@
 
 color 和 border, colsable 的組合
 
+![alt](https://github.com/daniel-qa/Vue/blob/main/PIC/iView-Tag-Color.png?raw=true)
+
 ```
 <Tag type="border" closable color="gold">國文</Tag>
 <Tag type="border" closable color="blue">數學</Tag>
