@@ -30,6 +30,8 @@
 <Tag color="success">success</Tag>
 <Tag color="error">error</Tag>
 <Tag color="warning">warning</Tag>
+<Tag color="gold">gold</Tag>
+<Tag type="border" closable color="primary">标签一</Tag>
 ```
 
 
