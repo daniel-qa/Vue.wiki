@@ -1,13 +1,27 @@
 
 [Tag](https://v4.iviewui.com/components/tag)
 
-* 基礎用法
+* **基礎用法**
 
 ```
 <Tag>标签一</Tag>
 <Tag>标签二</Tag>
 ```
 ![alt](https://github.com/daniel-qa/Vue/blob/main/PIC/iView-Tag-Basic.png?raw=true)
+
+* **加入 border，dot,close**
+
+```
+<Tag type="border">标签三</Tag>
+<Tag type="border" closable>标签四</Tag>
+<Tag type="dot">标签一</Tag>
+<Tag type="dot" closable>标签二</Tag>
+```
+
+
+
+
+***
 
 * **closable**
 
