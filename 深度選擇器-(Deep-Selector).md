@@ -10,6 +10,17 @@
 | 預處理器 | /deep/ | Vue 2 + Less / Sass 的標準做法，最推薦你使用。 |
 | 現代推薦 | ::v-deep | Vue 2.7+ 或 Vue 3 的通用標準，具備更好的兼容性。 |
 
+* **範例**
+
+```
+<style lang="less" scoped>
+/* 這是 Windsurf 中最常寫的方式 */
+.my-container /deep/ .ivu-input {
+    border-color: #2d8cf0;
+    box-shadow: 0 0 5px rgba(45, 140, 240, 0.2);
+}
+</style>
+```
 
 
 ***
