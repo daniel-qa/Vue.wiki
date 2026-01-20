@@ -41,6 +41,17 @@ color 和 border, colsable 的組合
 <Tag type="border" closable color="primary">标签一</Tag>
 ```
 
+* **checkable**
+
+```
+<Tag color="gold" checkable>國文</Tag>
+<Tag color="blue" checkable>英文</Tag>
+<Tag color="green" checkable>數學</Tag>
+<Tag checkable color="primary">标签一</Tag>
+<Tag checkable color="success">标签二</Tag>
+<Tag checkable color="error">标签三</Tag>
+<Tag checkable color="warning">标签四</Tag>
+```
 
 ***
 
