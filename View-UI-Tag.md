@@ -19,7 +19,7 @@
 <Tag type="dot">标签一</Tag>
 <Tag type="dot" closable>标签二</Tag>
 ```
-
+![alt](https://github.com/daniel-qa/Vue/blob/main/PIC/iView-Tag-Type.png?raw=true)
 
 
 
