@@ -44,54 +44,10 @@ color 和 border, colsable 的組合
 
 ***
 
-* **closable**
+* **特殊樣式**
+
+加 color，closabel, (不加 border)
 
 ```
-style="color: rgb(230, 126, 34)
-```
-
-修改 cross 的顏色
-
-**iView Tag 的 close icon class 是：**
-
-**.ivu-tag-close**
-
-
-你只要覆蓋它即可。
-
-🌟 建議寫在 scoped 外 or global css
-
-```
-.ivu-tag-gold .ivu-tag-close {
-  color: #333;        /* 深色 */
-  font-weight: bold;
-}
-```
-
-* 顏色
-```
-<Tag color="gold">gold</Tag>
-```
-
-* Ex:
-```
-<template>
-    <Tag>标签一</Tag>
-    <Tag>标签二</Tag>
-    <Tag v-if="show" closable @on-close="handleClose">标签三</Tag>
-</template>
-<script>
-    export default {
-        data () {
-            return {
-                show: true
-            }
-        },
-        methods: {
-            handleClose () {
-                this.show = false;
-            }
-        }
-    }
-</script>
+<Tag color="gold" closable>gold colseable</Tag>
 ```
