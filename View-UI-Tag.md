@@ -9,7 +9,7 @@
 ```
 ![alt](https://github.com/daniel-qa/Vue/blob/main/PIC/iView-Tag-Basic.png?raw=true)
 
-* **加入Type的設定: border，dot,close**
+* **加入不同 Type 設定: border，dot,close**
 
 ```
 <Tag type="border">标签三</Tag>
