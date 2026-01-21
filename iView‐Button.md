@@ -70,7 +70,7 @@ font-weight: bold;
 內部用 **display: inline-flex !important** ，達到文字的置中
 
 ```
-<Button size="small" type="primary" class="curriculum-match-btn">課綱匹配</Button> &nbsp;
+<Button size="small" type="primary" class="curriculum-match-btn">課綱匹配</Button>
 ```
 
 ```
