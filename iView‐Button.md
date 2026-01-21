@@ -18,6 +18,8 @@
 
 * **幽靈按鍵**
 
+加上 ghost 屬性
+
 ```
 <Button type="default" ghost>Default</Button>
 <Button type="primary" ghost>Primary</Button>
@@ -29,3 +31,4 @@
 <Button type="warning" ghost>Warning</Button>
 <Button type="error" ghost>Error</Button>
 ```
+![alt](https://github.com/daniel-qa/Vue/blob/main/PIC/iView-Button-Basic-Ghost.png?raw=true)
