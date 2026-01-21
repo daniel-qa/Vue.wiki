@@ -91,6 +91,14 @@ font-weight: bold;
 
 ![alt](https://github.com/daniel-qa/Vue/blob/main/PIC/iView-Button-Custom.png?raw=true)
 
+```
+✅ 高度 28px
+✅ 字體大小 14px
+✅ 粗體文字
+✅ 青藍色背景 (#0087af)
+✅ 5px 圓角
+✅ 文字完美置中
+```
 
 * [display: inline-flex](https://github.com/daniel-qa/Vue/wiki/display:-inline%E2%80%90flex)
 
