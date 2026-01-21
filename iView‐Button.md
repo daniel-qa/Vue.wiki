@@ -65,7 +65,7 @@ font-weight: bold;
 
 * **設定高度大小，文字置中(要一起調)**
 
-
+```
 /* 課綱匹配按鈕樣式 */
 .curriculum-match-btn {
   height: 28px !important;
@@ -75,5 +75,5 @@ font-weight: bold;
   align-items: center !important;
   justify-content: center !important;
 }
-
+```
 
