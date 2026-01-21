@@ -65,6 +65,14 @@ font-weight: bold;
 
 * **設定高度大小，文字置中(要一起調)**
 
+先設定比較小的 size，再用 heigth 撐大成想要的高度
+
+內部用 **display: inline-flex !important** ，達到文字的置中
+
+```
+<Button size="small" type="primary" class="curriculum-match-btn">課綱匹配</Button> &nbsp;
+```
+
 ```
 /* 課綱匹配按鈕樣式 */
 .curriculum-match-btn {
