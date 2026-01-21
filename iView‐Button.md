@@ -57,7 +57,11 @@ large 和 small 将按钮设置为大和小尺寸，不设置为默认（中）�
 ```
 font-weight: bold;
 ```
+直接 inline
 
+```
+<Button size="small" type="primary" style="font-weight: bold;">課綱匹配</Button>
+```
 
 
 
