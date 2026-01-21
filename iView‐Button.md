@@ -81,7 +81,7 @@ font-weight: bold;
   font-weight: bold !important;
   display: inline-flex !important;
   align-items: center !important;
-  justify-content: center !important;
+  justify-content: center !important;   /* 文字水平置中 */
 }
 ```
 
