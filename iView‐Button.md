@@ -84,6 +84,7 @@ font-weight: bold;
   align-items: center !important;
   justify-content: center !important;   /* 文字水平置中 */
   background-color: #0087af !important;  /* 改變背景色 */
+  border-color: #0087af !important;      /* 邊框顏色 *
 }
 ```
 
