@@ -48,3 +48,16 @@ large 和 small 将按钮设置为大和小尺寸，不设置为默认（中）�
 ![alt](https://github.com/daniel-qa/Vue/blob/main/PIC/iView-Button-Size.png?raw=true)
 
 
+***
+
+### **特殊樣式**
+
+* 字型粗體
+
+```
+font-weight: bold;
+```
+
+
+
+
