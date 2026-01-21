@@ -77,25 +77,15 @@ font-weight: bold;
 /* 課綱匹配按鈕樣式 */
 .curriculum-match-btn {
   height: 28px !important;
-  line-height: 26px !important;  
+  line-height: 26px !important;
+  font-size: 14px !important;  
   font-weight: bold !important;
   display: inline-flex !important;
   align-items: center !important;
   justify-content: center !important;   /* 文字水平置中 */
 }
 ```
-```
-/* 課綱匹配按鈕樣式 */
-.curriculum-match-btn {
-  height: 28px !important;
-  line-height: 28px !important;
-  font-size: 14px !important;  
-  font-weight: bold !important;
-  display: inline-flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-}
-```
+
 
 
 
