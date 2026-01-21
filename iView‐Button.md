@@ -85,3 +85,7 @@ font-weight: bold;
 }
 ```
 
+
+
+* [display: inline-flex](https://github.com/daniel-qa/Vue/wiki/display:-inline%E2%80%90flex)
+
