@@ -23,6 +23,7 @@
 <Button type="primary" ghost>Primary</Button>
 <Button type="dashed" ghost>Dashed</Button>
 <Button type="text" ghost>Text</Button>
+<br><br>
 <Button type="info" ghost>Info</Button>
 <Button type="success" ghost>Success</Button>
 <Button type="warning" ghost>Warning</Button>
