@@ -39,6 +39,12 @@
 
 large 和 small 将按钮设置为大和小尺寸，不设置为默认（中）尺寸。
 
+```
+<Button size="small" type="primary">small</Button> &nbsp;
+<Button  >mdeium</Button> &nbsp;
+<Button size="large">large</Button>
+```
+
 ![alt](https://github.com/daniel-qa/Vue/blob/main/PIC/iView-Button-Size.png?raw=true)
 
 
