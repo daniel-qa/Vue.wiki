@@ -40,8 +40,8 @@
 large 和 small 将按钮设置为大和小尺寸，不设置为默认（中）尺寸。
 
 ```
-<Button size="small" type="primary">small</Button> &nbsp;
-<Button  >mdeium</Button> &nbsp;
+<Button size="small" type="primary">small</Button>
+<Button>mdeium</Button>
 <Button size="large">large</Button>
 ```
 
