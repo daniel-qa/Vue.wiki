@@ -86,6 +86,7 @@ font-weight: bold;
   background-color: #0087af !important;  /* 改變背景色 */
   border-color: #0087af !important;      /* 邊框顏色 */
   border-radius: 5px !important;         /* 新增：圓角 5px */
+  color: white !important;               /* 新增：文字顏色白色 */
 }
 ```
 
