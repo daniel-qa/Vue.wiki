@@ -63,5 +63,17 @@ font-weight: bold;
 <Button size="small" type="primary" style="font-weight: bold;">課綱匹配</Button>
 ```
 
+* **設定高度大小，文字置中(要一起調)**
+
+
+/* 課綱匹配按鈕樣式 */
+.curriculum-match-btn {
+  height: 28px !important;
+  line-height: 26px !important;  
+  font-weight: bold !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
 
 
