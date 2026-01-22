@@ -12,7 +12,7 @@
 
 **這是由 display: flex; 決定的：**
 
-預設方向：在 CSS 中，當你設定 display: flex; 且沒有額外寫 flex-direction 時，它的預設值是 row（橫向排列）。
+**預設方向：在 CSS 中，當你設定 display: flex; 且沒有額外寫 flex-direction 時，它的預設值是 row（橫向排列）。**
 
 排列邏輯：因為元素是橫著排成一列，所以 gap 自然就產生在左右相鄰的元素之間。
 
