@@ -23,3 +23,7 @@
 }
 </style>
 ```
+
+* 效果
+
+![alt](https://github.com/daniel-qa/Vue/blob/main/PIC/%E6%B0%B4%E5%B9%B3%E5%88%86%E9%9A%94%E7%B7%9A%20hr.png?raw=true)
