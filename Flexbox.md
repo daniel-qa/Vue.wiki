@@ -1,4 +1,20 @@
+* **gap**
 
+```
+<div style="display: flex; align-items: center; gap: 20px; background: #f0f0f0; padding: 10px;">
+    <div style="background: #2d8cf0; color: white; padding: 10px;">項目 A</div>
+    <div style="background: #19be6b; color: white; padding: 10px;">項目 B</div>
+</div>
+```
+**gap: 20px 的效果是 水平（左右） 的間距。**
+
+「為什麼是水平？」
+
+**這是由 display: flex; 決定的：**
+
+預設方向：在 CSS 中，當你設定 display: flex; 且沒有額外寫 flex-direction 時，它的預設值是 row（橫向排列）。
+
+排列邏輯：因為元素是橫著排成一列，所以 gap 自然就產生在左右相鄰的元素之間。
 
 * **分別貼齊左右側**
 
