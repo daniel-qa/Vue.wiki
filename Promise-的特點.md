@@ -1,4 +1,53 @@
-## Promise 鏈式呼叫（最基礎、最通用）
+
+* **.then() 配合 return **
+
+.then()呼叫的 function 要加  return ，才能正確執行操作順序
+
+```
+/* 設定分享課綱轉換表(接受方)	 */
+setVolumeShareTarget(data) {
+  
+  const params = {
+	  sourceCode: this.selectedSourceSchoolCode,  /* 檢查內容值 */
+	  sourceScope: "school",
+	  targetCode: this.$store.state.userInfo.schoolCode,
+	  targetScope: "school",
+	  periods: data.periods,
+	  semesters: data.semesters,
+	  grades: data.grades,
+	  subjects: data.subjects
+  };
+  
+  return this.$api.syllabus.SetVolumeShareTarget(params)
+	  .then(res => {
+		  
+		  console.log('設定轉換表成功:', res);
+	  })
+	  .catch(err => {
+		  debugger
+		  this.$Message.error(err);
+	  });
+}
+```
+
+
+```
+// 設定轉換表(API)
+this.setVolumeShareTarget(result)
+.then(() => {
+  // 發送整合完成事件，通知父組件重新載入冊別清單
+  this.$emit('on-integrate-complete');
+  this.close();
+})
+.catch(err => {
+  console.error('設定轉換表失敗:', err);
+  this.$Message.error('整合失敗，請稍後再試');
+});
+```
+
+***
+
+### Promise 鏈式呼叫（最基礎、最通用）
 
 Vue 2 最常見的方式：
 
