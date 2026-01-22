@@ -1,5 +1,5 @@
 
-* **.then() 配合 return **
+* **.then() 配合 return**
 
 .then()呼叫的 function 要加  return ，才能正確執行操作順序
 
