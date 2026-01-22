@@ -14,10 +14,12 @@
 </template>
 
 <style scoped>
+/* 水平分隔線*/
 .divider {
-  border: none;
-  border-top: 1px solid #e0e0e0;
-  margin: 20px 0;
+	width: 97%;
+	margin: 0 auto; /* 水平置中 */
+	border: none;
+	border-top: 1px solid #ddd;
 }
 </style>
 ```
