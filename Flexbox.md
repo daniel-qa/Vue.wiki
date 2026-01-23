@@ -1,3 +1,22 @@
+* **核心邏輯：主軸 (Main Axis)**
+
+**在 Flexbox 中，justify-content 永遠是控制 「主軸」 方向的對齊方式。**
+
+**當 flex-direction: row 時（預設值）：**
+
+**主軸是水平方向。**
+
+**justify-content: center; 就是 水平居中。**
+
+**當 flex-direction: column 時：**
+
+**主軸變成了垂直方向。**
+
+**justify-content: center; 就變成了 垂直居中。**
+
+
+
+
 * **gap**
 
 ```
