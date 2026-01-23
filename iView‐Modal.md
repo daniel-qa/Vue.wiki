@@ -62,3 +62,30 @@ export default {
 | `footer-hide`           | 隱藏底部預設按鈕 |
 | `@on-visible-change`    | 彈窗開/關時觸發 |
 | `width="600"`           | 彈窗寬度     |
+
+* **彈框置中**
+
+```
+<Modal
+v-model="localVisible"
+title="學制科目匹配"
+width="800"
+:mask-closable="false"
+class-name="vertical-center-modal"
+@on-visible-change="handleVisibleChange"
+>
+```
+樣式
+```  
+<style>
+.vertical-center-modal {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.vertical-center-modal .ivu-modal {
+  top: 0;
+}
+</style>
+```
