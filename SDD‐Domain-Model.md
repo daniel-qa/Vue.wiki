@@ -1,3 +1,5 @@
+* [Domain Model 範例](https://github.com/daniel-qa/Vue/wiki/Domain-Model-%E7%AF%84%E4%BE%8B)
+
 Domain Model 關心業務語意與規則
 
 不綁定 API、資料來源或傳輸格式
