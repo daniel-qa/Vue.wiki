@@ -5,3 +5,17 @@
 | 是否綁 API    | ✅ 綁   | ❌ 不綁         |
 | 是否穩定       | ❌ 常變  | ✅ 很穩         |
 | AI / 規則適合度 | 低     | 高            |
+
+
+* API 回來的 DTO
+
+```
+export interface ShareRequestDto {
+  id: string
+  sourceCode: string
+  targetCode: string
+  shareType: string
+  status: string
+  trust: boolean
+}
+```
