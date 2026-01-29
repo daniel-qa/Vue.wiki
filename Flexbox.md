@@ -34,6 +34,8 @@ overflow-y: auto：
 
 **這一層一定要是 div，不是 el-row**
 
+***
+
 * **核心邏輯：主軸 (Main Axis)**
 
 **在 Flexbox 中，justify-content 永遠是控制 「主軸」 方向的對齊方式。**
