@@ -16,6 +16,23 @@
                  └─ list (flex:1, overflow)
 ```
 
+100vh（高度的唯一來源）
+
+```
+content (flex:1)：吃「剩下的全部」
+└─ content (flex:1, overflow-y:auto)
+```
+flex: 1：
+
+👉 把「剩餘高度」全部吃掉
+
+overflow-y: auto：
+
+👉 唯一允許滾動的地方
+
+所以整頁不會滾，只有內容在滾
+
+**這一層一定要是 div，不是 el-row**
 
 * **核心邏輯：主軸 (Main Axis)**
 
