@@ -1,6 +1,24 @@
 
 * **總高度**，控制是最外層的 div 100vh, (可調成自己想要的高度比例)
 
+* **min-height: 0（這行是 MVP ）**
+
+👉 解決的是這個經典問題：
+
+**為什麼我 overflow-y: auto 卻不滾動？**
+
+原因是：
+
+**flex item 預設 min-height: auto**
+
+內容會把自己撐爆，導致 overflow 失效
+
+✅ **加上 min-height: 0 等於告訴瀏覽器：**
+
+**「你可以被壓縮，超出就給我滾動！」**
+
+**只要在 flex 裡做 scroll container，幾乎都該加**
+
 
 ```
 <template>
