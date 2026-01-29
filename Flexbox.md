@@ -47,6 +47,22 @@ Row (flex)：開始切「左右」
 
 👉 高度 完全繼承，不再自己算
 
+left / right Col：左右欄容器
+├─ left Col (flex column)
+└─ right Col (flex column)
+
+
+為什麼這兩個一定要：
+
+```
+display: flex;
+flex-direction: column;
+```
+
+因為你接下來要在欄位裡再切上下
+
+👉 一個欄位 = 一個小 page
+
 ***
 
 * **核心邏輯：主軸 (Main Axis)**
