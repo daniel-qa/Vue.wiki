@@ -1,3 +1,22 @@
+* **高度分配**
+
+```
+100vh
+ └─ page (flex column)
+     ├─ header（固定高度）
+     ├─ tabs（min-height）
+     ├─ divider（1px）
+     └─ content (flex:1, overflow-y:auto) ✅
+         └─ Row (flex)
+             ├─ left Col (flex column)
+             │   ├─ 上半部 (flex:1)
+             │   └─ 下半部 (flex:1)
+             └─ right Col (flex column)
+                 ├─ title (flex-shrink:0)
+                 └─ list (flex:1, overflow)
+```
+
+
 * **核心邏輯：主軸 (Main Axis)**
 
 **在 Flexbox 中，justify-content 永遠是控制 「主軸」 方向的對齊方式。**
