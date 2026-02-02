@@ -80,9 +80,9 @@
 
 ### 6. Vue 特化整合
 
-* 父子元件通訊（Props down / Events up）
+* **父子元件通訊（Props down / Events up）**
 
-  [$emit](https://github.com/daniel-qa/Vue/wiki/$emit)
+  [**$emit**](https://github.com/daniel-qa/Vue/wiki/$emit)
 
 
 * [**狀態管理 (Vuex)**](https://github.com/daniel-qa/Vue/wiki/%E7%8B%80%E6%85%8B%E7%AE%A1%E7%90%86)
