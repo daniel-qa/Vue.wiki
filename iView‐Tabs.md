@@ -1,6 +1,8 @@
 https://v4.iviewui.com/components/tabs
 
 
+![alt](https://github.com/daniel-qa/Vue/blob/main/PIC/iView-Tabs-Card.png?raw=true)
+
 ```
 <template>
   <div>
