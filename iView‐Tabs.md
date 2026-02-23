@@ -1,7 +1,10 @@
 https://v4.iviewui.com/components/tabs
 
+* UI 樣式
 
 ![alt](https://github.com/daniel-qa/Vue/blob/main/PIC/iView-Tabs-Card.png?raw=true)
+
+* EX
 
 ```
 <template>
