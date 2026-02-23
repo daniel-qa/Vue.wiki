@@ -36,3 +36,5 @@ export default {
 
 </style>
 ```
+
+添加 :animated="false" 來關閉分頁切換的動畫效果
