@@ -13,6 +13,8 @@ for vue2 版本
 
 * [局部註冊](https://github.com/daniel-qa/Vue/wiki/iView%E2%80%90%E5%B1%80%E9%83%A8%E8%A8%BB%E5%86%8A)
 
+## [Tabs](https://github.com/daniel-qa/Vue/wiki/iView%E2%80%90Tabs)
+
 ## [Tree](https://github.com/daniel-qa/Vue/wiki/iView%E2%80%90Tree)
 
 ## [Button](https://github.com/daniel-qa/Vue/wiki/iView%E2%80%90Button)
