@@ -36,5 +36,6 @@ export default {
 
 </style>
 ```
+**type="card", 會像卡片樣式**
 
 添加 :animated="false" 來關閉分頁切換的動畫效果
