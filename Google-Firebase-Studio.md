@@ -23,12 +23,53 @@
 
 * **1. 前端先能連上 Firebase，然後 開 Auth + Firestore。**
 
-
 把 Firebase 接進來，然後用 Console 看到 signed out 代表連線成功。
 
+```
+下一步：把 Firebase 接進來，然後用 Console 看到 signed out 代表連線成功。
+
+1) 建 src/firebase.js
+
+在專案建立檔案 src/firebase.js，貼這段：
+
+import { initializeApp } from "firebase/app";
+import { getAuth } from "firebase/auth";
+import { getFirestore } from "firebase/firestore";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyBr4SSowFxfOxbPK5tvY0XwtU6xYODA4BM",
+  authDomain: "fir-blog-lab.firebaseapp.com",
+  projectId: "fir-blog-lab",
+  storageBucket: "fir-blog-lab.firebasestorage.app",
+  messagingSenderId: "994110275058",
+  appId: "1:994110275058:web:1b7c165f56d810c3b0ff6b",
+};
+
+export const app = initializeApp(firebaseConfig);
+export const auth = getAuth(app);
+export const db = getFirestore(app);
+2) 在 src/main.js 加監聽（驗證用）
+
+打開 src/main.js，在 createApp(App).mount('#app') 前後都可以，加上：
+
+import { onAuthStateChanged } from "firebase/auth";
+import { auth } from "./firebase";
+
+onAuthStateChanged(auth, (user) => {
+  console.log("auth state:", user ? user.uid : "signed out");
+});
+3) Firebase Console 也要先開服務（否則下一步做登入會卡）
+
+到 Firebase Console：
+
+Build → Authentication → Sign-in method → 開啟 Email/Password
+
+Build → Firestore Database → 建立資料庫（先測試模式）
+```
 
 
 
+* 初始化
 
 ```
 npm i firebase
