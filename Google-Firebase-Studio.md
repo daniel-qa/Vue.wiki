@@ -16,7 +16,67 @@
 這就是典型 CRUD + 一點互動，Firebase 超擅長。
 
 ***
+```
+✅ Firestore Rules（CRUD 安全版：Create 需登入、Update/Delete 只限作者）
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
 
+    match /posts/{postId} {
+      // 文章列表公開可讀（想改成登入才可讀也行）
+      allow read: if true;
+
+      // ✅ 只有登入者能新增，且 authorId 必須等於自己的 uid
+      allow create: if request.auth != null
+        && request.resource.data.authorId == request.auth.uid;
+
+      // ✅ 只有作者能更新
+      allow update: if request.auth != null
+        && resource.data.authorId == request.auth.uid
+        // 防止把 authorId 偷改成別人
+        && request.resource.data.authorId == resource.data.authorId;
+
+      // ✅ 只有作者能刪除
+      allow delete: if request.auth != null
+        && resource.data.authorId == request.auth.uid;
+    }
+
+    // 其他集合一律拒絕（避免誤開）
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
+
+按 發布 / Publish。
+
+立刻驗證（建議你一定要做）
+A) 用同一個帳號（作者本人）
+
+編輯自己的文章 → ✅ 成功
+
+刪除自己的文章 → ✅ 成功
+
+B) 用另一個帳號（非作者）
+
+先登出
+
+用另一個 Email 註冊/登入（例如 test2@example.com）
+
+嘗試去編輯/刪除 test1 的文章（前端按鈕可能會 disabled，但你可以先把前端 disabled 拿掉或直接在 Console 用 REST 不方便；最簡單：先確認 Firestore Console 右側「刪除文件」在非作者身分是做不到的）
+
+預期：permission-denied
+
+你前端按鈕現在會 disabled（正常）
+
+你目前 UI 版已經有：
+
+:disabled="!user || p.authorId !== user.uid"
+
+所以「非作者」看不到操作是合理的；真正的安全靠我們這份 rules。
+```
+
+***
 ```
 我們先把 Firestore Rules 收到「只有登入者能新增（Create）」，其他（讀/改/刪）先暫時保持原本（測試模式的開放）讓你先跑功能不中斷。
 
