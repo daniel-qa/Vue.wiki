@@ -17,6 +17,7 @@
 
 
 * **Firebase Console 入口**
+https://console.firebase.google.com/
 
 https://magecomp.com/support/knowledgebase/firebase-console/?utm_source=chatgpt.com
 
