@@ -15,6 +15,11 @@
 
 這就是典型 CRUD + 一點互動，Firebase 超擅長。
 
+***
+
+**前端先能連上 Firebase，然後 開 Auth + Firestore。**
+
+***
 
 * **Firebase Console 入口**
 
