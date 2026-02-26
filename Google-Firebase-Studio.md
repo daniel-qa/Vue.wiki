@@ -15,9 +15,19 @@
 
 這就是典型 CRUD + 一點互動，Firebase 超擅長。
 
+
+
+
+
 ***
 
 * **1. 前端先能連上 Firebase，然後 開 Auth + Firestore。**
+
+
+把 Firebase 接進來，然後用 Console 看到 signed out 代表連線成功。
+
+
+
 
 
 ```
@@ -26,6 +36,9 @@ npm run dev
 ```
 
 http://127.0.0.1:58589/
+
+
+
 
 ***
 
