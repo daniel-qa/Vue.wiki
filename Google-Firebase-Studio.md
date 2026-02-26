@@ -16,6 +16,11 @@
 這就是典型 CRUD + 一點互動，Firebase 超擅長。
 
 
+
+```
+很多人以為有個叫「Firebase Studio」的獨立工具，
+但實際上你真正使用的是 Firebase Console + SDK + Hosting 這一整套雲端開發環境。
+```
 ***
 npm install firebase
 
