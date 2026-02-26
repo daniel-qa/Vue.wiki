@@ -15,7 +15,54 @@
 
 這就是典型 CRUD + 一點互動，Firebase 超擅長。
 
+***
 
+```
+我們先把 Firestore Rules 收到「只有登入者能新增（Create）」，其他（讀/改/刪）先暫時保持原本（測試模式的開放）讓你先跑功能不中斷。
+
+你現在去這裡
+
+Firebase Console → Firestore Database → 規則（Rules）
+
+你會看到一段 rules。
+
+把 rules 改成下面這份（只限制 Create 需登入）
+
+直接整段覆蓋貼上，然後按「發布 / Publish」
+
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    match /posts/{postId} {
+      // 文章：所有人可讀（你要公開列表的話）
+      allow read: if true;
+
+      // ✅ 只有登入者能新增
+      allow create: if request.auth != null;
+
+      // 先暫時開放更新/刪除（下一步我們再收緊到只有作者）
+      allow update, delete: if true;
+    }
+
+    // 其他集合先全部拒絕（避免誤開）
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
+立刻驗證（超重要）
+
+在前端 先登出 → 點「發布文章」
+
+預期：顯示 ❌ 發文失敗：permission-denied（或類似）
+
+再 登入 → 點「發布文章」
+
+預期：✅ 發文成功
+```
+
+***
 
 * **Step 1：先在 Firebase Console 建立 Firestore**
 
