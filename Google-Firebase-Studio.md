@@ -19,6 +19,103 @@
 ***
 
 ```
+1) 覆蓋 src/components/AuthPanel.vue（完整版）
+
+把你現在那個極簡版整份換成下面這份：
+
+<script setup>
+import { ref } from "vue";
+import { auth } from "../firebase";
+import {
+  createUserWithEmailAndPassword,
+  signInWithEmailAndPassword,
+  signOut,
+} from "firebase/auth";
+
+const email = ref("");
+const password = ref("");
+const msg = ref("");
+
+async function signup() {
+  msg.value = "";
+  try {
+    const cred = await createUserWithEmailAndPassword(auth, email.value, password.value);
+    msg.value = `✅ 註冊成功：${cred.user.email}`;
+  } catch (e) {
+    msg.value = `❌ 註冊失敗：${e.code || e.message}`;
+  }
+}
+
+async function login() {
+  msg.value = "";
+  try {
+    const cred = await signInWithEmailAndPassword(auth, email.value, password.value);
+    msg.value = `✅ 登入成功：${cred.user.email}`;
+  } catch (e) {
+    msg.value = `❌ 登入失敗：${e.code || e.message}`;
+  }
+}
+
+async function logout() {
+  msg.value = "";
+  try {
+    await signOut(auth);
+    msg.value = "✅ 已登出";
+  } catch (e) {
+    msg.value = `❌ 登出失敗：${e.code || e.message}`;
+  }
+}
+</script>
+
+<template>
+  <div style="max-width: 420px; margin: 40px auto; text-align: left;">
+    <h2>Auth Demo</h2>
+
+    <label>Email</label>
+    <input
+      v-model="email"
+      type="email"
+      placeholder="test1@example.com"
+      style="width: 100%; padding: 8px; margin: 6px 0 12px;"
+    />
+
+    <label>Password</label>
+    <input
+      v-model="password"
+      type="password"
+      placeholder="至少 6 碼"
+      style="width: 100%; padding: 8px; margin: 6px 0 12px;"
+    />
+
+    <div style="display: flex; gap: 8px;">
+      <button @click="signup">註冊</button>
+      <button @click="login">登入</button>
+      <button @click="logout">登出</button>
+    </div>
+
+    <p style="margin-top: 12px; white-space: pre-wrap;">{{ msg }}</p>
+  </div>
+</template>
+2) 測試（照這順序）
+
+Email：test1@example.com
+
+Password：test1234（>= 6 碼）
+
+點 註冊
+
+點 登出
+
+點 登入
+
+同時看 Console（你之前加的 onAuthStateChanged）：
+
+登入成功會印出 uid
+
+登出會回到 signed out
+```
+
+```
 我們用最穩的方式一步步確認，照做一定會出現登入畫面：
 
 1) 先確認檔案結構（很關鍵）
