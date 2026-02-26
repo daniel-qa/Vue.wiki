@@ -17,8 +17,13 @@
 
 ***
 
-**前端先能連上 Firebase，然後 開 Auth + Firestore。**
+* **1. 前端先能連上 Firebase，然後 開 Auth + Firestore。**
 
+
+```
+npm i firebase
+npm run dev
+```
 ***
 
 * **Firebase Console 入口**
