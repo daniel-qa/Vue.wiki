@@ -16,6 +16,19 @@
 這就是典型 CRUD + 一點互動，Firebase 超擅長。
 
 
+
+* **Step 1：先在 Firebase Console 建立 Firestore**
+
+到 Firebase Console：
+
+**Build → Firestore Database → 建立資料庫**
+
+模式：先選 測試模式（之後再改規則）
+
+地區：選你方便的
+
+完成後你會看到 Firestore Database 的資料頁面。
+
 ***
 
 ```
