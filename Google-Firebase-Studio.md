@@ -18,6 +18,57 @@
 
 ***
 
+```
+我們用最穩的方式一步步確認，照做一定會出現登入畫面：
+
+1) 先確認檔案結構（很關鍵）
+
+你的專案要長這樣：
+
+src/App.vue
+
+src/main.js
+
+src/components/AuthPanel.vue
+
+（components 資料夾沒有就自己建）
+
+2) 直接把 src/App.vue 整份覆蓋成這樣
+
+先不要管原本 Vite 預設內容，直接換掉
+
+<script setup>
+import AuthPanel from "./components/AuthPanel.vue";
+</script>
+
+<template>
+  <AuthPanel />
+</template>
+3) 建 src/components/AuthPanel.vue（最小可跑版）
+
+先用這個極簡版，確保元件能顯示：
+
+<template>
+  <div style="max-width:420px;margin:40px auto;text-align:left">
+    <h2>Auth Demo</h2>
+    <p>如果你看到這行，代表 AuthPanel 已掛上首頁 ✅</p>
+  </div>
+</template>
+4) 回到瀏覽器，按一下重新整理
+
+你應該立刻看到 Auth Demo 這行。
+
+如果還是 Vite 預設畫面：
+99% 是你改到「不是同一個專案資料夾」，或 Vite dev server 不是跑這個資料夾。
+這時請你回到 cmd，確認你 npm run dev 是在 C:\Firebase\firebase-blog-web 執行的。
+
+5) 確認極簡版 OK 後，再把 AuthPanel 換成完整版（註冊/登入）
+
+我再把完整版貼一次你直接覆蓋即可（含註冊/登入/登出）。
+```
+
+***
+
 
 * **Step 1：新增元件 src/components/AuthPanel.vue**
 
