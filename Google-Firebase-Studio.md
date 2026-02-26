@@ -65,6 +65,15 @@ onAuthStateChanged(auth, (user) => {
 Build → Authentication → Sign-in method → 開啟 Email/Password
 
 Build → Firestore Database → 建立資料庫（先測試模式）
+
+4) 驗證結果
+
+回到你這個頁面（127.0.0.1:58589），按 F12 → Console
+你應該會看到：
+
+auth state: signed out
+
+看到這行就完成「前端成功接上 Firebase」。
 ```
 
 
