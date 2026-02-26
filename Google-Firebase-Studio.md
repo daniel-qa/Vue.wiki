@@ -29,6 +29,13 @@ Auth 也已經可用（至少能讀到狀態）
 （先把 Auth 打通，後面才鎖「只有登入者可發文」。）
 ```
 
+* 1) 先確認 Console 已開 Email/Password
+
+```
+Firebase Console → Build → Authentication → Sign-in method
+✅ Email/Password 要是 Enabled
+（如果你不確定也沒關係，你照做下面程式，錯誤訊息會直接告訴我們。）
+```
 
 ***
 
