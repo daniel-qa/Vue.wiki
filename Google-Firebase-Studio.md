@@ -16,7 +16,18 @@
 這就是典型 CRUD + 一點互動，Firebase 超擅長。
 
 
+```
+你 Console 已經出現 auth state: signed out，代表：
 
+Vite/Vue 專案 OK
+
+Firebase SDK 初始化 OK
+
+Auth 也已經可用（至少能讀到狀態）
+
+接下來我們進入第一個「可用功能」：註冊 / 登入 / 登出（Email/Password）
+（先把 Auth 打通，後面才鎖「只有登入者可發文」。）
+```
 
 
 ***
