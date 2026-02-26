@@ -16,6 +16,9 @@
 這就是典型 CRUD + 一點互動，Firebase 超擅長。
 
 
+* **Firebase Console 入口**
+
+https://magecomp.com/support/knowledgebase/firebase-console/?utm_source=chatgpt.com
 
 ```
 很多人以為有個叫「Firebase Studio」的獨立工具，
