@@ -16,6 +16,43 @@
 這就是典型 CRUD + 一點互動，Firebase 超擅長。
 
 
+***
+
+
+* **Step 1：新增元件 src/components/AuthPanel.vue**
+
+把我前一則提供的 AuthPanel.vue 建起來（含註冊/登入/登出那段）。
+
+* **Step 2：把首頁換成 AuthPanel（改 src/App.vue）**
+
+把 src/App.vue 改成：
+
+```
+<script setup>
+import AuthPanel from "./components/AuthPanel.vue";
+</script>
+
+<template>
+  <AuthPanel />
+</template>
+```
+
+然後回到瀏覽器刷新
+
+你就會在首頁看到 Email/Password 輸入框 + 三個按鈕（註冊/登入/登出）。
+
+接著用：
+
+```
+Email：test1@example.com
+
+Password：test1234
+```
+
+按 註冊 就能完成第一個功能。
+
+***
+
 ```
 你 Console 已經出現 auth state: signed out，代表：
 
