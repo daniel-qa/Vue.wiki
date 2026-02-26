@@ -29,6 +29,146 @@
 
 完成後你會看到 Firestore Database 的資料頁面。
 
+
+***
+
+```
+1) 前端：新增 PostsPanel
+A) 建檔 src/components/PostsPanel.vue
+
+把下面整份貼進去：
+
+<script setup>
+import { ref, onMounted } from "vue";
+import { auth, db } from "../firebase";
+import { onAuthStateChanged } from "firebase/auth";
+import {
+  addDoc,
+  collection,
+  query,
+  orderBy,
+  limit,
+  getDocs,
+  serverTimestamp,
+} from "firebase/firestore";
+
+const title = ref("");
+const content = ref("");
+const msg = ref("");
+const posts = ref([]);
+const user = ref(null);
+
+onMounted(() => {
+  onAuthStateChanged(auth, (u) => {
+    user.value = u;
+  });
+});
+
+async function loadPosts() {
+  msg.value = "";
+  try {
+    const q = query(collection(db, "posts"), orderBy("createdAt", "desc"), limit(20));
+    const snap = await getDocs(q);
+    posts.value = snap.docs.map((d) => ({ id: d.id, ...d.data() }));
+  } catch (e) {
+    msg.value = `❌ 讀取失敗：${e.code || e.message}`;
+  }
+}
+
+async function createPost() {
+  msg.value = "";
+  if (!user.value) {
+    msg.value = "❌ 請先登入才可以發文";
+    return;
+  }
+  if (!title.value.trim() || !content.value.trim()) {
+    msg.value = "❌ Title / Content 不能空白";
+    return;
+  }
+
+  try {
+    await addDoc(collection(db, "posts"), {
+      title: title.value.trim(),
+      content: content.value.trim(),
+      authorId: user.value.uid,
+      authorEmail: user.value.email,
+      createdAt: serverTimestamp(),
+      updatedAt: serverTimestamp(),
+      likeCount: 0,
+    });
+    title.value = "";
+    content.value = "";
+    msg.value = "✅ 發文成功";
+    await loadPosts();
+  } catch (e) {
+    msg.value = `❌ 發文失敗：${e.code || e.message}`;
+  }
+}
+
+onMounted(loadPosts);
+</script>
+
+<template>
+  <div style="max-width: 720px; margin: 24px auto; text-align: left;">
+    <h2>Posts</h2>
+
+    <div style="padding: 12px; border: 1px solid #ddd; border-radius: 8px;">
+      <div style="margin-bottom: 8px;">
+        <label>Title</label>
+        <input v-model="title" style="width: 100%; padding: 8px; margin-top: 6px;" />
+      </div>
+
+      <div style="margin-bottom: 8px;">
+        <label>Content</label>
+        <textarea v-model="content" rows="4" style="width: 100%; padding: 8px; margin-top: 6px;"></textarea>
+      </div>
+
+      <div style="display:flex; gap: 8px;">
+        <button @click="createPost">發布文章</button>
+        <button @click="loadPosts">重新載入</button>
+      </div>
+
+      <p style="margin-top: 10px; white-space: pre-wrap;">{{ msg }}</p>
+    </div>
+
+    <hr style="margin: 18px 0;" />
+
+    <div v-if="posts.length === 0">（目前沒有文章）</div>
+
+    <div v-for="p in posts" :key="p.id" style="padding: 12px 0; border-bottom: 1px solid #eee;">
+      <div style="font-weight: 700;">{{ p.title }}</div>
+      <div style="white-space: pre-wrap; margin: 6px 0;">{{ p.content }}</div>
+      <div style="font-size: 12px; color: #666;">
+        by {{ p.authorEmail || p.authorId }} · likeCount: {{ p.likeCount ?? 0 }}
+      </div>
+    </div>
+  </div>
+</template>
+B) 改 src/App.vue：同時顯示 Auth + Posts
+
+把 App.vue 改成：
+
+<script setup>
+import AuthPanel from "./components/AuthPanel.vue";
+import PostsPanel from "./components/PostsPanel.vue";
+</script>
+
+<template>
+  <AuthPanel />
+  <PostsPanel />
+</template>
+2) 驗證：發第一篇文章
+
+你的 AuthPanel 先保持登入狀態（畫面顯示登入成功）
+
+在 Posts 區塊輸入 Title/Content
+
+點 發布文章
+
+回 Firebase Console（你現在這頁）
+左邊會自動出現集合 posts，點進去會看到一筆 doc ✅
+```
+
 ***
 
 ```
