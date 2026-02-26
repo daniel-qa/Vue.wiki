@@ -24,6 +24,9 @@
 npm i firebase
 npm run dev
 ```
+
+http://127.0.0.1:58589/
+
 ***
 
 * **Firebase Console 入口**
