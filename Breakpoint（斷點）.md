@@ -76,7 +76,6 @@ export default {
   background: #f5576c;
 }
 </style>
-
 ```
 
 ***
