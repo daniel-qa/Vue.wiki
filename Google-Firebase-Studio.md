@@ -31,37 +31,29 @@
         && request.resource.data.authorId == request.auth.uid;
 ```
 
-```
-create：新增文件（例如 addDoc()、setDoc() 新建）
+**create**：新增文件（例如 addDoc()、setDoc() 新建）
 
-update：更新既有文件（例如 updateDoc()、setDoc(..., {merge:true})）
+**update**：更新既有文件（例如 updateDoc()、setDoc(..., {merge:true})）
 
-delete：刪除文件（例如 deleteDoc()）
+**delete**：刪除文件（例如 deleteDoc()）
 
-allow create: if <條件>; 的意思就是：符合條件才允許 create
-```
+**allow create**: if <條件>; 的意思就是：**符合條件才允許 create**
+
 
 **2) 這些關鍵字是什麼**
 
-```
-request.auth
 
-代表「發出這個請求的人」的登入資訊
+**request.auth  => 代表「發出這個請求的人」的登入資訊**
 
-request.auth != null 就是 有登入（匿名也算登入）
+**request.auth != null 就是 有登入（匿名也算登入）**
 
-resource.data
-```
-
-代表 資料庫裡原本就存在的那筆文件
+**resource.data  代表 資料庫裡原本就存在的那筆文件**
 
 update/delete 才有「原本的文件」可比對，所以常用它來驗證作者
 
-request.resource.data
+**request.resource.data**  代表「這次請求想要寫進去的資料（寫入後會長這樣）」
 
-代表「這次請求想要寫進去的資料（寫入後會長這樣）」
-
-create/update 常用它來檢查寫入內容是否合法（例如 authorId 不准亂填）
+**create/update** 常用它來檢查寫入內容是否合法（例如 authorId 不准亂填）
 
 ***
 
