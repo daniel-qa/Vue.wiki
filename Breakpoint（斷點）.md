@@ -12,6 +12,72 @@ Breakpoint（斷點）
 ≥ 1680px	寬螢幕版（給 24" / 27" 螢幕）
 ```
 
+* **監聽銀幕解度，來調整 colSpan 的大小**  
+
+```
+<template>
+  <div style="padding: 20px;">
+    <Row>
+      <Col :span="colSpan">
+        <div class="demo-box left-box"></div>
+      </Col>
+      <Col :span="colSpan">
+        <div class="demo-box right-box"></div>
+      </Col>
+    </Row>
+  </div>
+</template>
+
+<script>
+export default {
+  name: 'TestComponent',
+
+  data() {
+    return {
+      windowWidth: window.innerWidth
+    }
+  },
+
+  computed: {
+    // <1680 → 24（直排）
+    // ≥1680 → 12（雙欄）
+    colSpan() {
+      return this.windowWidth >= 1680 ? 12 : 24
+    }
+  },
+
+  mounted() {
+    window.addEventListener('resize', this.handleResize)
+  },
+
+  beforeDestroy() {
+    window.removeEventListener('resize', this.handleResize)
+  },
+
+  methods: {
+    handleResize() {
+      this.windowWidth = window.innerWidth
+    }
+  }
+}
+</script>
+
+<style scoped>
+.demo-box {
+  min-height: 200px;
+  border-radius: 4px;
+}
+
+.left-box {
+  background: #667eea;
+}
+
+.right-box {
+  background: #f5576c;
+}
+</style>
+
+```
 
 ***
 
