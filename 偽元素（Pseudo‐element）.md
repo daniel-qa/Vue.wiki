@@ -30,6 +30,15 @@ A, B, C { ... }
 *::before { box-sizing: border-box; }
 *::after { box-sizing: border-box; }
 ```
+
+* 「前 / 後」就是 CSS 裡的 文件流（document flow）概念
+
+**block 元素** → 一個接一個垂直堆疊（top → bottom）
+
+**inline 元素** → 水平排列（左 → 右，LTR 預設）
+
+**inline-block / flex / grid** → 可以改變排列方式，但基本概念還是「**原本在 DOM 裡的順序**」
+
 ***
 你可以把它想成「瀏覽器內建幫你寫的虛擬節點」
 
