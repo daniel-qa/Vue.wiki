@@ -16,6 +16,19 @@
 這就是典型 CRUD + 一點互動，Firebase 超擅長。
 
 ***
+```
+c:\Firebase\firebase-blog-web\
+├── src/
+│   ├── firebase.js              # Firebase 配置
+│   ├── main.js                  # 應用入口 + auth 監聽
+│   ├── App.vue                  # 主組件 (Auth + Posts)
+│   └── components/
+│       ├── AuthPanel.vue        # 登入/註冊介面
+│       └── PostsPanel.vue       # 文章發布/列表
+├── package.json
+└── vite.config.js
+```
+***
 
 * **Firestore Security Rules（Firebase 安全規則語言）**
 
