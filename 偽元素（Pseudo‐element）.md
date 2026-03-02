@@ -1,4 +1,39 @@
+你可以把它想成「瀏覽器內建幫你寫的虛擬節點」
 
+如果用 Vue 心智模型類比，大概像：
+
+<div class="card"></div>
+
+瀏覽器在畫面裡偷偷變成：
+
+<div class="card">
+  [virtual ::before]
+</div>
+
+但這個 [virtual ::before]：
+
+JS 無法 querySelector
+
+不在 DOM tree
+
+只存在 Render tree
+
+每次重排都可能重建
+
+這就是為什麼我們要全域設：
+
+```
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+```
+
+因為：
+
+這些「動態長出來的盒子」如果沒一起設定 box model，
+版面計算就會混用兩種規則，然後出現難解的 1~2px 偏移 bug。
+
+***
 偽元素其實存在於：
 
 Render Tree（渲染樹）
