@@ -75,3 +75,31 @@ Vue template 會越來越髒
   margin-top: 6px;
 }
 ```
+
+* **為什麼不要把 box-sizing 寫在 component？**
+
+因為這不是「元件樣式」，而是：
+
+**整個 layout 計算模型的規則**
+
+**它應該是 Design System Level 的設定。**
+
+就像你不會只在某頁才用 flexbox 一樣。
+
+📦 幾乎所有框架都預設這樣做
+
+Bootstrap reboot 有
+
+Tailwind preflight 有
+
+MUI 有
+
+Ant Design 有
+
+Normalize.css 延伸版本也有
+
+你現在只是手動補回來而已。
+
+🧠 一句話記住
+
+**box-sizing 是世界觀，不是樣式。**
