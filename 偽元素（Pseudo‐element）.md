@@ -12,8 +12,12 @@
 
 **它們會在元素內容的 前面 / 後面 生成一個虛擬節點。**
 
+HTML
 ```
 <button class="btn">送出</button>
+```
+CSS
+```
 .btn::before {
   content: "★";
   margin-right: 4px;
