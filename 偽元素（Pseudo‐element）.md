@@ -7,6 +7,30 @@
 偽元素就是長在 Render Tree 上。
 
 ***
+
+* **逗號分隔（,）代表「多個選擇器同時套用」**
+
+```
+A, B, C { ... }
+```
+意思是：
+
+**對 A、B、C 都套用相同的樣式規則。**
+
+所以這裡的：
+
+```
+*, *::before, *::after { box-sizing: border-box; }
+```
+
+等同於寫三次：
+
+```
+* { box-sizing: border-box; }
+*::before { box-sizing: border-box; }
+*::after { box-sizing: border-box; }
+```
+***
 你可以把它想成「瀏覽器內建幫你寫的虛擬節點」
 
 如果用 Vue 心智模型類比，大概像：
