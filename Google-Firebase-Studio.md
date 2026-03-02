@@ -56,6 +56,7 @@ request.resource.data
 
 create/update 常用它來檢查寫入內容是否合法（例如 authorId 不准亂填）
 
+***
 
 ```
 ✅ Firestore Rules（CRUD 安全版：Create 需登入、Update/Delete 只限作者）
