@@ -1,3 +1,35 @@
+```
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+```
+
+*
+
+這叫 **萬用選擇器（universal selector）**，意思是：
+
+選取「所有 HTML 元素」
+
+包含：
+
+div
+
+input
+
+button
+
+table
+
+span
+
+……全部都算
+
+所以這一段其實是在說：
+
+**所有元素都用 border-box**
+
+***
+
 原本超框
 
 ```
