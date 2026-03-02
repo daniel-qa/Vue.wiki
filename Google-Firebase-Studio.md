@@ -16,6 +16,26 @@
 這就是典型 CRUD + 一點互動，Firebase 超擅長。
 
 ***
+* 核心學習重點
+
+Firebase 的優勢展示:
+```
+無需後端伺服器 - 前端直接連接 Firebase
+即時同步 - serverTimestamp() 自動處理時間
+原子操作 - increment() 避免競爭條件
+安全規則 - 透過 Firebase Console 設定權限
+擴展性 - 自動處理大量請求
+```
+實際應用場景:
+```
+✅ 使用者系統 (Auth)
+✅ 內容管理 (Firestore CRUD)
+✅ 社交互動 (Like 功能)
+✅ 權限控制 (僅作者可編輯)
+```
+
+
+***
 
 * **Like 按鈕**
 
