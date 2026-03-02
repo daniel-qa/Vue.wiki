@@ -16,6 +16,39 @@
 這就是典型 CRUD + 一點互動，Firebase 超擅長。
 
 ***
+
+
+* 刪除
+
+```
+async function deletePost(postId, postTitle) {
+  msg.value = "";
+  if (!user.value) {
+    msg.value = "❌ 請先登入";
+    return;
+  }
+ 
+  const confirmed = confirm(`確定要刪除文章「${postTitle}」嗎？此操作無法復原。`);
+  if (!confirmed) {
+    return;
+  }
+ 
+  try {
+    const postRef = doc(db, "posts", postId);
+    await deleteDoc(postRef);
+    msg.value = "✅ 刪除成功";
+    if (editingId.value === postId) {
+      cancelEdit();
+    }
+    await loadPosts();
+  } catch (e) {
+    msg.value = `❌ 刪除失敗：${e.code || e.message}`;
+  }
+}
+ 
+```
+
+***
 ```
 c:\Firebase\firebase-blog-web\
 ├── src/
