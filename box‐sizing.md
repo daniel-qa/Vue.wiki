@@ -50,3 +50,16 @@ inline style 無法被覆蓋
 **未來改 spacing 會變災難**
 
 Vue template 會越來越髒
+
+
+* **正確解法：一次全域解決**
+
+在你的 main.css / global.scss / App.vue 加這段就好：
+
+```
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+```
+
+這是 現代專案標配，不是 hack，是應該本來就要有。
