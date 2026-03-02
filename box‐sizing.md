@@ -54,7 +54,7 @@ Vue template 會越來越髒
 
 * **正確解法：一次全域解決**
 
-在你的 main.css / global.scss / App.vue 加這段就好：
+在你的 **main.css / global.scss / App.vue** 加這段就好：
 
 ```
 *, *::before, *::after {
