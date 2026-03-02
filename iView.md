@@ -15,7 +15,7 @@ for vue2 版本
 
 ## [Breakpoint（斷點）](https://github.com/daniel-qa/Vue/wiki/Breakpoint%EF%BC%88%E6%96%B7%E9%BB%9E%EF%BC%89)
 簡單說就是「畫面寬度的分界線」
-當視窗寬度跨過這條線時，版面就切換成不同的排版。]
+當視窗寬度跨過這條線時，版面就切換成不同的排版。
 
 ## [Tabs](https://github.com/daniel-qa/Vue/wiki/iView%E2%80%90Tabs)
 
