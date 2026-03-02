@@ -27,6 +27,11 @@
 **1) allow create / update / delete**
 
 ```
+ allow create: if request.auth != null
+        && request.resource.data.authorId == request.auth.uid;
+```
+
+```
 create：新增文件（例如 addDoc()、setDoc() 新建）
 
 update：更新既有文件（例如 updateDoc()、setDoc(..., {merge:true})）
