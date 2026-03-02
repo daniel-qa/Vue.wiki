@@ -13,6 +13,10 @@ for vue2 版本
 
 * [局部註冊](https://github.com/daniel-qa/Vue/wiki/iView%E2%80%90%E5%B1%80%E9%83%A8%E8%A8%BB%E5%86%8A)
 
+## [Breakpoint（斷點）](https://github.com/daniel-qa/Vue/wiki/Breakpoint%EF%BC%88%E6%96%B7%E9%BB%9E%EF%BC%89)
+簡單說就是「畫面寬度的分界線」
+當視窗寬度跨過這條線時，版面就切換成不同的排版。]
+
 ## [Tabs](https://github.com/daniel-qa/Vue/wiki/iView%E2%80%90Tabs)
 
 ## [Tree](https://github.com/daniel-qa/Vue/wiki/iView%E2%80%90Tree)
