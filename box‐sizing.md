@@ -103,3 +103,62 @@ Normalize.css 延伸版本也有
 🧠 一句話記住
 
 **box-sizing 是世界觀，不是樣式。**
+
+***
+
+先看預設世界（content-box）到底多反人類
+
+瀏覽器預設是：
+
+```
+box-sizing: content-box;
+```
+
+計算方式是：
+
+**實際寬度 = width + padding + border**
+
+例如你寫：
+
+```
+width: 100%;
+padding: 8px;
+border: 1px solid;
+```
+實際變成：
+
+**100% + 16px + 2px  →  爆出容器**
+
+所以才會出現：
+
+input 明明 100% 卻溢出去
+
+grid / flex 對不起來
+
+要一直手算 padding
+
+RWD 很難控制
+
+**border-box 的世界（現代 layout 應該用的）**
+
+**box-sizing: border-box;**
+
+計算方式變成：
+
+**你設定的 width = 已經包含 padding + border**
+
+也就是：
+
+**內容會自動縮小來配合，而不是把盒子撐大**
+
+這才是人類直覺的「我要這格就是 300px」。
+
+那為什麼要寫成這樣？
+
+```
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+```
+
+這不是裝酷，是在補齊 CSS 的繼承漏洞。
