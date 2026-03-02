@@ -23,9 +23,10 @@
 
 這段在講什麼（逐行拆解）
 
-```
-1) allow create / update / delete
 
+**1) allow create / update / delete**
+
+```
 create：新增文件（例如 addDoc()、setDoc() 新建）
 
 update：更新既有文件（例如 updateDoc()、setDoc(..., {merge:true})）
@@ -35,8 +36,9 @@ delete：刪除文件（例如 deleteDoc()）
 allow create: if <條件>; 的意思就是：符合條件才允許 create
 ```
 
+**2) 這些關鍵字是什麼**
+
 ```
-2) 這些關鍵字是什麼
 request.auth
 
 代表「發出這個請求的人」的登入資訊
