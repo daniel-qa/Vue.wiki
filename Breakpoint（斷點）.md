@@ -6,6 +6,7 @@ Breakpoint（斷點）
 
 **span 是預設值，沒有符合的 breakpoint 時就套用它。**
 
+1680px 會落在 xl（≥1200px）區間，所以調整 xl 的值即可。
 
 只有在 1200px 以上時才會切換成 xl
 
