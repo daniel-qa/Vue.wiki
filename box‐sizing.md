@@ -63,3 +63,15 @@ Vue template 會越來越髒
 ```
 
 這是 現代專案標配，不是 hack，是應該本來就要有。
+
+然後把 inline style 拆掉（這才是 Vue 寫法）
+
+改成：
+```
+<input v-model="title" class="formInput" />
+.formInput {
+  width: 100%;
+  padding: 8px;
+  margin-top: 6px;
+}
+```
