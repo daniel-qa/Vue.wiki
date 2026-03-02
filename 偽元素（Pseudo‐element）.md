@@ -6,17 +6,19 @@
 
 瀏覽器在畫面裡偷偷變成：
 
+```
 <div class="card">
   [virtual ::before]
 </div>
+```
 
 但這個 [virtual ::before]：
 
-JS 無法 querySelector
+**JS 無法 querySelector**
 
-不在 DOM tree
+**不在 DOM tree**
 
-只存在 Render tree
+**只存在 Render tree**
 
 每次重排都可能重建
 
