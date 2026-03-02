@@ -17,8 +17,35 @@
 
 ***
 
+* **Like 按鈕**
 
-* 刪除
+ Like 按鈕新增到 PostsPanel.vue:
+
+❤️ 愛心圖示 + 讚數顯示
+
+顯示在每篇文章的作者資訊旁邊
+所有人都可以按讚(不需登入)
+
+* 按讚邏輯
+
+使用 increment(1) 自動增加 likeCount
+
+點擊後立即更新 Firestore
+
+自動重新載入文章列表顯示新讚數
+
+* UI 調整
+
+按鈕樣式: 灰色背景,圓角設計
+
+作者資訊和 Like 按鈕並排顯示
+
+編輯/刪除按鈕保持在右側
+
+
+***
+
+* **刪除**
 
 ```
 async function deletePost(postId, postTitle) {
