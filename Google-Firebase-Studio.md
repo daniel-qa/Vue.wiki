@@ -45,7 +45,6 @@ async function deletePost(postId, postTitle) {
     msg.value = `❌ 刪除失敗：${e.code || e.message}`;
   }
 }
- 
 ```
 
 ***
