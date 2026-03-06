@@ -1,3 +1,18 @@
+* **陣列解構（destructuring）語法**
+
+```
+ .then(([hiTeachData, hiTeachCCData]) => {
+```
+
+其實等價於在函式裡寫：
+
+```
+.then((result) => {
+    const hiTeachData = result[0]
+    const hiTeachCCData = result[1]
+})
+```
+只是用了 **ES6 的陣列解構（destructuring）**語法，把兩件事合在一起做。
 
 * **.then() 配合 return**
 
