@@ -1,5 +1,17 @@
 [#](https://echarts.apache.org/handbook/zh/get-started/)
 
+* **type**
+
+指定圖表類型。常用值：
+
+**'bar' → 柱狀圖**
+
+**'line' → 折線圖**
+
+'pie' → 餅圖
+
+'scatter' → 散點圖
+
 **透過 element ID，綁定 ECharts 圖表渲染位置**
 
 ```
