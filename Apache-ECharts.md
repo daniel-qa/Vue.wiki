@@ -1,1 +1,1 @@
-Apache ECharts [#](https://echarts.apache.org/handbook/zh/get-started/)
+[#](https://echarts.apache.org/handbook/zh/get-started/)
