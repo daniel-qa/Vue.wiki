@@ -12,6 +12,8 @@
 
 'scatter' → 散點圖
 
+***
+
 **透過 element ID，綁定 ECharts 圖表渲染位置**
 
 ```
