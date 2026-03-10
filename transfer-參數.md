@@ -24,5 +24,5 @@ transfer="true"（預設）
 ```
 transfer="true" → 把日曆「搬家」到 body 下
 :transfer="false" → 日曆就待在原地不動
-``
+```
 全螢幕模式下，日曆搬到 body 後反而被全螢幕元素蓋住，所以要讓它「待在原地」才能正常顯示。
