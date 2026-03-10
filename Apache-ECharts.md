@@ -9,6 +9,19 @@
 var myChart = echarts.init(document.getElementById('chart'));
 ```
 
+
+* 設定資料 
+
+```
+var option = {
+            title: { text: '精簡柱狀圖' },
+            tooltip: {},
+            xAxis: { data: ['A','B','C','D'] },
+            yAxis: {},
+            series: [{ name:'數量', type:'bar', data:[10, 20, 30, 15] }]
+          };
+```
+
 * 範例
 
 ![alt](https://github.com/daniel-qa/Vue/blob/main/PIC/EChart.png?raw=true)
