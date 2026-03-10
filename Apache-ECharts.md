@@ -1,6 +1,9 @@
 [#](https://echarts.apache.org/handbook/zh/get-started/)
 
-
+透過 DOM ID，綁定圖表渲染位置
+```
+var myChart = echarts.init(document.getElementById('chart'));
+```
 
 * 範例
 
