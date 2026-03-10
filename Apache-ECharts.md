@@ -10,10 +10,6 @@
   <head>
     <meta charset="utf-8" />
     <title>Vue2 + ECharts 簡易示例</title>
-    <!-- Vue 2 CDN -->
-    <script src="https://cdn.jsdelivr.net/npm/vue@2/dist/vue.js"></script>
-    <!-- ECharts CDN -->
-    <script src="https://cdn.jsdelivr.net/npm/echarts/dist/echarts.min.js"></script>
     <style>
       /* 容器位置與大小控制圖表 */
       #chart {
