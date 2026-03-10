@@ -5,4 +5,4 @@
 
 * [**C#**](https://github.com/daniel-qa/C_Sharp/wiki)
 
-* [Chart Component (圖表組件)](https://github.com/daniel-qa/Vue/wiki/Chart-Component)
+* [**Chart Component (圖表組件)**](https://github.com/daniel-qa/Vue/wiki/Chart-Component)
