@@ -9,49 +9,50 @@
 <html>
   <head>
     <meta charset="utf-8" />
-    <title>Vue2 + ECharts 簡單示例</title>
+    <title>Vue2 + ECharts 簡易示例</title>
     <!-- Vue 2 CDN -->
     <script src="https://cdn.jsdelivr.net/npm/vue@2/dist/vue.js"></script>
     <!-- ECharts CDN -->
     <script src="https://cdn.jsdelivr.net/npm/echarts/dist/echarts.min.js"></script>
+    <style>
+      /* 容器位置與大小控制圖表 */
+      #chart {
+        width: 500px;
+        height: 300px;
+        position: absolute;  /* 可以自由定位 */
+        top: 50px;
+        left: 100px;
+        border: 1px solid #ccc; /* 可選，方便看容器位置 */
+      }
+    </style>
   </head>
   <body>
     <div id="app">
-      <!-- 圖表容器 -->
-      <div id="chart" style="width: 600px; height: 400px;"></div>
+      <div id="chart"></div> <!-- 圖表容器 -->
     </div>
 
     <script>
       new Vue({
-        el: "#app",
+        el: '#app',
         mounted() {
           // 1️⃣ 初始化圖表
-          var myChart = echarts.init(document.getElementById("chart"));
+          var myChart = echarts.init(document.getElementById('chart'));
 
           // 2️⃣ 設定資料與配置
           var option = {
-            title: { text: "簡易柱狀圖 (Vue2)" },
+            title: { text: '精簡柱狀圖' },
             tooltip: {},
-            legend: { data: ["銷量"] },
-            xAxis: { data: ["衬衫", "毛衣", "雪纺衫", "裤子", "高跟鞋", "襪子"] },
+            xAxis: { data: ['A','B','C','D'] },
             yAxis: {},
-            series: [
-              {
-                name: "銷量",
-                type: "bar",
-                data: [5, 20, 36, 10, 10, 20],
-              },
-            ],
+            series: [{ name:'數量', type:'bar', data:[10, 20, 30, 15] }]
           };
 
           // 3️⃣ 渲染圖表
           myChart.setOption(option);
 
-          // 4️⃣ 監聽視窗縮放，自動調整圖表大小
-          window.addEventListener("resize", () => {
-            myChart.resize();
-          });
-        },
+          // 4️⃣ 視窗縮放自動調整圖表
+          window.addEventListener('resize', () => myChart.resize());
+        }
       });
     </script>
   </body>
