@@ -64,7 +64,7 @@ var myChart = echarts.init(document.getElementById('chart'));
 
 * **容器控制位置** ：\<div id="chart" > + CSS (position, top, left)。
 
-* 初始化圖表：echarts.init(container) → 回傳圖表實例。
+* **初始化圖表：echarts.init(container) → 回傳圖表實例。**
 
 * **設定資料：setOption(option) → 畫出圖表**。
 
