@@ -11,6 +11,7 @@ var myChart = echarts.init(document.getElementById('chart'));
 
 * 範例
 
+![alt](https://github.com/daniel-qa/Vue/blob/main/PIC/EChart.png?raw=true)
 ```
 <!DOCTYPE html>
 <html>
