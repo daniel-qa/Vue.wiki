@@ -1,6 +1,10 @@
 [#](https://echarts.apache.org/handbook/zh/get-started/)
 
 **透過 element ID，綁定 ECharts 圖表渲染位置**
+
+```
+<div id="chart"></div> <!-- 圖表容器 -->
+```
 ```
 var myChart = echarts.init(document.getElementById('chart'));
 ```
