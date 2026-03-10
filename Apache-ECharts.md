@@ -14,12 +14,12 @@ var myChart = echarts.init(document.getElementById('chart'));
 
 ```
 var option = {
-            title: { text: '精簡柱狀圖' },
-            tooltip: {},
-            xAxis: { data: ['A','B','C','D'] },
-            yAxis: {},
-            series: [{ name:'數量', type:'bar', data:[10, 20, 30, 15] }]
-          };
+	title: { text: '精簡柱狀圖' },
+	tooltip: {},
+	xAxis: { data: ['A','B','C','D'] },
+	yAxis: {},
+	series: [{ name:'數量', type:'bar', data:[10, 20, 30, 15] }]
+  };
 ```
 
 * 範例
