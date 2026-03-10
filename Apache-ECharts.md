@@ -1,5 +1,9 @@
 [#](https://echarts.apache.org/handbook/zh/get-started/)
 
+**在 ECharts 裡，option.series 是 圖表的資料與圖形設定核心。**
+
+
+
 * **type**
 
 指定圖表類型。常用值：
