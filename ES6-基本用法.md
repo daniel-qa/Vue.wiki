@@ -16,6 +16,39 @@ Template string 的強大之處就是：
 
 也可以放任何表達式，例如算術運算、函數呼叫、物件屬性取值…
 
+***
+mplate string 裡的 ${...} 只能放 JavaScript 表達式（expression），而不是完整的程式區塊或語句（statement）。
+
+可以放的例子（expression）：
+
+```
+const name = 'Alice';
+const age = 25;
+
+console.log(`Hello ${name}`);            // 變數
+console.log(`Next year: ${age + 1}`);    // 算術運算
+console.log(`Score: ${Math.max(10, 20)}`); // 函數呼叫
+console.log(`First score: ${[90,80,70][0]}`); // 陣列取值
+```
+不能放的例子（statement / 完整程式區塊）：
+
+```
+// 以下會報錯
+console.log(`Check: ${if(age>18) 'adult' else 'minor'}`);
+console.log(`Loop: ${for(let i=0;i<5;i++) console.log(i)}`);
+```
+
+💡 總結：
+
+**可以理解成「可以放簡單 JS 表達式」**
+
+不可以直接放整段 script 或語句（像宣告變數、for/if 等完整程式區塊）
+
+如果想做邏輯判斷或多行程式，先在 Template string 外計算好值，再把結果放進 ${}
+
+
+***
+
 範例說明：
 
 ```
