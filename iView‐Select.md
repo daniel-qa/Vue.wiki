@@ -6,6 +6,51 @@
 
 
 ***
+### 樣式汙染處理方式(（由好到不得已）
+
+
+* 1. 優先：用 scoped + ::v-deep（不加 !important）
+
+```
+css<style scoped>
+::v-deep .ivu-select-selection {
+  background-color: #fff;
+}
+</style>
+```
+* 2. 次選：提高選擇器specificity
+
+```
+css::v-deep .my-wrapper .ivu-select-selection {
+  background-color: #fff;
+}
+```
+
+* 3. 不得已：才加 !important
+
+```
+css::v-deep .ivu-select-selection {
+  background-color: #fff !important;
+}
+```
+
+**!important 的缺點**
+
+難以維護，之後想再覆蓋更困難
+
+表示樣式架構可能有問題
+
+容易造成「!important 疊 !important」的惡性循環
+
+
+* 結論
+
+你現在的情況（對抗 iView 內建樣式）加 !important 是可以接受的實務做法，但建議：
+
+加上註解說明為什麼要用 !important
+
+範圍盡量縮小，不要全局使用
+
 
 ### 父組件汙染問題
 
