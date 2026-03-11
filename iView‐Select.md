@@ -9,7 +9,7 @@
 ### 樣式汙染處理方式(（由好到不得已）
 
 
-* 1 . 優先：用 scoped + ::v-deep（不加 !important）**
+* **1 . 優先：用 scoped + ::v-deep（不加 !important）**
 
 ```
 <style scoped>
@@ -18,7 +18,7 @@
 }
 </style>
 ```
-* 2 . 次選：提高選擇器specificity
+* **2 . 次選：提高選擇器 specificity**
 
 ```
 ::v-deep .my-wrapper .ivu-select-selection {
@@ -26,7 +26,7 @@
 }
 ```
 
-* 3 . 不得已：才加 !important
+* 3 . **不得已：才加 !important**
 
 ```
 ::v-deep .ivu-select-selection {
