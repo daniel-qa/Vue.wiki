@@ -34,6 +34,10 @@ TestComponent 受到了父組件 schooliot.vue 的全局樣式污染：
 
 在 TestComponent 中添加了更高優先級的樣式覆蓋：
 
+**::v-deep .ivu-select-selection** ，還要加上 **important**
+
+ 
+
 ```
 ::v-deep .ivu-select-selection {
   background-color: #fff !important;
