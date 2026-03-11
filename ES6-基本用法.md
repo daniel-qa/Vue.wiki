@@ -11,7 +11,7 @@
 
 * **Symbol**
 
-基本概念
+**基本概念**
 
 Symbol 是 ES6 新增的一種 原始資料類型（primitive type），像 number、string、boolean 一樣。
 
@@ -26,7 +26,7 @@ console.log(s1 === s2); // false
 ```
 這裡即使描述都寫 'id'，s1 和 s2 還是不同的 Symbol。
 
-用途：作為物件鍵（Property Key）
+**用途：作為物件鍵（Property Key）**
 
 普通物件屬性鍵通常是字串，容易跟其他鍵衝突。
 
