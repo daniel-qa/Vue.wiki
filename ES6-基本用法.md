@@ -1,6 +1,6 @@
 | 特性 | 說明 | 範例 | 常用方法 / 操作 |
 |------|------|------|----------------|
-| Set | 儲存不重複元素，無順序 | `const s = new Set([1,2,2,3]); // Set {1,2,3}` | `add(val)`, `delete(val)`, `has(val)`, `clear()`, `size`, `forEach()` |
+| **Set** | (**去重**)儲存不重複元素，無順序 | `const s = new Set([1,2,2,3]); // Set {1,2,3}` | `add(val)`, `delete(val)`, `has(val)`, `clear()`, `size`, `forEach()` |
 | Map | 鍵值對，鍵可以是任意類型 | `const m = new Map([['name','Alice']]); m.get('name'); // 'Alice'` | `set(key,val)`, `get(key)`, `has(key)`, `delete(key)`, `clear()`, `size`, `forEach()` |
 | Symbol | 唯一值，可用作物件鍵，避免衝突 | `const id = Symbol('id'); const obj = {[id]:123}; obj[id]; // 123` | N/A |
 | let / const | let: 區塊級變數；const: 不可重新賦值 | `let x=10; const y=[1,2]; y.push(3);` | N/A |
