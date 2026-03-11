@@ -17,6 +17,9 @@ for vue2 版本
 簡單說就是「畫面寬度的分界線」
 當視窗寬度跨過這條線時，版面就切換成不同的排版。
 
+
+## [Select](https://github.com/daniel-qa/Vue/wiki/iView%E2%80%90Select)
+
 ## [Tabs](https://github.com/daniel-qa/Vue/wiki/iView%E2%80%90Tabs)
 
 ## [Tree](https://github.com/daniel-qa/Vue/wiki/iView%E2%80%90Tree)
