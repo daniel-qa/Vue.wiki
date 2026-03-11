@@ -7,3 +7,21 @@
 | 解構賦值 | 陣列或物件快速取值 | `const [a,b] = [1,2]; const {name,age} = {name:'Alice',age:25};` | N/A |
 | Template string | 字串插值，支援多行 | ``const name='Alice'; `Hello ${name}` // Hello Alice`` | N/A |
 | Arrow function | 簡潔函數寫法 | `const sum=(x,y)=>x+y;` | N/A |
+
+
+* **Symbol**
+
+基本概念
+
+Symbol 是 ES6 新增的一種 原始資料類型（primitive type），像 number、string、boolean 一樣。
+
+每個 Symbol 都是唯一的，就算描述文字相同，也不會相等。
+
+```
+
+const s1 = Symbol('id');
+const s2 = Symbol('id');
+
+console.log(s1 === s2); // false
+```
+這裡即使描述都寫 'id'，s1 和 s2 還是不同的 Symbol。
