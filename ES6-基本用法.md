@@ -18,7 +18,6 @@ Symbol 是 ES6 新增的一種 原始資料類型（primitive type），像 numb
 每個 Symbol 都是唯一的，就算描述文字相同，也不會相等。
 
 ```
-
 const s1 = Symbol('id');
 const s2 = Symbol('id');
 
