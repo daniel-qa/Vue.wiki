@@ -1,6 +1,66 @@
 [#](https://iview.github.io/components/select)
 
+```
+<template>
+  <div class="test-component" style="padding: 20px;">
+    <h3>下拉選單測試</h3>
+    
+    <div class="select-wrapper" style="margin-top: 20px;">
+      <h4>時間單位選擇</h4>
+      <Select v-model="timeUnit" style="width: 80px;padding-left:5px;">
+        <Option value="week">週</Option>
+        <Option value="month">月</Option>
+      </Select>
+      
+      <p style="margin-top: 20px;">選中的值: {{ timeUnit }}</p>
+    </div>
+  </div>
+</template>
 
+<script>
+export default {
+  name: 'TestComponent',
+  data() {
+    return {
+      timeUnit: 'week'
+    }
+  }
+}
+</script>
+
+<style scoped>
+/* 覆蓋父組件的全局樣式 - 提高選擇器 specificity */
+.select-wrapper ::v-deep .ivu-select-selection {
+  background-color: #fff;
+  width: auto;
+  border-radius: 4px;
+  height: 32px;
+  border: 1px solid #dcdee2;
+}
+
+.select-wrapper ::v-deep .ivu-select-dropdown {
+  background-color: #fff;
+}
+
+.select-wrapper ::v-deep .ivu-select-item {
+  color: #515a6e;
+  font-size: 14px;
+}
+
+.select-wrapper ::v-deep .ivu-select-item:hover {
+  background-color: #f3f3f3;
+}
+
+.select-wrapper ::v-deep .ivu-select-item-focus {
+  background-color: #f3f3f3;
+}
+
+.select-wrapper ::v-deep .ivu-select-selected-value {
+  color: #515a6e;
+  font-size: 14px;
+}
+</style>
+```
 
 
 
