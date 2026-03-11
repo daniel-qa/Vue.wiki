@@ -26,7 +26,7 @@ body
   └── 日曆面板  ← 在全螢幕元素之外，被蓋住了
 ```
 
-改成 :transfer="false" 後：
+改成 **:transfer="false"** 後：
 
 ```
 全螢幕元素（#index）
