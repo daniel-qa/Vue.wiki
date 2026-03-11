@@ -9,7 +9,7 @@
 ### 樣式汙染處理方式(（由好到不得已）
 
 
-* 991 . 優先：用 scoped + ::v-deep（不加 !important）**
+* 1 . 優先：用 scoped + ::v-deep（不加 !important）**
 
 ```
 <style scoped>
