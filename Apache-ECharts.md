@@ -1,5 +1,8 @@
 [#](https://echarts.apache.org/handbook/zh/get-started/)
 
+
+* [多條折線圖](https://github.com/daniel-qa/Vue/wiki/%E5%A4%9A%E6%A2%9D%E6%8A%98%E7%B7%9A%E5%9C%96)
+
 **在 ECharts 裡，option.series 是 圖表的資料與圖形設定核心。**
 
 
