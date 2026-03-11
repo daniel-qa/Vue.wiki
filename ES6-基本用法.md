@@ -5,7 +5,7 @@
 | Symbol | 唯一值，可用作物件鍵，避免衝突 | `const id = Symbol('id'); const obj = {[id]:123}; obj[id]; // 123` | N/A |
 | let / const | let: 區塊級變數；const: 不可重新賦值 | `let x=10; const y=[1,2]; y.push(3);` | N/A |
 | 解構賦值 | 陣列或物件快速取值 | `const [a,b] = [1,2]; const {name,age} = {name:'Alice',age:25};` | N/A |
-| **Template string** | 字串插值，支援多行 | ``const name='Alice'; `Hello ${name}` // Hello Alice`` | N/A |
+| **Template string** | 字串插變數值，支援多行 | ``const name='Alice'; `Hello ${name}` // Hello Alice`` | N/A |
 | Arrow function | 簡潔函數寫法 | `const sum=(x,y)=>x+y;` | N/A |
 
 * **Template string（反引號 `）**
