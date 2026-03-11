@@ -25,3 +25,20 @@ const s2 = Symbol('id');
 console.log(s1 === s2); // false
 ```
 這裡即使描述都寫 'id'，s1 和 s2 還是不同的 Symbol。
+
+用途：作為物件鍵（Property Key）
+
+普通物件屬性鍵通常是字串，容易跟其他鍵衝突。
+
+Symbol 作為鍵，可以確保 不會被覆蓋 或意外衝突。
+
+const id = Symbol('id');
+const obj = {
+  [id]: 123,
+  name: 'Alice'
+};
+
+console.log(obj[id]);   // 123
+console.log(obj.name);  // 'Alice'
+
+注意：obj.id 是 undefined，因為 Symbol 鍵不是字串，必須用 [id] 取值。
