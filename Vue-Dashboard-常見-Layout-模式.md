@@ -2,7 +2,7 @@ Vue Dashboard 常見 Layout 模式（5 種）
 
 * **1 .左右對齊（Header / Toolbar 最常見）**
 
-**先用 flex, 設成水平排列，再分成 左 ， 右，兩個元件，設定 space-between (平均分配)，就會分別貼齊左，右**
+**先用 flex, 設成水平排列，再分成 左 ， 右，兩個元件，設定 space-between (平均分配)，把左右元素推到兩端**
 
 常見應用
 
