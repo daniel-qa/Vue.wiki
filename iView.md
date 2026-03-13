@@ -9,6 +9,8 @@ for vue2 版本
 
 **版本 view-design 4.7.0，屬於 Vue 2 的最後一代版本**，算是相對穩定的。
 
+### [Vue Dashboard 常見 Layout 模式](https://github.com/daniel-qa/Vue/wiki/Vue-Dashboard-%E5%B8%B8%E8%A6%8B-Layout-%E6%A8%A1%E5%BC%8F)
+
 ### [ES6 基本用法](https://github.com/daniel-qa/Vue/wiki/ES6-%E5%9F%BA%E6%9C%AC%E7%94%A8%E6%B3%95)
 
 * [iView 元件調整樣式](https://github.com/daniel-qa/Vue/wiki/iView-%E5%85%83%E4%BB%B6%E8%AA%BF%E6%95%B4%E6%A8%A3%E5%BC%8F)
