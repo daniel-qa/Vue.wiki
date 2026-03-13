@@ -1,6 +1,6 @@
 Vue Dashboard 常見 Layout 模式（5 種）
 
-1️⃣ 左右對齊（Header / Toolbar 最常見）
+* **1 .左右對齊（Header / Toolbar 最常見）**
 
 用途
 
