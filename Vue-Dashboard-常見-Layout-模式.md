@@ -4,9 +4,13 @@ Vue Dashboard 常見 Layout 模式（5 種）
 
 **先用 flex, 設成水平排列，再分成 左 ， 右，兩個元件，就會分別貼齊左，右**
 
+常見應用
+
 ```
 [Title]                         [Filter] [Button]
 ```
+
+範例
 ```
 <div class="row">
   <div class="left">基礎數據</div>
