@@ -4,7 +4,7 @@
 | 模式 | 版型示意 | 常見用途 | 核心 CSS |
 |---|---|---|---|
 | 左右對齊 | `[Title]                         [Filter][Button]` | Header、Toolbar、標題 + 篩選器 | `display:flex; justify-content:space-between; align-items:center;` |
-| 左中右三區 | `[Logo]        [Title]            [User]` | 系統頂部導航列 | `display:flex; align-items:center;` + `margin:auto / margin-left:auto` |
+| [左中右三區](https://github.com/daniel-qa/Vue/wiki/Layout-%E5%B7%A6%E4%B8%AD%E5%8F%B3%E4%B8%89%E5%8D%80) | `[Logo]        [Title]            [User]` | 系統頂部導航列 | `display:flex; align-items:center;` + `margin:auto / margin-left:auto` |
 | 控制區靠右 | `[Title]`<br>`                     [Filter][Month][Download]` | Dashboard 篩選列 | `display:flex; justify-content:flex-end; gap:10px;` |
 | 等寬卡片 | `[KPI][KPI][KPI][KPI]` | KPI 指標卡片區 | `display:flex; gap:16px;` + `flex:1;` |
 | 圖表區排版 | `[Chart][Chart]` 或 `[Chart]`<br>`[Chart]` | 圖表區、ECharts、統計圖 | `display:flex; gap:16px;` + `flex:1;` |
