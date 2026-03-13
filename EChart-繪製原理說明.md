@@ -1,6 +1,3 @@
-EChart 繪製原理說明
-
-
 Vue component 的流程，其實就是 **把資料 → 轉換成 ECharts options → 交給 ECharts 畫圖**。
 
 整個「繪製圖表」流程可以拆成 5 個步驟。
