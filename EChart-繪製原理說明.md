@@ -1,3 +1,25 @@
+
+整個 ECharts 的資料結構其實就是：
+
+```
+option
+ ├─ xAxis   (X軸)
+ ├─ yAxis   (Y軸)
+ └─ series  (資料)
+```
+視覺化理解：
+
+```
+        series
+          │
+    ┌─────┼─────┐
+    │     │     │
+ 教室數  教師數  學生數
+  line    line    line
+```
+
+***
+
 Vue component 的流程，其實就是 **把資料 → 轉換成 ECharts options → 交給 ECharts 畫圖**。
 
 整個「繪製圖表」流程可以拆成 5 個步驟。
