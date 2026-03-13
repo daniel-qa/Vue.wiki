@@ -22,6 +22,20 @@
 
 **先用 flex, 設成水平排列，再分成 左 ， 右，兩個元件，設定 space-between (平均分配)，把左右元素推到兩端**
 
+inline 
+
+```
+<div style="display:flex; justify-content:space-between; align-items:center;">
+  <div>基礎數據</div>
+
+  <div style="display:flex; gap:8px;">
+    <Select />
+    <Select />
+  </div>
+</div>
+```
+
+***
 常見應用
 
 ```
