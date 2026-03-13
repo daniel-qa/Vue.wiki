@@ -16,6 +16,15 @@
 
 * **margin-right:auto** 會把**元素推到最左邊**。
 
+* **align-items: center**  另一個軸的位置置中。
+***
+
+| 軸向                   | 方向         | 控制屬性              | 你的例子                       |
+| -------------------- | ---------- | ----------------- | -------------------------- |
+| **主軸 (main axis)**   | 水平（row 預設） | `justify-content` | `space-around` → 水平方向子元素分布 |
+| **交叉軸 (cross axis)** | 垂直         | `align-items`     | `center` → 垂直方向置中          |
+
+
 ***
 
 * **1 .左右對齊（Header / Toolbar 最常見）**
