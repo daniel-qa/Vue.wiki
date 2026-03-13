@@ -35,3 +35,44 @@ Vue Dashboard 常見 Layout 模式（5 種）
   gap: 8px;
 }
 ```
+
+關鍵其實只有 兩個 CSS 機制在運作：
+
+```
+1️⃣ flex 讓元素變成一條「水平排列的彈性盒子」
+2️⃣ justify-content: space-between 把左右元素推到兩端
+```
+我們一步一步拆。
+
+1️⃣ .row 變成 flex container
+
+```
+.row {
+  display: flex;
+}
+```
+
+這一行會讓 .row 的 子元素：
+
+.left
+
+.right
+
+變成 flex items，排列方式從原本的：
+
+```
+block
+↓
+上下排列
+```
+變成：
+
+```
+flex
+↓
+左右排列
+```
+效果：
+```
+[ left ] [ right ]
+```
