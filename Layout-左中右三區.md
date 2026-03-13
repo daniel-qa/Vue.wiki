@@ -1,15 +1,13 @@
-左中右三區塊
-
-用途
-
-LOGO / TITLE / 操作區
+### 左中右三區塊
 
 上方工具列
-
+```
 [Logo]      [Title]                [User Menu]
+```
 
-HTML
+範例
 
+```
 <div class="row">
   <div class="left">Logo</div>
 
@@ -17,10 +15,9 @@ HTML
 
   <div class="right">User</div>
 </div>
+```
 
-
-CSS
-
+```
 .row {
   display: flex;
   align-items: center;
@@ -33,4 +30,4 @@ CSS
 .right {
   margin-left: auto;
 }
-3️⃣ 控制區靠右（最常見 Dashboard）
+```
