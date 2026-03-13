@@ -25,6 +25,10 @@
 | **交叉軸 (cross axis)** | 垂直         | `align-items`     | `center` → 垂直方向置中          |
 
 
+**justify-content：控制 主軸 上子元素的分布**
+
+**align-items：控制 交叉軸 上子元素的對齊**
+
 ***
 
 * **1 .左右對齊（Header / Toolbar 最常見）**
