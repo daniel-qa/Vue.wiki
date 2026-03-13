@@ -1,5 +1,6 @@
 [#](https://echarts.apache.org/handbook/zh/get-started/)
 
+* [EChart 繪製原理說明](https://github.com/daniel-qa/Vue/wiki/EChart-%E7%B9%AA%E8%A3%BD%E5%8E%9F%E7%90%86%E8%AA%AA%E6%98%8E)
 
 * [多條折線圖](https://github.com/daniel-qa/Vue/wiki/%E5%A4%9A%E6%A2%9D%E6%8A%98%E7%B7%9A%E5%9C%96)
 
