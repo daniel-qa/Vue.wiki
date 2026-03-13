@@ -10,6 +10,10 @@
 | 圖表區排版 | `[Chart][Chart]` 或 `[Chart]`<br>`[Chart]` | 圖表區、ECharts、統計圖 | `display:flex; gap:16px;` + `flex:1;` |
 
 
+* **flex: 1** : 平均分配剩餘空間
+
+***
+
 * **1 .左右對齊（Header / Toolbar 最常見）**
 
 **先用 flex, 設成水平排列，再分成 左 ， 右，兩個元件，設定 space-between (平均分配)，把左右元素推到兩端**
