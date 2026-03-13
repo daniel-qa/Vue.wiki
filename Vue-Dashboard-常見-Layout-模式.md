@@ -54,9 +54,11 @@ Vue Dashboard 常見 Layout 模式（5 種）
 
 這一行會讓 .row 的 子元素：
 
+```
 .left
 
 .right
+```
 
 變成 flex items，排列方式從原本的：
 
