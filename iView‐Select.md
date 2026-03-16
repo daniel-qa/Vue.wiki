@@ -63,7 +63,27 @@ export default {
 }
 </style>
 ```
+***
 
+* **設定 dropdown 的寬度就會跟隨 Select 元件寬度的設定，兩者寬度一致。**
+
+只需在全局樣式把 width: 200px 改成 width: auto：
+
+```
+/deep/ .ivu-select-selection,
+/deep/ .ivu-input {
+  background-color: #021f554a !important;
+  width: auto;        // ← 從 200px 改成 auto
+  border-radius: 5px;
+  height: 26px;
+  line-height: 26px;
+  margin-right: 10px;
+  font-size: 14px;
+  ...
+}
+```
+
+這樣 dropdown 的寬度就會跟隨 Select 元件選項的寬度設定。
 
 
 
