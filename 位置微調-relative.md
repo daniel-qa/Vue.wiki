@@ -12,6 +12,11 @@ style="width: 240px; margin-left: 10px; vertical-align: middle;position: relativ
 **手動換行**
 
 ```
+ <div style="width: 100%;"></div>  <!-- 換行 -->
+```
+
+
+```
 <div class="school-name">
   <img :src="schoolInfo.schoolLogo">
   <span class="schoolbox-name">{{ schoolInfo.schoolName }}</span>
