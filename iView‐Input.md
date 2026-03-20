@@ -1,6 +1,23 @@
 
 [#](https://v4.iviewui.com/components/input)
 
+* 輸入框
+
+```
+<template>
+    <Input v-model="value" placeholder="Enter something..." style="width: 300px" />
+</template>
+<script>
+    export default {
+        data () {
+            return {
+                value: ''
+            }
+        }
+    }
+</script>
+```
+
 * 搜尋框
 
 固定寬度，有提示字串
