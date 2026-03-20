@@ -15,7 +15,9 @@ Style Encapsulation — 樣式封裝
 
 在實際開發討論中，通常會說：
 
+```
 「用 /deep/ 做 scoped override，把樣式限定在這個 block 裡面」
+```
 
 ***
 
