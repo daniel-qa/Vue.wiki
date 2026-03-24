@@ -1,4 +1,4 @@
-* [[DaisyUI](https://daisyui.com/)](https://daisyui.com/)
+* [DaisyUI](https://daisyui.com/)](https://daisyui.com/)
 
 * [Tailwind CSS 官網](https://tailwindcss.com/)
 
