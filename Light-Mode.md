@@ -6,6 +6,18 @@
 
 * [vue.js](https://vuejs.org/)
 
+***
+
+* CSS 切換 Dark / Light 
+
+```
+:class="{ 'light-mode': !isDark }"
+```
+
+
+
+***
+
 * 截圖貼 PPT 用，深色背景截圖放進 PPT 很醜。
 
 這個需求很實際，而且很常見。
