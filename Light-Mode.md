@@ -1,5 +1,7 @@
 [淺色模式切換範例 (Microsoftware)](https://learn.microsoft.com/zh-tw/)
 
+[vue.js](https://vuejs.org/)
+
 ### Light Mode 設計方向調整
 
 **如果目的是截圖 → 貼 PPT，Light Mode 不只是「把深色換成淺色」，而是：**
