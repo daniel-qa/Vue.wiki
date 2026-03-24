@@ -1,4 +1,4 @@
-* [淺色模式切換範例 (Microsoftware)](https://learn.microsoft.com/zh-tw/)
+* [淺色模式切換範例 ( Microsoftware )](https://learn.microsoft.com/zh-tw/)
 
 * [vue.js](https://vuejs.org/)
 
