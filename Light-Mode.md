@@ -8,13 +8,45 @@
 
 ***
 
-* CSS 切換 Dark / Light 
+* **使用 CSS 切換 Dark / Light Mode**
 
 ```
 :class="{ 'light-mode': !isDark }"
 ```
 
+它的語法本質
 
+這其實就是一個 JavaScript 物件：
+
+```
+{
+  'light-mode': !isDark
+}
+```
+
+Vue 會解讀成：
+
+key = class 名稱
+
+value = 是否套用（true / false）
+
+🔹 Vue 在背後做的事
+
+👉 如果 value === true
+
+加上 class
+
+```
+<div class="light-mode"></div>
+```
+
+👉 如果 value === false
+
+不加
+
+```
+<div></div>
+```
 
 ***
 
