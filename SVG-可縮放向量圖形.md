@@ -48,6 +48,16 @@ SVG 有自己的一套 DOM 元素：
 />
 ```
 
+
+最常見（推薦）
+
+```
+stroke-width: 2;
+```
+
+👉 **等同於 2px（在 SVG 裡預設是 user units）**
+
+
 所以你的 dv-border-box-11 邊框：
 
 fill → 控制多邊形區塊的填充色
