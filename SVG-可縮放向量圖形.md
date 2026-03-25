@@ -1,5 +1,12 @@
 SVG 有自己的一套 DOM 元素：
 
+
+* **文字**
+
+```
+<text x="50" y="50" fill="black" font-size="16">Hello</text>
+```
+
 * **基本形狀**
 
 ```
