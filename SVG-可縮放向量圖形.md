@@ -84,3 +84,20 @@ fill: rgba(219, 234, 254, 0.15) 的意思是：
 219, 234, 254 → 淡藍色
 
 0.15 → 15% 不透明（非常透明，幾乎看不到顏色）
+
+
+***
+
+* **直接改 color（最正統）**
+
+```
+<dv-border-box-11
+  :title="$t('schoolIot.classrooming.title')"
+  :color="['#568aea', 'transparent']"
+/>
+```
+👉 **transparent = 讓第二條線消失**
+
+👉 這就是你要的「不要黑色」
+
+ :color="['#568aea', 'transparent']"
