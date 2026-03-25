@@ -29,3 +29,27 @@ SVG 有自己的一套 DOM 元素：
 <!-- 多邊形 -->
 <polygon points="50,0 100,100 0,100" fill="orange" />
 ```
+
+* **SVG 顏色和框線SVG 的顏色屬性有兩個：**
+
+| SVG 屬性 | 對應 CSS | 用途說明 |
+|----------|----------|----------|
+| fill     | background-color | 填充顏色（內部） |
+| stroke   | border-color     | 線條顏色（邊框） |
+
+舉例：
+
+```
+<!-- 一個有藍色邊框、紅色填充的矩形 -->
+<rect 
+  fill="red"       ← 內部填紅色
+  stroke="blue"    ← 邊框線條藍色
+  stroke-width="2" ← 線條粗細
+/>
+```
+
+所以你的 dv-border-box-11 邊框：
+
+fill → 控制多邊形區塊的填充色
+
+stroke → 控制邊框線條的顏色
