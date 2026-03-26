@@ -17,6 +17,11 @@ rgba(0, 0, 0, 0)
 ```
 <dv-border-box-11 :title="$t('schoolIot.device.numAndproportion')" :color="['#568aea', 'transparent']">
 ```
+dv-border-box-11 的 :color 接受一個陣列，對應兩個顏色值：
+
+color[0] → 外框線（主要邊框顏色）
+
+**color[1] → 內框線（次要邊框，通常是內層的裝飾線）**
 
 ***
 
