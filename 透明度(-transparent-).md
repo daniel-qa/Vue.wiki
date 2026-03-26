@@ -15,7 +15,7 @@ rgba(0, 0, 0, 0)
 ```
 
 ```
- <dv-border-box-11 :title="$t('schoolIot.device.numAndproportion')" :color="['#568aea', 'transparent']">
+<dv-border-box-11 :title="$t('schoolIot.device.numAndproportion')" :color="['#568aea', 'transparent']">
 ```
 
 ***
