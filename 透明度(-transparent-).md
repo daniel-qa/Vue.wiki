@@ -14,6 +14,10 @@ rgba(0, 0, 0, 0)
 <dv-decoration-8 :color="['#568aea', 'transparent']" />
 ```
 
+```
+ <dv-border-box-11 :title="$t('schoolIot.device.numAndproportion')" :color="['#568aea', 'transparent']">
+```
+
 ***
 
 ⚠️ 小細節（這裡很多人會踩坑）
