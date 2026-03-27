@@ -1,4 +1,17 @@
 
+**Scoped vs 全域的差別**：
+```
+Scoped:
+  div.topbox[data-v-abc123] path { } ← 選擇器變長，SVG <path> 沒 attribute
+  ✗ 無法命中
+
+全域:
+  .dv-border-box-12 > svg path { } ← 簡單選擇器
+  ✓ 直接命中
+```
+
+***
+
 | 要素 | 你的做法 | 為什麼有效 |
 |------|----------|------------|
 | 全域 CSS | `<style>` 不加 scoped | 沒有 `data-v-xxx` 限制，能直接命中 SVG `<path>` |
