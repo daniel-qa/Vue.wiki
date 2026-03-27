@@ -1,4 +1,12 @@
 
+| 要素 | 你的做法 | 為什麼有效 |
+|------|----------|------------|
+| 全域 CSS | `<style>` 不加 scoped | 沒有 `data-v-xxx` 限制，能直接命中 SVG `<path>` |
+| class 時機 | `mounted() → $nextTick()` 加 class | DataV 初始化前就套用 class，CSS 可覆蓋初始顏色 |
+| !important | `.theme-light .dv-border-box-12 { stroke: #93c5fd !important; }` | 優先度高於 DataV 預設樣式，強制覆蓋 |
+
+***
+
 * **用 全域 CSS + 控制 class 的時機**
 
 
