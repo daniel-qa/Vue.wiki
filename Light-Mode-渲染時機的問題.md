@@ -1,1 +1,2 @@
-Light Mode 渲染時機的問題
+
+* **用 全域 CSS + 控制 class 的時機**
