@@ -8,7 +8,7 @@
 
 ***
 
-* [Light Mode 渲染時機的問題](https://github.com/daniel-qa/Vue/wiki/Light-Mode-%E6%B8%B2%E6%9F%93%E6%99%82%E6%A9%9F%E7%9A%84%E5%95%8F%E9%A1%8C)
+* [**Light Mode 渲染時機**](https://github.com/daniel-qa/Vue/wiki/Light-Mode-%E6%B8%B2%E6%9F%93%E6%99%82%E6%A9%9F%E7%9A%84%E5%95%8F%E9%A1%8C)
 
 * **使用 CSS 切換 Dark / Light Mode**
 
