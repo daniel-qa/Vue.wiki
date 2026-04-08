@@ -1,0 +1,1 @@
+IVS 異體字選擇符序列 (Ideographic Variation Sequence)
