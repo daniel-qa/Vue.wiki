@@ -20,7 +20,7 @@ VS 選擇符： 一個不可見的控制碼（從 U+E0100 到 U+E01EF，稱為 V
 
 * 範例
 
-``
+```
 國字（Base Character）：漢 （U+6F22）
 VS（Variation Selector）：VS17（U+E0100）
 ```
