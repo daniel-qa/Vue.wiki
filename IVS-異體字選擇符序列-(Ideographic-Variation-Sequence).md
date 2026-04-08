@@ -12,7 +12,7 @@
 
 *  **IVS 的運作邏輯**
 
-**IVS 是由「國字」+「VS (Variation Selector) 選擇符」組成的序列。*
+**IVS 是由「國字」+「VS (Variation Selector) 選擇符」組成的序列。**
 
 國字 (Base Character)： 你原本要打的字（例如：字）。
 
