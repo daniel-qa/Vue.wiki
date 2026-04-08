@@ -17,3 +17,17 @@
 國字 (Base Character)： 你原本要打的字（例如：字）。
 
 VS 選擇符： 一個不可見的控制碼（從 U+E0100 到 U+E01EF，稱為 VS17 ~ VS256）。
+
+* 範例
+
+``
+國字（Base Character）：漢 （U+6F22）
+VS（Variation Selector）：VS17（U+E0100）
+```
+那麼整個 IVS 序列就是：
+
+```
+漢︀   （U+6F22 + U+E0100）
+```
+
+但不用去記，套件會做掉VS的工作
