@@ -3,5 +3,16 @@
 🌐 https://www.wangeditor.com/v4/
 
 * demo
-
 https://codepen.io/collection/DNmPQV
+
+
+```
+const editor = new E(this.$refs.testEditor)
+editor.config.height = 300
+editor.config.uploadImgShowBase64 = true
+editor.config.placeholder = '測試編輯器...'
+this.$editorTools.initMyEditor(editor, this)
+editor.create()
+this.editor = editor
+editor.txt.html('<p>🧪 測試編輯器</p>')
+```
