@@ -52,3 +52,23 @@ const textContent = this.editor.txt.text()  // 純文字格式
   hasFormula: false                 // 是否包含公式
 }
 ```
+
+1️⃣ 字體格式都直接儲存在 HTML 標籤中：
+
+```
+// 編輯器顯示
+這是 粗體 斜體 底線
+ 
+// 實際儲存的 HTML
+<p>這是 <strong>粗體</strong> <em>斜體</em> <u>底線</u></p>
+不需要額外儲存！ HTML 本身就包含了格式資訊。
+```
+2️⃣ 字體（Font Family）
+
+A. 一般字體（inline style）
+如果使用者在編輯器中選擇字體：
+
+```
+<p style="font-family: Arial;">這段文字是 Arial</p>
+<p style="font-family: '微軟正黑體';">這段文字是微軟正黑體</p>
+```
