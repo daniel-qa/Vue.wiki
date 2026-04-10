@@ -28,3 +28,27 @@ editor.txt.html('<p>🧪 測試編輯器</p>')       // 設定初始內容
 const htmlContent = this.editor.txt.html()  // HTML 格式
 const textContent = this.editor.txt.text()  // 純文字格式
 ```
+
+建議儲存（含元資料）
+
+```
+{
+  // 核心內容
+  content: "<p>使用者輸入的 HTML 內容</p>",
+  text: "使用者輸入的純文字內容",
+  
+  // 元資料
+  id: "test-content-001",           // 唯一 ID
+  createdAt: "2026-04-10T13:36:00", // 建立時間
+  updatedAt: "2026-04-10T13:40:00", // 更新時間
+  
+  // 使用者資訊
+  userId: "user-123",               // 使用者 ID
+  userName: "測試使用者",            // 使用者名稱
+  
+  // 其他
+  wordCount: 150,                   // 字數統計
+  hasImage: true,                   // 是否包含圖片
+  hasFormula: false                 // 是否包含公式
+}
+```
