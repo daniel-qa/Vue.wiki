@@ -1,11 +1,9 @@
-👉 wangEditor v4 官方文檔：( for Vue2 )
+👉 wangEditor v4 官方文檔( for Vue2 )： [🌐](https://www.wangeditor.com/v4/)
 
-🌐 https://www.wangeditor.com/v4/
-
-* [demo](https://codepen.io/collection/DNmPQV)
+[**demo**](https://codepen.io/collection/DNmPQV)
 
 
-
+* ex
 ```
 const editor = new E(this.$refs.testEditor)
 editor.config.height = 300
