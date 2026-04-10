@@ -9,6 +9,6 @@
 
 * [**Chart Component (圖表組件)**](https://github.com/daniel-qa/Vue/wiki/Chart-Component)
 
-* [wangEditor (編輯器)](https://github.com/daniel-qa/Vue/wiki/wangEditor)
+* [**wangEditor (編輯器)**](https://github.com/daniel-qa/Vue/wiki/wangEditor)
 
 [https://cognition.ai](https://cognition.ai/)
