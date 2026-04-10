@@ -2,6 +2,8 @@
 
 [**demo**](https://codepen.io/collection/DNmPQV)
 
+* [自定義功能鍵](https://github.com/daniel-qa/Vue/wiki/%E8%87%AA%E5%AE%9A%E7%BE%A9%E5%8A%9F%E8%83%BD%E9%8D%B5)
+
 
 * ex
 
