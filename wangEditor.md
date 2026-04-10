@@ -5,7 +5,7 @@
 
 * ex
 ```
-const editor = new E(this.$refs.testEditor)
+const editor = new E(this.$refs.testEditor)  // 建立 editor 並綁定 DOM
 editor.config.height = 300
 editor.config.uploadImgShowBase64 = true
 editor.config.placeholder = '測試編輯器...'
