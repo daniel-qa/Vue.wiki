@@ -5,5 +5,22 @@
 * [流體設計(Fluid Design)](https://github.com/daniel-qa/Vue/wiki/%E6%B5%81%E9%AB%94%E8%A8%AD%E8%A8%88(Fluid-Design))
 
 
+```
+<template>
+  <div class="card">
+    <h2>標題</h2>
+    <p>內容</p>
+  </div>
+</template>
+
+<style scoped>
+.card {
+  width: clamp(320px, 90%, 1200px);  /* 最小320，最大1200，佔90%寬度 */
+  padding: clamp(10px, 5vw, 40px);   /* 補齊：10px ~ 40px，自動跟著螢幕調整 */
+  font-size: clamp(14px, 2.5vw, 20px); /* 字體大小跟著螢幕變 */
+  margin: 0 auto;
+}
+</style>
+```
 
 
