@@ -1,5 +1,7 @@
 ### 現在筆電常見解析度, 比例
 
+* [流體設計(Fluid Design)](https://github.com/daniel-qa/Vue/wiki/%E6%B5%81%E9%AB%94%E8%A8%AD%E8%A8%88(Fluid-Design))
+
 至少支援 FHD 1920 × 1080
 
 * **FHD（Full HD）**
