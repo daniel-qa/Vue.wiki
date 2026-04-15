@@ -1,0 +1,1 @@
+預設行為攔截（e.preventDefault()）
