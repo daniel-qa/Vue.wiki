@@ -138,3 +138,25 @@ Flexbox (彈性盒子) 用於網頁排版佈局
 * [**拖曳/排序元件**](https://github.com/daniel-qa/Vue/wiki/%E6%8B%96%E6%9B%B3-%E6%8E%92%E5%BA%8F%E5%85%83%E4%BB%B6)
  
  Vue.Draggable
+
+### 8. 瀏覽器運行機制與底層控制
+
+* DOM 事件模型
+
+> - 事件冒泡（Event Bubbling）
+
+> - 事件捕獲（Event Capturing）
+
+> - 預設行為攔截（e.preventDefault()）
+
+> - 事件委託（Event Delegation）
+
+* 瀏覽器存儲
+
+> - LocalStorage
+
+> - Cookie
+
+* 渲染原理
+
+> - 為什麼需要 this.$nextTick
