@@ -147,7 +147,7 @@ Flexbox (彈性盒子) 用於網頁排版佈局
 
 > - 事件捕獲（Event Capturing）
 
-> - 預設行為攔截（e.preventDefault()）
+> - [預設行為攔截（e.preventDefault()）](https://github.com/daniel-qa/Vue/wiki/%E9%A0%90%E8%A8%AD%E8%A1%8C%E7%82%BA%E6%94%94%E6%88%AA%EF%BC%88e.preventDefault()%EF%BC%89)
 
 > - 事件委託（Event Delegation）
 
