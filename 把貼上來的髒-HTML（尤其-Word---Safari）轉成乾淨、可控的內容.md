@@ -1,1 +1,6 @@
-把貼上來的髒 HTML（尤其 Word / Safari）轉成乾淨、可控的內容
+現代寫法核心思路
+
+```
+👉 不再用「整串 regex 處理 HTML」
+👉 改成「AST / DOM pipeline」
+```
