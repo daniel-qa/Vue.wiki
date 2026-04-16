@@ -28,7 +28,10 @@ regex replace（Word / Office 污染清理）
 
 
 
-r
+* dom 寫法(現代)
+
+* regex 寫法(舊)
+
 ```
 /* 粘贴文本的解析和轻量化操作 */
 normalizeSafariSpaceSpans(htmlString) {
