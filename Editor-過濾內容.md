@@ -77,6 +77,22 @@ HTML → DOM Tree
 
 👉 這就是「現代寫法的核心優勢」
 
+**② 找出所有 span**
+
+```
+doc.querySelectorAll('span')
+```
+
+👉 把所有 <span> 抓出來
+
+🧠 為什麼不是直接抓 .Apple-converted-space？
+
+因為你這段還多做了一件事：
+
+/^\s+$/.test(el.textContent)
+
+👉 👉 👉 這才是關鍵！
+
 ***
 
 * regex 寫法(舊)
