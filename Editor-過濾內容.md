@@ -26,9 +26,29 @@ regex replace（Word / Office 污染清理）
 
 通常發生在從 Safari 瀏覽器、備忘錄 (Notes) 或 Pages 拷貝帶有格式的文字，再貼到網頁編輯器時。系統為了確保「你在 Apple 軟體上看到的間距」在 HTML 網頁上也能一模一樣，會自動把多餘的空格封裝成這個 class。
 
-
-
 * dom 寫法(現代)
+
+```
+function sanitizeHTML(html) {
+  const doc = new DOMParser().parseFromString(html, 'text/html')
+
+  // 1. 移除垃圾 tag
+  doc.querySelectorAll('style, o\\:p, v\\:shape, v\\:imagedata')
+    .forEach(el => el.remove())
+
+  // 2. 清理 Safari 空白
+  doc.querySelectorAll('span').forEach(el => {
+    if (
+      el.classList.contains('Apple-converted-space') ||
+      /^\s+$/.test(el.textContent)
+    ) {
+      el.replaceWith(document.createTextNode(el.textContent))
+    }
+  })
+
+  return doc.body.innerHTML
+}
+```
 
 * regex 寫法(舊)
 
