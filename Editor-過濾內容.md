@@ -22,6 +22,8 @@ regex replace（Word / Office 污染清理）
 
 * **Apple-converted-space:**
 
+[Apple-converted-space 的由來](https://github.com/daniel-qa/Vue/wiki/Apple%E2%80%90converted%E2%80%90space-%E7%9A%84%E7%94%B1%E4%BE%86)
+
 通常發生在從 Safari 瀏覽器、備忘錄 (Notes) 或 Pages 拷貝帶有格式的文字，再貼到網頁編輯器時。系統為了確保「你在 Apple 軟體上看到的間距」在 HTML 網頁上也能一模一樣，會自動把多餘的空格封裝成這個 class。
 ```
 /* 粘贴文本的解析和轻量化操作 */
