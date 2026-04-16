@@ -19,8 +19,14 @@ regex replace（Word / Office 污染清理）
 
 ***
 
+* **把貼上來的髒 HTML（尤其 Word / Safari）轉成乾淨、可控的內容**
 
-* **Apple-converted-space:**
+
+
+
+***
+
+* **Apple-converted-space:** (針對 apple 的處理)
 
 [Apple-converted-space 的由來](https://github.com/daniel-qa/Vue/wiki/Apple%E2%80%90converted%E2%80%90space-%E7%9A%84%E7%94%B1%E4%BE%86)
 
