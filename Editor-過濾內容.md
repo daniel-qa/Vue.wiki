@@ -50,6 +50,35 @@ function sanitizeHTML(html) {
 }
 ```
 
+**① 解析 HTML → 變成 DOM**
+
+
+```
+const parser = new DOMParser()
+const doc = parser.parseFromString(html, 'text/html')
+```
+
+💡 重點
+
+👉 把這種字串：
+
+<span class="Apple-converted-space">   </span>
+
+👉 變成真正 DOM：
+
+HTML → DOM Tree
+🧠 為什麼這一步很重要？
+
+因為你後面可以：
+
+用 querySelectorAll
+用 classList
+不用 regex 猜結構
+
+👉 這就是「現代寫法的核心優勢」
+
+***
+
 * regex 寫法(舊)
 
 ```
