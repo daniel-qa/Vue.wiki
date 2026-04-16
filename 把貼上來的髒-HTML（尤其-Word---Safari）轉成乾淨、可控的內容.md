@@ -11,7 +11,7 @@
 👉 AST = architecture
 ```
 
-✨ 範例（重構你的 normalizeSpacing）
+✨ 範例（重構 normalizeSpacing）
 
 ```
 function normalizeSpacing(html) {
