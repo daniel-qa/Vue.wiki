@@ -19,7 +19,7 @@ regex replace（Word / Office 污染清理）
 
 ***
 
-* **把貼上來的髒 HTML（尤其 Word / Safari）轉成乾淨、可控的內容**
+* [**把貼上來的髒 HTML（尤其 Word / Safari）轉成乾淨、可控的內容**](https://github.com/daniel-qa/Vue/wiki/%E6%8A%8A%E8%B2%BC%E4%B8%8A%E4%BE%86%E7%9A%84%E9%AB%92-HTML%EF%BC%88%E5%B0%A4%E5%85%B6-Word---Safari%EF%BC%89%E8%BD%89%E6%88%90%E4%B9%BE%E6%B7%A8%E3%80%81%E5%8F%AF%E6%8E%A7%E7%9A%84%E5%85%A7%E5%AE%B9)
 
 
 
