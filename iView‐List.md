@@ -42,3 +42,18 @@ export default {
   background: #f5f7fa;
 }
 ```
+
+List 本身「不負責 click」
+
+👉 它只是容器
+
+👉 click 一定要自己加
+
+2️⃣ clickable 的關鍵其實是這行
+```
+@click="handleClick(item)"
+```
+
+3️⃣ hover 效果要自己補
+
+官方不會幫你做 selectable list（它偏展示用）
