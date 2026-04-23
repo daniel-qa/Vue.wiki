@@ -151,7 +151,7 @@ Flexbox (彈性盒子) 用於網頁排版佈局
 
 > - 事件委託（Event Delegation）
 
-* 瀏覽器存儲
+* [瀏覽器存儲](https://github.com/daniel-qa/Vue/wiki/%E7%80%8F%E8%A6%BD%E5%99%A8%E5%AD%98%E5%84%B2)
 
 > - LocalStorage
 
