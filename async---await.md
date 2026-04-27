@@ -1,3 +1,6 @@
+* [setTimeout](https://github.com/daniel-qa/Vue/wiki/setTimeout)
+
+***
 
 * ex
 
