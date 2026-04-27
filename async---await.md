@@ -25,7 +25,7 @@ methods: {
 }
 ```
 
-只改 setTeacherSpaceMode 成 async 不會讓它「自動等完再執行下一段」。
+**只改 setTeacherSpaceMode 成 async 不會讓它「自動等完再執行下一段」。**
 
 你還必須 **await** 它，並確保 saveSpace() 自己也是 **async**。
 
