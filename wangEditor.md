@@ -2,6 +2,8 @@
 
 [**demo**](https://codepen.io/collection/DNmPQV)
 
+* [wangEditor取得選取內容](https://github.com/daniel-qa/Vue/wiki/wangEditor%E5%8F%96%E5%BE%97%E9%81%B8%E5%8F%96%E5%85%A7%E5%AE%B9)
+
 * [自定義功能鍵](https://github.com/daniel-qa/Vue/wiki/%E8%87%AA%E5%AE%9A%E7%BE%A9%E5%8A%9F%E8%83%BD%E9%8D%B5)
 
 * [Editor 過濾內容](https://github.com/daniel-qa/Vue/wiki/Editor-%E9%81%8E%E6%BF%BE%E5%85%A7%E5%AE%B9)
