@@ -9,7 +9,7 @@ const isSelectEmpty = editor.selection.isSelectionEmpty()
 
 回傳 false：有選取內容
 
-* 2. 取得選取的文字
+* 2 . 取得選取的文字
 
 ```
 const selectText = editor.selection.getSelectionText()
