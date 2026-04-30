@@ -1,5 +1,31 @@
 ### 抓取 IVS 碼
 
+```
+async autoGetSelectedText() {
+  const selectText = this.editor.selection.getSelectionText()
+  debugger
+  if (!selectText) return
+
+  // 取出 IVS 變體選擇符
+  const ivsPattern = /[\u{E0100}-\u{E01EF}]/gu
+  const ivsMatches = selectText.match(ivsPattern)
+  
+  if (ivsMatches) {
+    ivsMatches.forEach(ivs => {
+      const cp = ivs.codePointAt(0)
+      console.log('IVS 碼:', `U+${cp.toString(16).toUpperCase()}`)
+    })
+  } else {
+    console.log('無 IVS 碼')
+  }
+
+  // 過濾掉 IVS 後的純文字
+  const cleanText = selectText.replace(ivsPattern, '')
+  console.log('原始文字:', selectText)
+  console.log('過濾後文字:', cleanText)
+
+  this.selectedText = cleanText
+```
 
 
 ### 如何捕捉選取事件並處理
