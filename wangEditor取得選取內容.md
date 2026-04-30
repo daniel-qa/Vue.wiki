@@ -1,5 +1,27 @@
 ### 如何捕捉選取事件並處理
 
+
+```
+用戶操作（拖曳/Shift+方向鍵）
+    ↓
+mouseup / keyup 事件觸發
+    ↓
+setTimeout 50ms 延遲
+    ↓
+檢查 isZhuyinMode && !isSelectionEmpty
+    ↓
+editor.selection.getSelectionText()  ← 這裡取得選取文字
+    ↓
+取得第一個字元 & Unicode
+    ↓
+await lookupPhonic(firstChar)  ← 查詢注音
+    ↓
+顯示候選浮層
+
+```
+
+***
+
 * 1 .初始化階段（mounted 生命週期）
 
 ```
