@@ -17,7 +17,6 @@ editor.selection.getSelectionText()  ← 這裡取得選取文字
 await lookupPhonic(firstChar)  ← 查詢注音
     ↓
 顯示候選浮層
-
 ```
 
 ***
