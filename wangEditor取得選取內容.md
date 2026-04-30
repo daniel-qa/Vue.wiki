@@ -27,7 +27,7 @@ editorElem.addEventListener('keyup', handleSelection)
 
 若監聽 keydown：同樣問題，選取還在進行中。
 
-為什麼綁在 editorElem（容器 div）而非 document
+**為什麼綁在 editorElem（容器 div）而非 document**
 
 ```
 const editorElem = this.$refs.editor
