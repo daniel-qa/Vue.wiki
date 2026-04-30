@@ -1,4 +1,22 @@
-wangEditor取得選取內容
+### 如何捕捉選取事件並處理
+
+* 1 .初始化階段（mounted 生命週期）
+
+```
+mounted() {
+    this.initEditor()
+    // 註冊外部點擊關閉浮層的監聽器
+    this._closeOnOutsideClick = (e) => {
+      if (!this.popoverVisible) return
+      const popover = this.$el.querySelector('.phonic-popover')
+      if (popover && !popover.contains(e.target)) {
+        this.closePopover()
+      }
+    }
+    document.addEventListener('mousedown', this._closeOnOutsideClick)
+}
+```
+### wangEditor取得選取內容
 
 * 1 .檢查是否有選取內容
 
