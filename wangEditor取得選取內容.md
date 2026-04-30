@@ -16,3 +16,15 @@ const selectText = editor.selection.getSelectionText()
 ```
 
 回傳純文字內容（不含 HTML 標籤）
+
+3. 取得選取的 DOM 元素
+
+```
+const selectDom = editor.selection.getSelectionStartElem()
+```
+回傳 wangEditor 包裝的 DOM 元素物件
+
+
+可透過 .elems[0] 取得原生 DOM 元素
+
+可透過 .localName 取得標籤名稱
