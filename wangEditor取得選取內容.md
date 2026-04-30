@@ -1,7 +1,16 @@
 wangEditor取得選取內容
 
-* 檢查是否有選取內容
+* 1 .檢查是否有選取內容
 
 ```
 const isSelectEmpty = editor.selection.isSelectionEmpty()
+```
+回傳 true：沒有選取任何內容
+
+回傳 false：有選取內容
+
+* 2. 取得選取的文字
+
+```
+const selectText = editor.selection.getSelectionText()
 ```
