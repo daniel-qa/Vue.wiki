@@ -26,7 +26,17 @@ async autoGetSelectedText() {
 
   this.selectedText = cleanText
 ```
-
+| 項目 | 說明 |
+|------|------|
+| 正則表達式 | `/[\u{E0100}-\u{E01EF}]/gu` |
+| `[ ]` | 字元集合（character class），匹配其中任一字元 |
+| `\u{E0100}` | Unicode code point（ES6+ 寫法），IVS 起始範圍 |
+| `\u{E01EF}` | Unicode code point，IVS 結束範圍 |
+| `-` | 範圍運算，表示從起始到結束的所有碼位 |
+| `g` flag | global，匹配所有結果（不只第一個） |
+| `u` flag | Unicode 模式，**必要**，否則無法解析 `\u{...}` |
+| 無 `u` flag 風險 | 無法正確匹配超出 BMP（U+FFFF 以上）的字元，甚至會報錯 |
+| 適用範圍 | Unicode Variation Selectors Supplement（IVS 範圍） |
 
 ### 如何捕捉選取事件並處理
 
