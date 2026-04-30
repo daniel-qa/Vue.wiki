@@ -1,30 +1,30 @@
 ### 抓取 IVS 碼
 
 ```
+使用者選取「少﹢IVS」
+        ↓
+主碼 → 查注音 / 選字
+        ↓
+使用者選了第幾個字（index）
+        ↓
+把原本的「少﹢IVS」整串插回去
+```
+所以只需要：
+
+```
 async autoGetSelectedText() {
   const selectText = this.editor.selection.getSelectionText()
-
   if (!selectText) return
 
-  // 取出 IVS 變體選擇符
+  // 過濾 IVS，只留主碼查注音
   const ivsPattern = /[\u{E0100}-\u{E01EF}]/gu
-  const ivsMatches = selectText.match(ivsPattern)
-  
-  if (ivsMatches) {
-    ivsMatches.forEach(ivs => {
-      const cp = ivs.codePointAt(0)
-      console.log('IVS 碼:', `U+${cp.toString(16).toUpperCase()}`)
-    })
-  } else {
-    console.log('無 IVS 碼')
-  }
+  const baseChar = selectText.replace(ivsPattern, '')
 
-  // 過濾掉 IVS 後的純文字
-  const cleanText = selectText.replace(ivsPattern, '')
-  console.log('原始文字:', selectText)
-  console.log('過濾後文字:', cleanText)
+  this.selectedText = baseChar        // 拿去查注音
+  this.selectedRawText = selectText   // 原始字串（含 IVS）保留備用
 
-  this.selectedText = cleanText
+  // 使用者選字後，直接把 selectText 原串插回去即可
+}
 ```
 
 
