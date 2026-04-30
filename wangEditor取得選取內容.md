@@ -3,7 +3,7 @@
 ```
 async autoGetSelectedText() {
   const selectText = this.editor.selection.getSelectionText()
-  debugger
+
   if (!selectText) return
 
   // 取出 IVS 變體選擇符
