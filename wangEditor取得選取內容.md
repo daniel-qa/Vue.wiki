@@ -1,5 +1,72 @@
 ### 如何捕捉選取事件並處理
 
+* 1 .在 mounted 的，在 initEditor，綁定
+
+```
+  mounted() {
+    this.initEditor()
+    this._closeOnOutsideClick = (e) => {
+      if (!this.popoverVisible) return
+      const popover = this.$el.querySelector('.phonic-popover')
+      if (popover && !popover.contains(e.target)) {
+        this.closePopover()
+      }
+    }
+    document.addEventListener('mousedown', this._closeOnOutsideClick)
+  },
+```
+**initEditor()**
+
+```
+    initEditor() {
+      const editor = new E(this.$refs.editor)
+      
+      editor.config.onchange = (html) => {
+        this.content = html
+      }
+      
+      editor.config.uploadImgShowBase64 = true
+      
+      this.$editorTools.initMyEditor(editor, this)
+      
+      editor.create()
+      this.editor = editor
+      
+      // 監聽選取事件（注音模式下自動取得第一個字）
+      this.addSelectionListener()
+    },
+```
+
+
+```
+initEditor() {
+  // 建立 wangEditor 編輯器實例，綁定至 DOM ref
+  const editor = new E(this.$refs.editor)
+  
+  // 監聽內容變更，同步更新 content 資料
+  editor.config.onchange = (html) => {
+    this.content = html
+  }
+  
+  // 啟用圖片以 Base64 格式上傳（不需後端接口）
+  editor.config.uploadImgShowBase64 = true
+  
+  // 套用自訂編輯器工具設定（toolbar、選單等）
+  this.$editorTools.initMyEditor(editor, this)
+  
+  // 初始化並掛載編輯器至 DOM
+  editor.create()
+  
+  // 將編輯器實例存入 data，供其他方法存取
+  this.editor = editor
+  
+  // 註冊文字選取事件監聽（注音模式下自動擷取第一個字）
+  this.addSelectionListener()
+},
+```
+
+***
+
 
 ```
 用戶操作（拖曳/Shift+方向鍵）
