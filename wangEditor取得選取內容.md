@@ -29,9 +29,9 @@ editorElem.addEventListener('keyup', handleSelection)
 
 為什麼綁在 editorElem（容器 div）而非 document
 
-const editorElem = this.$refs.editor
-
 ```
+const editorElem = this.$refs.editor
+...
 editorElem.addEventListener('mouseup', handleSelection)
 editorElem.addEventListener('keyup', handleSelection)
 ```
