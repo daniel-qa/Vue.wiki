@@ -1,0 +1,1 @@
+wangEditor取得選取內容
