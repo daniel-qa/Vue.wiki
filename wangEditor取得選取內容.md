@@ -32,17 +32,21 @@ editorElem.addEventListener('keyup', handleSelection)
 ```
 addSelectionListener() {
   // 監聽 mouseup 和 keyup 事件來偵測選取
+
+  // 防呆
   const editorElem = this.$refs.editor
   if (!editorElem) return
   
   const handleSelection = () => {
-	// 延遲執行，確保選取完成
+	// 延遲執行 100ms，確保選取完成
 	setTimeout(() => {
+	  // 注音模式下才執行
 	  if (!this.editor || !this.editor.isZhuyinFont) return
-	  
+	  // 檢查是否有選取文字
 	  const isSelectEmpty = this.editor.selection.isSelectionEmpty()
 	  if (!isSelectEmpty) {
-		this.autoGetSelectedText()
+		// 取得選取字 
+		this.autoGetSelectedText()  
 	  }
 	}, 100)
   }
