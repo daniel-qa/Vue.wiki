@@ -30,10 +30,26 @@ editorElem.addEventListener('keyup', handleSelection)
 **為什麼綁在 editorElem（容器 div）而非 document**
 
 ```
-const editorElem = this.$refs.editor
-...
-editorElem.addEventListener('mouseup', handleSelection)
-editorElem.addEventListener('keyup', handleSelection)
+addSelectionListener() {
+  // 監聽 mouseup 和 keyup 事件來偵測選取
+  const editorElem = this.$refs.editor
+  if (!editorElem) return
+  
+  const handleSelection = () => {
+	// 延遲執行，確保選取完成
+	setTimeout(() => {
+	  if (!this.editor || !this.editor.isZhuyinFont) return
+	  
+	  const isSelectEmpty = this.editor.selection.isSelectionEmpty()
+	  if (!isSelectEmpty) {
+		this.autoGetSelectedText()
+	  }
+	}, 100)
+  }
+  
+  editorElem.addEventListener('mouseup', handleSelection)  // 偵測 mouse 放開
+  editorElem.addEventListener('keyup', handleSelection)    // 偵測 keyboard 放開
+},
 ```
 
 縮小範圍：只有在編輯器內的操作才觸發，避免頁面其他地方的 mouseup/keyup 也進來
