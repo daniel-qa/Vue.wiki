@@ -14,3 +14,5 @@ const isSelectEmpty = editor.selection.isSelectionEmpty()
 ```
 const selectText = editor.selection.getSelectionText()
 ```
+
+回傳純文字內容（不含 HTML 標籤）
