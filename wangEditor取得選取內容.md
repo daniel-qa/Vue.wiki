@@ -26,6 +26,10 @@ async autoGetSelectedText() {
 
   this.selectedText = cleanText
 ```
+
+
+**IVS（Ideographic Variation Sequence）取出說明**
+
 | 項目 | 說明 |
 |------|------|
 | 正則表達式 | `/[\u{E0100}-\u{E01EF}]/gu` |
