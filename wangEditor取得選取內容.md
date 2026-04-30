@@ -9,6 +9,38 @@ editorElem.addEventListener('keyup', handleSelection)
 
 綁在編輯器容器上的 mouseup / keyup，用戶拖曳選取文字放開滑鼠或用鍵盤 Shift 選取時觸發。
 
+**因為有兩種選取方式，需要分別偵測：**
+
+**1 .mouseup — 滑鼠拖曳選取**
+
+用戶用滑鼠拖曳選取文字，放開滑鼠的瞬間選取才完成。
+
+**所以要監聽 mouseup（放開），而不是 mousedown（按下）。**
+
+若監聽 mousedown：選取尚未完成，getSelectionText() 取到的是空的或舊的內容。
+
+**2 .keyup — 鍵盤選取**
+
+用戶用 Shift + ←/→/↑/↓ 或 Shift + End/Home 鍵盤選取文字，同樣是放開按鍵的瞬間選取才完成。
+
+所以要監聽 keyup。
+
+若監聽 keydown：同樣問題，選取還在進行中。
+
+為什麼綁在 editorElem（容器 div）而非 document
+
+const editorElem = this.$refs.editor
+
+```
+editorElem.addEventListener('mouseup', handleSelection)
+editorElem.addEventListener('keyup', handleSelection)
+```
+
+縮小範圍：只有在編輯器內的操作才觸發，避免頁面其他地方的 mouseup/keyup 也進來
+內部 contenteditable 的事件會冒泡到容器 div，所以可以在這裡統一攔截
+
+***
+
 * 1 .在 mounted 的，在 initEditor，綁定
 
 ```
