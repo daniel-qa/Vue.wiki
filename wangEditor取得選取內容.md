@@ -1,5 +1,14 @@
 ### 如何捕捉選取事件並處理
 
+* **真正偵測選取的地方**
+
+```
+editorElem.addEventListener('mouseup', handleSelection)
+editorElem.addEventListener('keyup', handleSelection)
+```
+
+綁在編輯器容器上的 mouseup / keyup，用戶拖曳選取文字放開滑鼠或用鍵盤 Shift 選取時觸發。
+
 * 1 .在 mounted 的，在 initEditor，綁定
 
 ```
