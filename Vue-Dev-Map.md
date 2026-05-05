@@ -110,7 +110,7 @@
   - Vue: @click / @input
   - JS: 函式、事件物件 (event.target.value)
 
-* **樣式綁定**
+* **[樣式綁定](https://github.com/daniel-qa/Vue/wiki/Vue-%E7%89%B9%E5%8C%96%E6%95%B4%E5%90%88%E2%80%90%E6%A8%A3%E5%BC%8F%E7%B6%81%E5%AE%9A)**
   - Vue: :class / :style
   - JS: 三元運算子、展開運算子
 
