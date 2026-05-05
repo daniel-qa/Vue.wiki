@@ -3,7 +3,7 @@
 
 ### 為什麼不能直接寫 flex-direction？
 
-在 CSS 中，語法確實是固定的 flex-direction: column;。
+在 CSS 中，語法確實是固定的 **flex-direction: column;**。
 
 但在 Vue 的 :style 綁定（JavaScript 對象）中，情況有點不同。這是一個常見的陷阱，主要原因在於 JavaScript 的語法限制：
 
