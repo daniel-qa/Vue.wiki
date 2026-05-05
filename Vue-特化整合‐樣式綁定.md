@@ -4,7 +4,7 @@
 
 但在 Vue 的 :style 綁定（JavaScript 對象）中，情況有點不同。這是一個常見的陷阱，主要原因在於 JavaScript 的語法限制：
 
-* 1. 為什麼不能直接寫 flex-direction？
+* 1 . 為什麼不能直接寫 flex-direction？
 
 **在 JavaScript 中，物件的鍵（Key）如果包含連字號 -，會被視為「減法運算子」。**
 
@@ -13,7 +13,7 @@
 ```
 
 
-* 2. 兩種解決方案
+* 2 . 兩種解決方案
 
 當你在 Vue 的 :style 裡寫樣式時，你有兩種選擇：
 
