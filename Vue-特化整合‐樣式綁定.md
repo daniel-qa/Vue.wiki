@@ -5,7 +5,7 @@
 
 在 CSS 中，語法確實是固定的 **flex-direction: column;**。
 
-但在 Vue 的 :style 綁定（JavaScript 對象）中，情況有點不同。這是一個常見的陷阱，主要原因在於 JavaScript 的語法限制：
+但在 Vue 的 **:style 綁定**（JavaScript 對象）中，情況有點不同。這是一個常見的陷阱，**主要原因在於 JavaScript 的語法限制：**
 
 **在 JavaScript 中，物件的鍵（Key）如果包含連字號 -，會被視為「減法運算子」。**
 
