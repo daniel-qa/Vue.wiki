@@ -23,3 +23,39 @@ const text = "少\uDB40\uDD00"  // VS17
 const text = "少\u{E0100}"
 ```
 👉 ES6 之後一定用 \u{...}，可讀性直接起飛
+
+
+* **用 fromCodePoint**
+
+```
+const VS_START = 0xE0100
+
+function getIVS(index) {
+  return String.fromCodePoint(VS_START + index)
+}
+```
+
+用法：
+
+```
+const text = "少" + getIVS(0)  // VS17
+```
+
+⚠️ 不建議的做法
+
+❌ 手動寫 surrogate pair（除非 debug）
+
+```
+"\uDB40\uDD00"  // 可讀性差
+```
+
+👉 這種寫法：
+
+難維護
+
+容易寫錯
+
+團隊看了會皺眉（真的）
+
+
+
