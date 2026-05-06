@@ -12,6 +12,11 @@
 
 * **資料型別**
   - 基本型別 (string, number, boolean, null, undefined, symbol, bigint)
+   
+   - **String (字串) 進階處理**
+
+   - -  [Unicode 支援與轉義序列](https://github.com/daniel-qa/Vue/wiki/Unicode-%E6%94%AF%E6%8F%B4%E8%88%87%E8%BD%89%E7%BE%A9%E5%BA%8F%E5%88%97)
+
 
 * **物件 / 陣列**
   - 物件屬性存取 → Vue props 綁定時常用
