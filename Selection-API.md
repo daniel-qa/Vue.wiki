@@ -6,8 +6,8 @@
 const firstCharRange = selection.getRangeAt(0).cloneRange() // 取得選取的第一個字
 firstCharRange.collapse(true)                               // 把游標移到開始位置( Select start )
 firstCharRange.setEnd(firstCharRange.startContainer, firstCharRange.startOffset + 1) // 把選取範圍的「結尾」往後推一個位置
-firstCharRange._firstChar = firstChar
-savedRange = firstCharRange
+firstCharRange._firstChar = firstChar  // 把字的值，暫存起來
+savedRange = firstCharRange   // 把目前的 Range「指標」存起來，之後還能回到同一個選取位置
 ```
 
 * **collapse(true) 的意思是把「選取範圍」縮成一個點。**  [#](https://developer.mozilla.org/en-US/docs/Web/API/Range/collapse)
