@@ -10,7 +10,7 @@ firstCharRange._firstChar = firstChar
 savedRange = firstCharRange
 ```
 
-* **collapse(true) 的意思是把「選取範圍」縮成一個點。**
+* **collapse(true) 的意思是把「選取範圍」縮成一個點。**  [#](https://developer.mozilla.org/en-US/docs/Web/API/Range/collapse)
 
 想像你在 Word 裡用滑鼠拖曳選了一段文字：
 
