@@ -146,6 +146,21 @@ Flexbox (彈性盒子) 用於網頁排版佈局
 
 ### 8. 瀏覽器運行機制與底層控制
 
+* DOM 與編輯器底層 API
+
+> - DOM API
+
+> - Selection API
+
+> - Range API
+
+> - contenteditable
+
+> - Text Node
+
+> - MutationObserver
+
+
 * DOM 事件模型
 
 > - 事件冒泡（Event Bubbling）
