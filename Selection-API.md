@@ -1,13 +1,24 @@
-* 類型
+
+* EX
 
 ```
+// 將 range 縮小為只涵蓋第一個字元，避免 deleteContents 刪除整個選取
+const firstCharRange = selection.getRangeAt(0).cloneRange()
+firstCharRange.collapse(true)
+firstCharRange.setEnd(firstCharRange.startContainer, firstCharRange.startOffset + 1)
+firstCharRange._firstChar = firstChar
+savedRange = firstCharRange
+```
+
+
+
+***
+
 瀏覽器底層 DOM APISelection API
-```
-* 用途
 
-```
-取得使用者目前選取的內容
-```
+
+**取得使用者目前選取的內容**
+
 
 包含：
 
