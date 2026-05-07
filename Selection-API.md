@@ -73,7 +73,9 @@ selection.focusOffset
 
 核心一句話
 
+```
 在 Range 物件上「額外掛一個自訂資料」
+```
 
 用來保存第一個字元
 
