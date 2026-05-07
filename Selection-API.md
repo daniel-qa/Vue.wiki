@@ -5,7 +5,7 @@
 // 將 range 縮小為只涵蓋第一個字元，避免 deleteContents 刪除整個選取
 const firstCharRange = selection.getRangeAt(0).cloneRange() // 取得選取的第一個字
 firstCharRange.collapse(true)                               // 把游標移到開始位置( Select start )
-firstCharRange.setEnd(firstCharRange.startContainer, firstCharRange.startOffset + 1)   // 把選取範圍的「結尾」往後推一個位置
+firstCharRange.setEnd(firstCharRange.startContainer, firstCharRange.startOffset + 1) // 把選取範圍的「結尾」往後推一個位置
 firstCharRange._firstChar = firstChar
 savedRange = firstCharRange
 ```
