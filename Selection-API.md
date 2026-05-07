@@ -10,6 +10,28 @@ firstCharRange._firstChar = firstChar
 savedRange = firstCharRange
 ```
 
+* **collapse(true) 的意思是把「選取範圍」縮成一個點。**
+
+想像你在 Word 裡用滑鼠拖曳選了一段文字：
+
+```
+你好世界，這是測試文字。
+    ^^^^^^^^^^^^
+```
+    你選了這一段
+
+這個選取範圍有起點和終點。
+
+**collapse(true) 就是說：「把這個選取範圍縮成只剩起點那個游標位置」**
+
+```
+你好世界，這是測試文字。
+    |
+    游標在這，沒有選任何東西
+```
+true = 縮到起點
+
+false = 縮到終點
 
 
 ***
