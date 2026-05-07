@@ -2,6 +2,8 @@
 
 [**demo**](https://codepen.io/collection/DNmPQV)
 
+* [**tryChangeActive**](https://github.com/daniel-qa/Vue/wiki/tryChangeActive)
+
 * [插入編輯內容](https://github.com/daniel-qa/Vue/wiki/%E6%8F%92%E5%85%A5%E7%B7%A8%E8%BC%AF%E5%85%A7%E5%AE%B9)
 
 * [wangEditor取得選取內容](https://github.com/daniel-qa/Vue/wiki/wangEditor%E5%8F%96%E5%BE%97%E9%81%B8%E5%8F%96%E5%85%A7%E5%AE%B9)
