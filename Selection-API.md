@@ -29,9 +29,9 @@ savedRange = firstCharRange
     |
     游標在這，沒有選任何東西
 ```
-true = 縮到起點
+**true = 縮到起點**
 
-false = 縮到終點
+**false = 縮到終點**
 
 
 ***
