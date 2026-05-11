@@ -27,7 +27,7 @@
 
 * **運算子**
 
-  - [邏輯運算子 (! && ||)](https://github.com/daniel-qa/Vue/wiki/%E9%82%8F%E8%BC%AF%E9%81%8B%E7%AE%97%E5%AD%90-(!-&&-%7C%7C)
+  - [邏輯運算子](https://github.com/daniel-qa/Vue/wiki/%E9%82%8F%E8%BC%AF%E9%81%8B%E7%AE%97%E5%AD%90)
    
   - [算術、比較、邏輯](https://github.com/daniel-qa/Vue/wiki/%E7%AE%97%E8%A1%93%E3%80%81%E6%AF%94%E8%BC%83%E3%80%81%E9%82%8F%E8%BC%AF)
   - [展開運算子 ...](https://github.com/daniel-qa/Vue/wiki/%E5%B1%95%E9%96%8B%E9%81%8B%E7%AE%97%E5%AD%90-...) → 常用於 Vue props 傳遞、合併物件
