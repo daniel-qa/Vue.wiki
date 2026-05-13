@@ -86,7 +86,9 @@ A. 一般字體（inline style）
 
 **StartFragment**
 
-它屬於 Windows 剪貼簿 HTML 格式（CF_HTML） 的規範，由微軟定義。當程式要把 HTML 放進 Windows 剪貼簿時，必須遵守這個格式，其中就包含用 <!--StartFragment--> 和 <!--EndFragment--> 標出選取範圍。
+**它屬於 Windows 剪貼簿 HTML 格式（CF_HTML） 的規範，由微軟定義。**
+
+當程式要把 HTML 放進 Windows 剪貼簿時，必須遵守這個格式，其中就包含用 < !--StartFragment--> 和 < !--EndFragment--> 標出選取範圍。
 主要瀏覽器（Chrome、Edge、Firefox）在 Windows 上複製 HTML 時都會遵守這個規範，所以算是業界通用的做法，但嚴格來說它是 Windows 平台的規範，不是 W3C 或 WHATWG 制定的 HTML 標準。
 在 macOS 上複製 HTML 就不會產生這個 tag，因為 macOS 的剪貼簿格式不同。
 
