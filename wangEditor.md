@@ -80,3 +80,15 @@ A. 一般字體（inline style）
 <p style="font-family: Arial;">這段文字是 Arial</p>
 <p style="font-family: '微軟正黑體';">這段文字是微軟正黑體</p>
 ```
+
+
+* 額外的 Tag
+
+
+| 平台   | 瀏覽器           | 是否產生 StartFragment/EndFragment | 說明 |
+|--------|------------------|------------------------------------|------|
+| Windows | Chrome / Edge / Firefox | ✅ 會 | 系統層級規範 |
+| macOS   | Chrome           | ✅ 會 | Chrome 自行實作 |
+| macOS   | Safari           | ❌ 不會 | 剪貼簿格式不同 |
+| Linux   | Chrome           | ✅ 會 | 同 Chrome 實作 |
+| Linux   | Firefox          | ❓ 不確定 | 未確認行為 |
