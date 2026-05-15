@@ -104,8 +104,6 @@ Machine Code / JS / Bytecode
 
 ## 1. Babel
 
-Babel
-
 Babel 會：
 
 ```
@@ -134,8 +132,6 @@ JS Code
 **AST Transform（語法樹轉換）**
 
 ## 2. TypeScript
-
-TypeScript
 
 TypeScript 編譯器會：
 
