@@ -97,3 +97,38 @@ Compiler / Transformer
     ↓
 Machine Code / JS / Bytecode
 ```
+
+## AST 在前端的應用
+
+**Vue / React / TypeScript 幾乎到處都在用 AST。**
+
+## 1. Babel
+
+Babel
+
+Babel 會：
+
+``
+const add = (a, b) => a + b
+```
+
+轉成：
+
+```
+var add = function(a, b) {
+  return a + b
+}
+```
+
+流程：
+
+```
+JS Code
+→ AST
+→ 修改 AST
+→ 重新輸出 Code
+```
+
+這叫：
+
+**AST Transform（語法樹轉換）**
