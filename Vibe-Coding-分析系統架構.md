@@ -30,6 +30,30 @@ ItemService
 Vue component / Controller / Service
 ```
 
+一個最實用的方法（強烈建議）
+
+你可以固定用這個 prompt：
+
+🔥 Vibe Coding 切入 Prompt
+
+```
+請不要從 code 開始分析
+
+請從「使用者行為」切入：
+1. 這個功能的 user action 是什麼？
+2. 資料如何流動？
+3. 涉及哪些 module？
+4. 最後才對應到 code 層級
+
+請用 high-level diagram 表示
+```
+
+* **如果用一句話記住**
+
+```
+系統架構不是「一張圖」，而是「一連串可追蹤的 flow」
+```
+
 
 ***
 
