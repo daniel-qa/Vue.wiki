@@ -30,7 +30,7 @@ ItemService
 Vue component / Controller / Service
 ```
 
-一個最實用的方法（強烈建議）
+### 一個最實用的方法（強烈建議）
 
 你可以固定用這個 prompt：
 
