@@ -108,7 +108,7 @@ Babel
 
 Babel 會：
 
-``
+```
 const add = (a, b) => a + b
 ```
 
