@@ -132,3 +132,23 @@ JS Code
 這叫：
 
 **AST Transform（語法樹轉換）**
+
+## 2. TypeScript
+
+TypeScript
+
+TypeScript 編譯器會：
+
+```
+建 AST
+做型別分析
+做語法檢查
+emit JS
+```
+
+所以：
+
+```
+const x: number = "abc"
+```
+才能報錯。
