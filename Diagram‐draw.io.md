@@ -1,3 +1,61 @@
+* 注音字型
+
+```
+flowchart TD
+    subgraph INIT["初始化（每個 editor 獨立閉包）"]
+        I1["addPhonicListener(editor)"]
+        I2["savedRange = null\npopoverEl = null"]
+        I3["document.addEventListener(mouseup / keyup)"]
+        I4["fetch /fonts/phonic_table_Z.txt\n→ dictMap (lazy)"]
+    end
+
+    subgraph TRIGGER["觸發：使用者選取文字"]
+        T1["onDocMouseUp / onDocKeyUp"]
+        T2["確認事件來自此 editor.$textElem"]
+        T3["handleSelection()"]
+        T4{{"editor.isZhuyinFont ?\n（注音模式開啟？）"}}
+        T5["getSelectionText() → firstChar"]
+        T6["lookupPhonic(firstChar)\n→ candidates[]"]
+        T7{{"candidates.length > 1 ?"}}
+    end
+
+    subgraph POPOVER["顯示候選字浮層"]
+        P1["cloneRange → firstCharRange\n（縮小至第一個字元）"]
+        P2["savedRange = firstCharRange\nsavedRange._firstChar = char"]
+        P3["showPopover(candidates, rect)"]
+        P4["建立 .phonic-popover DOM\n附加候選字按鈕"]
+        P5["document.body.appendChild"]
+    end
+
+    subgraph PICK["使用者點選候選字"]
+        C1["btn.mousedown → onPickPhonic(index)"]
+        C2["buildIVS(char, index)\n→ ivsStr (Unicode IVS)"]
+        C3["savedRange.deleteContents()\n→ insertNode(textNode)"]
+        C4["editor.change.emit()"]
+        C5["closePopover()\n移除 DOM，清除 savedRange"]
+    end
+
+    subgraph OUTSIDE["點選浮層外部"]
+        O1["onOutsideClick\n(setTimeout 0ms)"]
+        O2["closePopover()"]
+    end
+
+    I1 --> I2 --> I3
+    I3 --> T1 --> T2 --> T3 --> T4
+    T4 -->|是| T5 --> T6 --> T7
+    T4 -->|否| STOP["略過"]
+    T7 -->|是| P1 --> P2 --> P3 --> P4 --> P5
+    T7 -->|否| STOP2["不顯示浮層"]
+    P5 --> C1 --> C2 --> C3 --> C4 --> C5
+    P5 --> O1 --> O2
+```
+
+
+***
+
+
+* **試題**
+
 ```
 flowchart TD
     A["使用者點擊 + 新增題目"] --> B["CreateExercises.vue / BaseEditExercise.vue\n填寫題型 難度 學段 科目 知識點"]
