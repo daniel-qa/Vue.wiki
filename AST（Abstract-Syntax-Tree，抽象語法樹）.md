@@ -102,7 +102,7 @@ Machine Code / JS / Bytecode
 
 **Vue / React / TypeScript 幾乎到處都在用 AST。**
 
-## 1. Babel
+### 1. Babel
 
 Babel 會：
 
@@ -131,7 +131,7 @@ JS Code
 
 **AST Transform（語法樹轉換）**
 
-## 2. TypeScript
+### 2. TypeScript
 
 TypeScript 編譯器會：
 
@@ -148,3 +148,34 @@ emit JS
 const x: number = "abc"
 ```
 才能報錯。
+
+### 3. ESLint
+
+ESLint 本質：
+
+```
+讀 AST
+→ 檢查規則
+→ 找錯誤
+```
+
+例如：
+
+```
+if (a == b)
+```
+規則：
+
+```
+BinaryExpression
+operator == 
+→ error
+```
+### 4. Prettier
+
+```
+Code
+→ AST
+→ 重新生成格式化程式碼
+```
+所以它不只是字串 replace。
