@@ -48,3 +48,52 @@ import
 ```
 
 **全部轉成「節點（Node）」。**
+
+* **為什麼叫「抽象」？**
+
+因為 AST 會：
+
+**保留「語意」**
+
+**但忽略：**
+
+```
+空白
+換行
+註解
+排版
+```
+
+例如：
+
+```
+const a=1+2
+```
+
+跟：
+
+```
+const a = 1 + 2
+```
+AST 幾乎一樣。
+
+**因為它們的「意思」相同。*
+
+
+* **AST 的流程**
+
+通常：
+
+```
+Source Code
+    ↓
+Lexer（詞法分析）
+    ↓
+Parser（語法分析）
+    ↓
+AST
+    ↓
+Compiler / Transformer
+    ↓
+Machine Code / JS / Bytecode
+```
