@@ -1,3 +1,38 @@
+
+## 正確 Vibe Coding 切入流程
+
+整理成 4 步：
+
+### 🧭 Step 1：選一個「動作」
+
+例如：
+
+```
+新增題目
+```
+
+### 🧭 Step 2：畫 flow（不是架構）
+
+```
+User → UI → API → DB
+```
+
+### 🧭 Step 3：再拆 module
+
+```
+ExerciseModule
+PaperModule
+ItemService
+```
+### 🧭 Step 4：最後才看 code
+
+```
+Vue component / Controller / Service
+```
+
+
+***
+
 **系統架構太大時，不是「看全貌」，而是「先選一個切片（slice）進去」。**
 
 一、核心原則（很重要）
