@@ -26,6 +26,8 @@ ItemService
 ```
 ### 🧭 Step 4：最後才看 code
 
+先理解「系統在做什麼」，最後才落到「哪一行 code 在做這件事」。
+
 ```
 Vue component / Controller / Service
 ```
