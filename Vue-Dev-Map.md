@@ -1,7 +1,5 @@
 ## Vue + JavaScript 開發 Map
 
-[vue map 分類原則](https://github.com/daniel-qa/Vue/wiki/vue-map-%E5%88%86%E9%A1%9E%E5%8E%9F%E5%89%87)
-
 ### 0. [軟體架構與程式分析](https://github.com/daniel-qa/Vue/wiki/%E8%BB%9F%E9%AB%94%E6%9E%B6%E6%A7%8B%E8%88%87%E7%A8%8B%E5%BC%8F%E5%88%86%E6%9E%90)
 
 ### 1. 語言基礎
