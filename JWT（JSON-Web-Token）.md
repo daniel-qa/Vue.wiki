@@ -117,7 +117,9 @@ role
 permission
 ```
 
-## JWT vs Session（差異）| 項目    | JWT    | Session |
+## JWT vs Session（差異）
+
+| 項目    | JWT    | Session |
 | ----- | ------ | ------- |
 | 存在哪   | Client | Server  |
 | 是否無狀態 | ✔️     | ❌       |
