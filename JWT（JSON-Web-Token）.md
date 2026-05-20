@@ -116,3 +116,10 @@ userId
 role
 permission
 ```
+
+## JWT vs Session（差異）| 項目    | JWT    | Session |
+| ----- | ------ | ------- |
+| 存在哪   | Client | Server  |
+| 是否無狀態 | ✔️     | ❌       |
+| 擴展性   | 高      | 中       |
+| 登出控制  | 較麻煩    | 容易      |
