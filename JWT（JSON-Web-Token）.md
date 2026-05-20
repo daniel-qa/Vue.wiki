@@ -130,19 +130,19 @@ permission
 
 ❌ JWT 不是加密
 
+```
 👉 只是 Base64 + 簽章
-
 👉 payload 可以被看到
+```
 
 ❌ JWT 不等於安全
 
 安全性取決於：
 
-**secret key 是否安全**
-
-**token 是否被偷**
-
-**是否有 HTTPS**
+```secret key 是否安全
+token 是否被偷
+是否有 HTTPS
+```
 
 ❌ JWT 不能被「撤銷」（天然限制）
 
