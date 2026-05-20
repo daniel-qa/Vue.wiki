@@ -84,3 +84,35 @@ HMACSHA256(
    ↓
 7. 取得 userId → 查資料
 ```
+
+## JWT 的最大特色
+
+### ✔️ 1. Stateless（無狀態）
+
+**Server 不用存 session：**
+
+傳來 token → 自己驗證 → 就知道你是誰
+
+### ✔️ 2. 可跨系統
+
+
+JWT 可以：
+
+```
+前端 SPA
+APP
+多個微服務
+```
+
+**都共用同一個驗證方式**
+
+### ✔️ 3. 可攜帶資訊
+
+
+像：
+
+```
+userId
+role
+permission
+```
