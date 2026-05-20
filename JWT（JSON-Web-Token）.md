@@ -65,3 +65,22 @@ HMACSHA256(
 **確認 token 有沒有被改過**
 
 **沒有 secret key 就無法偽造**
+
+
+### JWT 的運作流程（很重要）
+
+```
+1. 使用者登入
+   ↓
+2. Server 驗證帳密
+   ↓
+3. Server 發 JWT
+   ↓
+4. Client 存 JWT（localStorage / cookie）
+   ↓
+5. 每次 API 帶上 JWT
+   ↓
+6. Server 驗證 JWT
+   ↓
+7. 取得 userId → 查資料
+```
