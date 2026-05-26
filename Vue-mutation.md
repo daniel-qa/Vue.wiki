@@ -1,4 +1,4 @@
-Vue mutation（現況結論）
+**Vue mutation（現況結論）**
 
 ### ✔ Vue 2 / Vuex 時代
 
