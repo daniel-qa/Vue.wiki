@@ -4,7 +4,7 @@ Git Log 的用法
 * 查遠端 log
 
 ```
-git log --since="7 days ago" --oneline origin/main -- src/view/iot/areaiot.vue
+>git log --since="7 days ago" --oneline origin/develop -- src/view/iot/areaiot.vue
 ```
 
 
