@@ -1,6 +1,14 @@
 Git Log 的用法
 
 
+多出了一層 ClientApp！因為路徑錯了，Git 找不到這個檔案，自然就沒有任何紀錄。
+
+修正方案： 請把路徑開頭的 ClientApp/ 拿掉，直接從 src 開始：
+
+```
+git log --since="7 days ago" --oneline -- src/view/iot/areaiot.vue
+```
+
 ```
 git log --since="7 days ago" --oneline -- ClientApp/src/view/iot/areaiot.vue
 ```
