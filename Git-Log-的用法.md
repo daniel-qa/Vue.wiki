@@ -6,11 +6,9 @@ Git Log 的用法
 ```
 git log --since="7 days ago" --oneline origin/develop -- src/view/iot/areaiot.vue
 ```
+p.s 要注意資料夾路徑，多一層 ClientApp！因為路徑錯了，Git 找不到這個檔案，自然就沒有任何紀錄。
 
-
-多出了一層 ClientApp！因為路徑錯了，Git 找不到這個檔案，自然就沒有任何紀錄。
-
-修正方案： 請把路徑開頭的 ClientApp/ 拿掉，直接從 src 開始：
+* 查本地 Log
 
 ```
 git log --since="7 days ago" --oneline -- src/view/iot/areaiot.vue
