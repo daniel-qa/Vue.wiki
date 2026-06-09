@@ -1,3 +1,6 @@
+
+* [**Git Log 的用法**](https://github.com/daniel-qa/Vue/wiki/Git-Log-%E7%9A%84%E7%94%A8%E6%B3%95)
+
 # gitignore 的用法
 
 
