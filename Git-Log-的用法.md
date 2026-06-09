@@ -16,9 +16,7 @@ git log --since="7 days ago" --oneline origin/develop -- src/view/iot/areaiot.vu
 git log --since="7 days ago" --oneline -- src/view/iot/areaiot.vue
 ```
 
-```
-git log --since="7 days ago" --oneline -- ClientApp/src/view/iot/areaiot.vue
-```
+***
 
 ```
 git log --since="10 minutes ago" --p -- src/components/MyComponent.vue
