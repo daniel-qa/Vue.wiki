@@ -1,5 +1,10 @@
 Git Log 的用法
 
+
+```
+git log --since="7 days ago" --oneline -- ClientApp/src/view/iot/areaiot.vue
+```
+
 ```
 git log --since="10 minutes ago" --p -- src/components/MyComponent.vue
 ```
