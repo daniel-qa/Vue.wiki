@@ -16,4 +16,4 @@
 <p>我是第二行</p>"
 ```
 
-wangEditor 會自動插入 < p>，主要是因為它的文件模型（Document Model）是以「區塊節點（Block）」為基礎，而不是直接儲存純文字。
+wangEditor 會自動插入 < p>，主要是因為它的文件模型（**Document Model**）是以「區塊節點（Block）」為基礎，而不是直接儲存純文字。
