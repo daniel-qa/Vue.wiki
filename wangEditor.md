@@ -2,6 +2,8 @@
 
 [**demo**](https://codepen.io/collection/DNmPQV)
 
+* [**WangEditor 的儲存格式**](https://github.com/daniel-qa/Vue/wiki/WangEditor-%E7%9A%84%E5%84%B2%E5%AD%98%E6%A0%BC%E5%BC%8F)
+
 * [**tryChangeActive**](https://github.com/daniel-qa/Vue/wiki/tryChangeActive)
 
 * [插入編輯內容](https://github.com/daniel-qa/Vue/wiki/%E6%8F%92%E5%85%A5%E7%B7%A8%E8%BC%AF%E5%85%A7%E5%AE%B9)
