@@ -41,3 +41,52 @@ Slate 這個英文單字的本意是「石板」或「板岩」。
 💡 一句話總結：
 
 **叫 Slate JSON，就是指「符合 Slate 編輯器規範、像一張白紙般完全由你自定義、純粹由 JSON 陣列與物件構成的文件結構」。**
+
+
+ex:
+```
+[
+  {
+    "type": "paragraph",
+    "children": [
+      { "text": "" }
+    ]
+  }
+]
+```
+ex2:
+
+```
+[
+  {
+    "type": "paragraph",
+    "children": [
+      { "text": "這是一段 " },
+      { "text": "粗體文字", "bold": true },
+      { "text": "，以及一個 " },
+      { "text": "code 標籤", "code": true },
+      { "text": "。" }
+    ]
+  }
+]
+```
+
+ex3:
+
+```
+[
+  {
+    "type": "bulleted-list",
+    "children": [
+      {
+        "type": "list-item",
+        "children": [{ "text": "第一項產品功能" }]
+      },
+      {
+        "type": "list-item",
+        "children": [{ "text": "第二項產品功能" }]
+      }
+    ]
+  }
+]
+```
