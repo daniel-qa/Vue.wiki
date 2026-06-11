@@ -28,3 +28,10 @@ wangEditor 的設計是：
 ```
 
 常見 block：
+
+| 類型        | 對應 HTML            |
+|-------------|----------------------|
+| paragraph   | `<p>`               |
+| heading     | `<h1> ~ <h6>`        |
+| quote       | `<blockquote>`      |
+| list item   | `<li>`              |
