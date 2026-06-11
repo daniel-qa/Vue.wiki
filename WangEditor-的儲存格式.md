@@ -17,3 +17,14 @@
 ```
 
 wangEditor 會自動插入 < p>，主要是因為它的文件模型（**Document Model**）是以「區塊節點（Block）」為基礎，而不是直接儲存純文字。
+
+
+### 核心概念：Block-based（區塊模型）
+
+wangEditor 的設計是：
+
+```
+📌 一切內容都必須放在「區塊（Block）」裡
+```
+
+常見 block：
