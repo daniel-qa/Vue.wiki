@@ -26,3 +26,7 @@ Slate 這個英文單字的本意是「石板」或「板岩」。
 但這種做法在現代前端框架（如 Vue、React）中非常痛苦，因為 HTML 字串很難進行結構化解析、組件化渲染（Component Rendering），也很難做協同寫作（OT/CRDT 演算法）。
 
 **Slate 徹底拋棄了 HTML 字串，改用物件樹（Object Tree）來代表文件。為了跟過去的 HTML 做法做出明確區隔，大家就會把這種特定的樹狀結構稱為 Slate JSON 或 Slate Document。**
+
+* **3. "JSON" 代表它只是「純資料」**
+
+**Slate 官方有一個非常重要的設計哲學：「編輯器的狀態就只是一個純粹的 JSON 檔案（The editor's state is just a JSON file）。」**
