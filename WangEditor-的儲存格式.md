@@ -35,3 +35,35 @@ wangEditor 的設計是：
 | heading     | `<h1> ~ <h6>`        |
 | quote       | `<blockquote>`      |
 | list item   | `<li>`              |
+
+
+### 為什麼一定要有 <p>？
+
+因為：
+
+```
+❌ 編輯器不接受「裸文字」
+✅ 所有文字都必須包在 block 裡
+```
+
+所以這種是不合法的 editor state：
+
+```
+Hello world
+```
+會被自動修正成：
+
+```
+[
+  {
+    "type": "paragraph",
+    "children": [{ "text": "Hello world" }]
+  }
+]
+```
+
+最後輸出 HTML：
+
+```
+<p>Hello world</p>
+```
