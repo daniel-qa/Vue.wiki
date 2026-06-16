@@ -1,3 +1,8 @@
+
+* **將 HEX 16 進制字串，轉成文字**
+
+中間要先轉為 Byte，因為 Hex 字串無法直接轉文字
+
 ```
 // 工具函式：Hex 編碼 HTML → 純文字
 const hexToPlainText = (hex) => {
