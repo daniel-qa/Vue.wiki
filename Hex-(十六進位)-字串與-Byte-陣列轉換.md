@@ -25,7 +25,7 @@ const question = hexToPlainText(this.questionInfo.question)
 
 這一段是處理資料流（Stream）或二進位轉換的現代 JS 標準作法：
 
-**hex.match(/.{1,2}/g)**：先把長長的 Hex 字串每 2 個字元切成一組（例如 "3c"、"70"），代表一個十六進位的 Byte。
+**hex.match(/.{1,2}/g)**：**先把長長的 Hex 字串每 2 個字元切成一組（例如 "3c"、"70"），代表一個十六進位的 Byte。**
 
 **Uint8Array**：建立一個無正負號的 8 位元整數陣列（這是 JS 處理二進位資料的專用結構）。
 
