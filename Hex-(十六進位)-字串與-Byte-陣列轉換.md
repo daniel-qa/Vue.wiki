@@ -25,11 +25,11 @@ const question = hexToPlainText(this.questionInfo.question)
 
 這一段是處理資料流（Stream）或二進位轉換的現代 JS 標準作法：
 
-hex.match(/.{1,2}/g)：先把長長的 Hex 字串每 2 個字元切成一組（例如 "3c"、"70"），代表一個十六進位的 Byte。
+**hex.match(/.{1,2}/g)**：先把長長的 Hex 字串每 2 個字元切成一組（例如 "3c"、"70"），代表一個十六進位的 Byte。
 
-Uint8Array：建立一個無正負號的 8 位元整數陣列（這是 JS 處理二進位資料的專用結構）。
+**Uint8Array**：建立一個無正負號的 8 位元整數陣列（這是 JS 處理二進位資料的專用結構）。
 
-new TextDecoder('utf-8').decode(bytes)：這是最關鍵、最不會出亂碼的方法。 它告訴瀏覽器：「請用 UTF-8 編碼把這串二進位資料解碼成人類看得懂的繁體中文字串。」
+**new TextDecoder('utf-8').decode(bytes)**：這是最關鍵、最不會出亂碼的方法。 它告訴瀏覽器：「**請用 UTF-8 編碼把這串二進位資料解碼成人類看得懂的繁體中文字串。**」
 
 * **2. 解析 HTML：DOMParser**
 
