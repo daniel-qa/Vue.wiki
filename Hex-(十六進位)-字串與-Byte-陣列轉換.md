@@ -33,9 +33,9 @@ const question = hexToPlainText(this.questionInfo.question)
 
 * **2. 解析 HTML：DOMParser**
 
-當 Hex 成功轉回帶有 <p>、&nbsp; 的 HTML 字串後，這行程式碼使用了瀏覽器自帶的重量級解析工具：
+當 Hex 成功轉回帶有 < p>、&nbsp; 的 HTML 字串後，這行程式碼使用了瀏覽器自帶的重量級解析工具：
 
-new DOMParser().parseFromString(html, 'text/html')：它會在記憶體中虛擬出一個完整的 HTML 網頁文件（Document）。
+**new DOMParser().parseFromString(html, 'text/html')**：它會在記憶體中虛擬出一個完整的 HTML 網頁文件（Document）。
 
 這樣做的最大好處是，瀏覽器會自動把所有奇怪的 HTML 實體字元（像是 &nbsp; 轉成空格、&amp; 轉成 &）完美還原，比單純用 Regex 正則表達式去取代還要精準、安全。
 
