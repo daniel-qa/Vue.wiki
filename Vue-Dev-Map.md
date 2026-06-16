@@ -15,6 +15,12 @@
 
    - -  [Unicode 支援與轉義序列](https://github.com/daniel-qa/Vue/wiki/Unicode-%E6%94%AF%E6%8F%B4%E8%88%87%E8%BD%89%E7%BE%A9%E5%BA%8F%E5%88%97)
 
+   - - 二進位資料流處理 (Uint8Array, ArrayBuffer)
+
+   - - 文字編碼與解碼 (TextDecoder, TextEncoder, UTF-8)
+
+   - - [Hex (十六進位) 字串與 Byte 陣列轉換](https://github.com/daniel-qa/Vue/wiki/Hex-(%E5%8D%81%E5%85%AD%E9%80%B2%E4%BD%8D)-%E5%AD%97%E4%B8%B2%E8%88%87-Byte-%E9%99%A3%E5%88%97%E8%BD%89%E6%8F%9B)
+
 
 * **物件 / 陣列**
   - 物件屬性存取 → Vue props 綁定時常用
