@@ -37,15 +37,15 @@ const question = hexToPlainText(this.questionInfo.question)
 
 **new DOMParser().parseFromString(html, 'text/html')**：它會在記憶體中虛擬出一個完整的 HTML 網頁文件（Document）。
 
-這樣做的最大好處是，瀏覽器會自動把所有奇怪的 HTML 實體字元（像是 &nbsp; 轉成空格、&amp; 轉成 &）完美還原，比單純用 Regex 正則表達式去取代還要精準、安全。
+**這樣做的最大好處是，瀏覽器會自動把所有奇怪的 HTML 實體字元（像是 &nbsp; 轉成空格、&amp; 轉成 &）完美還原**，比單純用 Regex 正則表達式去取代還要精準、安全。
 
 * **3. 取出純文字：doc.body.textContent**
 
-虛擬 DOM 建立好後，直接存取 doc.body.textContent。
+虛擬 DOM 建立好後，直接存取 **doc.body.textContent。**
 
-這個屬性會自動忽略所有的 HTML 標籤（如 <p>、</div>），只把裡面真正包裹的文字撈出來。
+這個屬性會自動**忽略所有的 HTML 標籤（如 <p>、</div>），只把裡面真正包裹的文字撈出來。**
 
-最後配合 .trim() 把前後多餘的空白、換行字元乾淨地刪除。
+最後配合 **.trim() 把前後多餘的空白、換行字元乾淨地刪除。**
 
 * **Vibe Coding 心得總結**
 
