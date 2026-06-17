@@ -70,6 +70,12 @@
 
 * [async / await](https://github.com/daniel-qa/Vue/wiki/async---await) 
 
+* 瀏覽器網絡通訊 API (Web APIs for Networking)
+
+  - XMLHttpRequest (傳統 XHR 物件、Axios 的瀏覽器端底層實作)
+
+   - Fetch API (現代瀏覽器內建、基於 Promise 的 API)
+
 * **Vue 常見場景**
   
   - [串接後端API](https://github.com/daniel-qa/Vue/wiki/%E4%B8%B2%E6%8E%A5%E5%BE%8C%E7%AB%AF-API)
