@@ -28,6 +28,7 @@ ArrayBuffer（二進位資料）
 避免 axios 全域設定（例如 Token interceptor）影響下載流程
 
 
+* 範例
 
 ```
 const xhr = new XMLHttpRequest();
