@@ -72,9 +72,9 @@
 
 * 瀏覽器網絡通訊 API (Web APIs for Networking)
 
-  - XMLHttpRequest (傳統 XHR 物件、Axios 的瀏覽器端底層實作)
+  - [XMLHttpRequest (傳統 XHR 物件、Axios 的瀏覽器端底層實作)](https://github.com/daniel-qa/Vue/wiki/XMLHttpRequest-(%E5%82%B3%E7%B5%B1-XHR-%E7%89%A9%E4%BB%B6%E3%80%81Axios-%E7%9A%84%E7%80%8F%E8%A6%BD%E5%99%A8%E7%AB%AF%E5%BA%95%E5%B1%A4%E5%AF%A6%E4%BD%9C))
 
-   - Fetch API (現代瀏覽器內建、基於 Promise 的 API)
+  - Fetch API (現代瀏覽器內建、基於 Promise 的 API)
 
 * **Vue 常見場景**
   
