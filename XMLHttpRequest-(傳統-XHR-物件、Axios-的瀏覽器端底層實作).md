@@ -58,3 +58,6 @@ send() 發送請求
         ↓
 onload 取得結果
 ```
+
+
+**responseType = 'arraybuffer' 是讓瀏覽器用二進位資料格式接收檔案內容，而不是把檔案內容轉成文字。**
