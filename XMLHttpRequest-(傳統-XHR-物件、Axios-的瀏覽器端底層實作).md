@@ -28,6 +28,8 @@ getFile(url, type) {
 },
 ```
 
+**responseType = 'arraybuffer' 是讓瀏覽器用二進位資料格式接收檔案內容，而不是把檔案內容轉成文字。**
+
 ***
 
 XMLHttpRequest (傳統 XHR 物件、Axios 的瀏覽器端底層實作)
@@ -92,4 +94,3 @@ onload 取得結果
 ```
 
 
-**responseType = 'arraybuffer' 是讓瀏覽器用二進位資料格式接收檔案內容，而不是把檔案內容轉成文字。**
