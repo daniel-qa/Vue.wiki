@@ -1,3 +1,35 @@
+```
+/* 采用原生Xhr来发送HTTP请求 避免携带token访问blob报错 */
+getFile(url, type) {
+	return new Promise((resolve, reject) => {
+		var xhr = new XMLHttpRequest();
+		var formData = new FormData();
+		xhr.open('get', url); //url填写后台的接口地址，如果是post，在formData append参数（参考原文地址）
+		if (type) xhr.responseType = 'arraybuffer';
+		xhr.onload = function (e) {
+			switch (e.currentTarget.status) {
+				case 200:
+					resolve(e.currentTarget.response)
+					break;
+				case 404:
+					// Message.error('有资源丢失')
+					reject(404)
+					break;
+				case 403:
+					Message.error(app.$t('http.error403'))
+					reject(403)
+					break;
+				default:
+					break;
+			}
+		};
+		xhr.send(formData);
+	})
+},
+```
+
+***
+
 XMLHttpRequest (傳統 XHR 物件、Axios 的瀏覽器端底層實作)
 
 
