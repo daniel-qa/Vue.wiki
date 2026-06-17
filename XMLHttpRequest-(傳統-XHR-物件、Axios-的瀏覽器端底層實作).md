@@ -26,3 +26,34 @@ ArrayBuffer（二進位資料）
 需要控制 Header、ResponseType
 
 避免 axios 全域設定（例如 Token interceptor）影響下載流程
+
+
+
+```
+const xhr = new XMLHttpRequest();
+
+// 設定 GET 請求
+xhr.open('GET', '/api/user');
+
+// 接收回應
+xhr.onload = function () {
+    if (xhr.status === 200) {
+        console.log(xhr.responseText);
+    }
+};
+
+// 發送請求
+xhr.send();
+```
+
+流程
+
+```
+建立 XMLHttpRequest
+        ↓
+open() 設定 API
+        ↓
+send() 發送請求
+        ↓
+onload 取得結果
+```
